@@ -47,3 +47,15 @@
 022 S 4 5 probable grand entrepôt, voies ferrées
 023 N 3 2 probable barres d'immeubles et parcelles cultivées
 023 S 4 5 probable bâtiments d'activité, voies ferrées
+024 N 2 3 probable parcelles cultivées, maisons
+024 S 4 5 probable bâtiments d'activité, faisceau de voies
+025 N 2 4 incertain parcelles, maisons, bâtiments d'activité au bord du canal
+025 S 4 5 probable hangars industriels, voies
+026 N 7 4 incertain terrassements à l'est, bâtiments d'activité à l'ouest
+026 S 5 4 probable voies et hangars
+027 N 7 - probable terrain remué et broussailles
+027 S 4 5 probable bâtiments d'activité, voies
+028 N 7 - probable terrain inculte, boisement spontané
+028 S 4 5 probable grande usine, voies
+029 N 7 4 incertain terrain inculte, un grand bâtiment, terrassements
+029 S 4 6 probable usine, stade
