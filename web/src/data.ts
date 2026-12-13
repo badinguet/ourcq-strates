@@ -101,7 +101,15 @@ export interface Donnees {
   fictif: boolean;
 }
 
+/** Données intégrées à la page par la build « fichier unique » (clé = chemin relatif, ex. ./data/pois.json). */
+const INTEGREES = (globalThis as { __OURCQ_DONNEES__?: Record<string, unknown> }).__OURCQ_DONNEES__;
+
 async function getJson<T>(path: string, fallback?: T): Promise<T> {
+  if (INTEGREES) {
+    if (path in INTEGREES) return INTEGREES[path] as T;
+    if (fallback !== undefined) return fallback;
+    throw new Error(`Donnée absente de la version autonome : ${path}`);
+  }
   try {
     const r = await fetch(path, { cache: 'no-store' });
     if (!r.ok) throw new Error(`${r.status}`);

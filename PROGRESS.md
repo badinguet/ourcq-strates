@@ -164,6 +164,19 @@ Après la pré-annotation, l'utilisateur a écrit : « je ne vais pas faire l'ex
 - Ajouter une classe « grand équipement ».
 - Mettre l'outil en ligne (seulement sur demande : la build statique `web/dist` est prête).
 
+## Version autonome (2026-12-13)
+
+Demande de l'utilisateur : une application autonome. Option retenue avec lui : **un seul fichier HTML**.
+- Écartés : une page publiée sur claude.ai, dont la politique de sécurité bloque les images d'autres sites (donc les tuiles IGN) ; une application Mac, plus lourde et non signée ; la mise en ligne.
+- `npm run build:autonome` produit `autonome/ourcq-strates.html` (environ 2 Mo) :
+  - données publiées intégrées dans la page (`window.__OURCQ_DONNEES__`) ;
+  - worker MapLibre intégré et servi par une URL blob, car un navigateur refuse un worker chargé depuis `file://` ;
+  - JS et CSS intégrés (vite-plugin-singlefile).
+- Vérifié :
+  - les cinq services d'images renvoient un en-tête CORS compatible avec une page locale (origine `null`) : `*` pour l'IGN, `null` pour l'APUR ;
+  - ouverture en `file://` dans Chromium, sur ordinateur et sur mobile : 388 cellules, 8 lieux, images E2 et E5 affichées, aucune erreur console.
+- Non vérifié : Safari et Firefox (seul Chromium est disponible dans l'environnement de test).
+
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
 - Les décalages E1 (~80 m) et E2 (~200–250 m) sont des estimations visuelles ponctuelles, pas des mesures systématiques.
@@ -174,3 +187,4 @@ Après la pré-annotation, l'utilisateur a écrit : « je ne vais pas faire l'ex
 - **Date d'ouverture du parc de la Villette** et **état d'avancement actuel des ZAC** (sources de 2018 à 2022) : non vérifiés.
 - **Licences des sources des lieux clés** autres que POP (paris.fr, Pantin, MRAe, Séquano) : non vérifiées. Ces sources sont seulement citées et reformulées.
 - **Justesse des lectures IA** (388 cellules) : non mesurée. Seul l'accord avec la BD TOPO en E5 est connu (60 % pour la classe dominante).
+- **Version autonome dans Safari et Firefox** : non testée (seul Chromium est disponible ici).

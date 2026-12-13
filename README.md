@@ -4,6 +4,12 @@ Outil web autonome pour voir comment l'urbanisme a changé le long du canal de l
 
 > État : phases 0 à 5 faites. **Les usages affichés (carte, diagramme, indicateurs) reposent sur une lecture par un assistant IA, non relue par une personne** : ils sont marqués « EXTRAPOLATION — lecture IA, faible confiance ». Toute cellule validée en mode annotation remplace cette lecture. Voir `PROGRESS.md`.
 
+## Version autonome (sans installation)
+
+Le fichier `autonome/ourcq-strates.html` contient tout l'outil (code et données) : un double-clic l'ouvre dans le navigateur, sans Terminal ni installation. Il faut une connexion internet pour les images (IGN, APUR), lues en direct comme dans la version normale. Le mode annotation n'y est pas disponible.
+
+Pour le régénérer après une modification : `cd web && npm run build:autonome`. Testé dans Chromium (moteur de Chrome) ; non testé dans Safari ni Firefox.
+
 ## Installation
 
 Prérequis : Python 3.12+ avec [`uv`](https://docs.astral.sh/uv/) (pour le pipeline seulement), Node.js (version LTS, pour le front). Pour simplement consulter l'outil, Node.js suffit : les données sont déjà dans `data/`.

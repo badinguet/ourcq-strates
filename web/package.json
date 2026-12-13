@@ -7,7 +7,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:autonome": "tsc --noEmit && vite build --mode autonome && node -e \"require('fs').mkdirSync('../autonome',{recursive:true});require('fs').copyFileSync('dist-autonome/index.html','../autonome/ourcq-strates.html')\""
   },
   "keywords": [],
   "author": "",
@@ -18,7 +19,8 @@
     "@types/d3": "^7.4.3",
     "@types/node": "^26.6.12",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4"
   },
   "dependencies": {
     "d3": "^7.9.2",

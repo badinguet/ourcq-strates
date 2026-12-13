@@ -1,6 +1,6 @@
 // Carte MapLibre d'une époque : fond raster + couches superposées (axe, communes, grille, POI).
 import { Map as MlMap, AttributionControl, type StyleSpecification, type LngLatBoundsLike, setWorkerUrl } from 'maplibre-gl';
-import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
+import workerUrl from './workerUrl';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import { annotationValidee, lectureAffichee, sansDonnee, type Donnees, type Epoque } from './data';
 import { CONFIANCES, expressionCouleur } from './classes';

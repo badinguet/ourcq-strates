@@ -2,6 +2,7 @@
 import { defineConfig, type Plugin } from 'vite';
 import { promises as fs, readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
+import { viteSingleFile } from 'vite-plugin-singlefile';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 // Fichiers publiés dans la build statique (data/raw et les annotations brutes restent locaux).
@@ -77,9 +78,37 @@ function donneesDuDepot(): Plugin {
   };
 }
 
-export default defineConfig({
-  base: './',
-  plugins: [donneesDuDepot()],
-  server: { port: 5173, host: '127.0.0.1' },
-  build: { target: 'es2022', chunkSizeWarningLimit: 1500 },
-});
+/** Build « fichier unique » : les données publiées sont intégrées à la page (aucun fetch local),
+ *  ce qui permet d'ouvrir le fichier par double-clic. Les images restent lues en ligne (IGN, APUR). */
+function donneesIntegrees(): Plugin {
+  return {
+    name: 'ourcq-donnees-integrees',
+    transformIndexHtml(html) {
+      const donnees: Record<string, unknown> = {};
+      for (const rel of PUBLISHED) {
+        try {
+          donnees[`./${rel}`] = JSON.parse(readFileSync(path.join(ROOT, rel), 'utf-8'));
+        } catch {
+          /* fichier facultatif absent */
+        }
+      }
+      // « < » échappé : le JSON ne peut pas fermer la balise <script>.
+      const json = JSON.stringify(donnees).replace(/</g, '\\u003c');
+      return html.replace('</head>', `<script>window.__OURCQ_DONNEES__=${json};</script>\n</head>`);
+    },
+  };
+}
+
+export default defineConfig(({ mode }) => mode === 'autonome'
+  ? {
+    base: './',
+    plugins: [donneesIntegrees(), viteSingleFile()],
+    resolve: { alias: [{ find: /^\.\/workerUrl$/, replacement: path.resolve(import.meta.dirname, 'src/workerUrl.autonome.ts') }] },
+    build: { target: 'es2022', outDir: 'dist-autonome', emptyOutDir: true, chunkSizeWarningLimit: 4000 },
+  }
+  : {
+    base: './',
+    plugins: [donneesDuDepot()],
+    server: { port: 5173, host: '127.0.0.1' },
+    build: { target: 'es2022', chunkSizeWarningLimit: 1500 },
+  });
