@@ -64,6 +64,7 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
 
   let hover: number | null = null;
   let grilleVisible = true;
+  let chargee = false; // l'événement « load » ne se produit qu'une fois : on le mémorise
   const carte: CarteEpoque = {
     map,
     setEpoque(ep: Epoque) {
@@ -84,7 +85,8 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
         map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 0 } }, 'bande');
         carte.rafraichirGrille();
       };
-      if (map.isStyleLoaded() && map.getLayer('bande')) apply(); else map.once('load', apply);
+      if (!chargee) return; // appliqué à la fin du « load » (voir plus bas)
+      try { apply(); } catch { map.once('idle', () => { if (carte.epoque === ep) apply(); }); }
     },
     rafraichirGrille() {
       const ep = carte.epoque;
@@ -157,6 +159,7 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
       paint: { 'circle-radius': 5, 'circle-color': '#ffd400', 'circle-stroke-color': '#1b1b1b', 'circle-stroke-width': 1.5 } });
     map.addLayer({ id: 'pois', type: 'circle', source: 'pois',
       paint: { 'circle-radius': 7, 'circle-color': '#ff2d55', 'circle-stroke-color': '#ffffff', 'circle-stroke-width': 2 } });
+    chargee = true;
     carte.setGrilleVisible(grilleVisible);
     if (carte.epoque) carte.setEpoque(carte.epoque);
   });

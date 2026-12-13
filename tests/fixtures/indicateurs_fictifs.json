@@ -1,0 +1,751 @@
+{
+  "genere_le": "2026-12-13",
+  "statut": "EXTRAPOLATION",
+  "methode": "Agrégats des annotations validées (INTERPRÉTATION), pondérés par la surface des cellules. Part = surface où la classe est dominante / surface annotée. Front industriel = PK de fin le plus à l'est d'une cellule à dominante industrie (4). Front agricole = PK de fin le plus à l'est d'une cellule où l'agricole (2) est dominant ou secondaire. Indicateurs marqués « partiel » tant que l'époque n'est pas entièrement annotée. Pas d'interpolation entre époques.",
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "epoques": [
+    {
+      "id": "E1",
+      "libelle": "vers 1820–1866",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 78,
+        "couverture": 1.0,
+        "surface_annotee_m2": 5533079,
+        "parts": {
+          "1": 0.1345,
+          "2": 0.1224,
+          "3": 0.1266,
+          "4": 0.1302,
+          "5": 0.1263,
+          "6": 0.1156,
+          "7": 0.1178,
+          "0": 0.1266
+        }
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 39,
+          "couverture": 1.0,
+          "surface_annotee_m2": 2806869,
+          "parts": {
+            "1": 0.1352,
+            "2": 0.1265,
+            "3": 0.1195,
+            "4": 0.131,
+            "5": 0.1303,
+            "6": 0.101,
+            "7": 0.13,
+            "0": 0.1265
+          }
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 39,
+          "couverture": 1.0,
+          "surface_annotee_m2": 2726210,
+          "parts": {
+            "1": 0.1338,
+            "2": 0.1182,
+            "3": 0.1339,
+            "4": 0.1293,
+            "5": 0.1223,
+            "6": 0.1307,
+            "7": 0.1052,
+            "0": 0.1267
+          }
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 15,
+          "couverture": 1.0,
+          "surface_annotee_m2": 1080393,
+          "parts": {
+            "1": 0.1315,
+            "2": 0.1299,
+            "3": 0.1377,
+            "4": 0.0669,
+            "5": 0.1373,
+            "6": 0.1341,
+            "7": 0.1308,
+            "0": 0.1318
+          }
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 12,
+          "couverture": 1.0,
+          "surface_annotee_m2": 851253,
+          "parts": {
+            "1": 0.0854,
+            "2": 0.1665,
+            "3": 0.156,
+            "4": 0.0871,
+            "5": 0.1678,
+            "6": 0.0839,
+            "7": 0.0847,
+            "0": 0.1686
+          }
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 1,
+          "couverture": 1.0,
+          "surface_annotee_m2": 59381,
+          "parts": {
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 1.0,
+            "5": 0.0,
+            "6": 0.0,
+            "7": 0.0,
+            "0": 0.0
+          }
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 9,
+          "couverture": 1.0,
+          "surface_annotee_m2": 644729,
+          "parts": {
+            "1": 0.1154,
+            "2": 0.1134,
+            "3": 0.1157,
+            "4": 0.107,
+            "5": 0.11,
+            "6": 0.106,
+            "7": 0.2221,
+            "0": 0.1104
+          }
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 17,
+          "couverture": 1.0,
+          "surface_annotee_m2": 1214736,
+          "parts": {
+            "1": 0.1204,
+            "2": 0.1121,
+            "3": 0.1092,
+            "4": 0.1258,
+            "5": 0.1183,
+            "6": 0.1146,
+            "7": 0.129,
+            "0": 0.1706
+          }
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 20,
+          "couverture": 1.0,
+          "surface_annotee_m2": 1389692,
+          "parts": {
+            "1": 0.1694,
+            "2": 0.1339,
+            "3": 0.0985,
+            "4": 0.1585,
+            "5": 0.1391,
+            "6": 0.1031,
+            "7": 0.0996,
+            "0": 0.0979
+          }
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 4,
+          "couverture": 1.0,
+          "surface_annotee_m2": 292895,
+          "parts": {
+            "1": 0.2505,
+            "2": 0.0,
+            "3": 0.2547,
+            "4": 0.247,
+            "5": 0.0,
+            "6": 0.2478,
+            "7": 0.0,
+            "0": 0.0
+          }
+        }
+      },
+      "fronts": {
+        "industrie": {
+          "pk_m": 9706.3,
+          "cellule": "S038-S",
+          "commune": "Les Pavillons-sous-Bois",
+          "rive": "sud"
+        },
+        "agricole": {
+          "pk_m": 9706.3,
+          "cellule": "S038-S",
+          "commune": "Les Pavillons-sous-Bois",
+          "rive": "sud"
+        }
+      },
+      "partiel": false,
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "id": "E2",
+      "libelle": "vers 1895–1900",
+      "disponible": true,
+      "segments_sans_donnee": [
+        0
+      ],
+      "corridor": {
+        "cellules_annotables": 76,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 38,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 38,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 18,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    },
+    {
+      "id": "E3",
+      "libelle": "1950–1965",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 60,
+        "couverture": 0.7668,
+        "surface_annotee_m2": 4242645,
+        "parts": {
+          "1": 0.1698,
+          "2": 0.1648,
+          "3": 0.084,
+          "4": 0.086,
+          "5": 0.1651,
+          "6": 0.1754,
+          "7": 0.076,
+          "0": 0.079
+        }
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 30,
+          "couverture": 0.7725,
+          "surface_annotee_m2": 2168178,
+          "parts": {
+            "1": 0.1696,
+            "2": 0.1687,
+            "3": 0.0,
+            "4": 0.1683,
+            "5": 0.1638,
+            "6": 0.175,
+            "7": 0.0,
+            "0": 0.1546
+          }
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 30,
+          "couverture": 0.7609,
+          "surface_annotee_m2": 2074467,
+          "parts": {
+            "1": 0.1699,
+            "2": 0.1607,
+            "3": 0.1717,
+            "4": 0.0,
+            "5": 0.1665,
+            "6": 0.1758,
+            "7": 0.1554,
+            "0": 0.0
+          }
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 11,
+          "couverture": 0.736,
+          "surface_annotee_m2": 795143,
+          "parts": {
+            "1": 0.0908,
+            "2": 0.1866,
+            "3": 0.0,
+            "4": 0.1777,
+            "5": 0.1791,
+            "6": 0.1787,
+            "7": 0.0,
+            "0": 0.187
+          }
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 10,
+          "couverture": 0.8303,
+          "surface_annotee_m2": 706773,
+          "parts": {
+            "1": 0.105,
+            "2": 0.2021,
+            "3": 0.1011,
+            "4": 0.102,
+            "5": 0.203,
+            "6": 0.1029,
+            "7": 0.0999,
+            "0": 0.0841
+          }
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 1,
+          "couverture": 1.0,
+          "surface_annotee_m2": 59381,
+          "parts": {
+            "1": 1.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.0,
+            "7": 0.0,
+            "0": 0.0
+          }
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 6,
+          "couverture": 0.6622,
+          "surface_annotee_m2": 426921,
+          "parts": {
+            "1": 0.1615,
+            "2": 0.1661,
+            "3": 0.1601,
+            "4": 0.0,
+            "5": 0.1668,
+            "6": 0.1742,
+            "7": 0.1713,
+            "0": 0.0
+          }
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 13,
+          "couverture": 0.7664,
+          "surface_annotee_m2": 930995,
+          "parts": {
+            "1": 0.1642,
+            "2": 0.1543,
+            "3": 0.0781,
+            "4": 0.0916,
+            "5": 0.2226,
+            "6": 0.1571,
+            "7": 0.0676,
+            "0": 0.0645
+          }
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 16,
+          "couverture": 0.7952,
+          "surface_annotee_m2": 1105142,
+          "parts": {
+            "1": 0.1993,
+            "2": 0.1749,
+            "3": 0.0644,
+            "4": 0.0598,
+            "5": 0.1231,
+            "6": 0.213,
+            "7": 0.1047,
+            "0": 0.0607
+          }
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 3,
+          "couverture": 0.7453,
+          "surface_annotee_m2": 218290,
+          "parts": {
+            "1": 0.3314,
+            "2": 0.0,
+            "3": 0.3325,
+            "4": 0.0,
+            "5": 0.0,
+            "6": 0.3361,
+            "7": 0.0,
+            "0": 0.0
+          }
+        }
+      },
+      "fronts": {
+        "industrie": {
+          "pk_m": 8750.0,
+          "cellule": "S034-N",
+          "commune": "Bondy",
+          "rive": "nord"
+        },
+        "agricole": {
+          "pk_m": 9706.3,
+          "cellule": "S038-S",
+          "commune": "Les Pavillons-sous-Bois",
+          "rive": "sud"
+        }
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "id": "E4",
+      "libelle": "1965–1980",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    },
+    {
+      "id": "E5",
+      "libelle": "aujourd'hui",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 76,
+        "couverture": 0.9748,
+        "surface_annotee_m2": 5393473,
+        "parts": {
+          "1": 0.1208,
+          "2": 0.117,
+          "3": 0.125,
+          "4": 0.1256,
+          "5": 0.1298,
+          "6": 0.1335,
+          "7": 0.1296,
+          "0": 0.1186
+        }
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 38,
+          "couverture": 0.9752,
+          "surface_annotee_m2": 2737292,
+          "parts": {
+            "1": 0.1333,
+            "2": 0.1043,
+            "3": 0.1386,
+            "4": 0.1297,
+            "5": 0.1225,
+            "6": 0.1343,
+            "7": 0.1336,
+            "0": 0.1036
+          }
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 38,
+          "couverture": 0.9743,
+          "surface_annotee_m2": 2656181,
+          "parts": {
+            "1": 0.108,
+            "2": 0.13,
+            "3": 0.111,
+            "4": 0.1213,
+            "5": 0.1374,
+            "6": 0.1327,
+            "7": 0.1255,
+            "0": 0.1341
+          }
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 15,
+          "couverture": 1.0,
+          "surface_annotee_m2": 1080393,
+          "parts": {
+            "1": 0.1308,
+            "2": 0.1318,
+            "3": 0.1315,
+            "4": 0.1299,
+            "5": 0.1377,
+            "6": 0.0669,
+            "7": 0.1373,
+            "0": 0.1341
+          }
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 12,
+          "couverture": 1.0,
+          "surface_annotee_m2": 851253,
+          "parts": {
+            "1": 0.0847,
+            "2": 0.1686,
+            "3": 0.0854,
+            "4": 0.1665,
+            "5": 0.156,
+            "6": 0.0871,
+            "7": 0.1678,
+            "0": 0.0839
+          }
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 1,
+          "couverture": 1.0,
+          "surface_annotee_m2": 59381,
+          "parts": {
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.0,
+            "4": 0.0,
+            "5": 0.0,
+            "6": 1.0,
+            "7": 0.0,
+            "0": 0.0
+          }
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 9,
+          "couverture": 1.0,
+          "surface_annotee_m2": 644729,
+          "parts": {
+            "1": 0.2221,
+            "2": 0.1104,
+            "3": 0.1154,
+            "4": 0.1134,
+            "5": 0.1157,
+            "6": 0.107,
+            "7": 0.11,
+            "0": 0.106
+          }
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 17,
+          "couverture": 1.0,
+          "surface_annotee_m2": 1214736,
+          "parts": {
+            "1": 0.129,
+            "2": 0.1706,
+            "3": 0.1204,
+            "4": 0.1121,
+            "5": 0.1092,
+            "6": 0.1258,
+            "7": 0.1183,
+            "0": 0.1146
+          }
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 18,
+          "couverture": 0.8995,
+          "surface_annotee_m2": 1250086,
+          "parts": {
+            "1": 0.1107,
+            "2": 0.0532,
+            "3": 0.1323,
+            "4": 0.1489,
+            "5": 0.1095,
+            "6": 0.1762,
+            "7": 0.1546,
+            "0": 0.1146
+          }
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 4,
+          "couverture": 1.0,
+          "surface_annotee_m2": 292895,
+          "parts": {
+            "1": 0.0,
+            "2": 0.0,
+            "3": 0.2505,
+            "4": 0.0,
+            "5": 0.2547,
+            "6": 0.247,
+            "7": 0.0,
+            "0": 0.2478
+          }
+        }
+      },
+      "fronts": {
+        "industrie": {
+          "pk_m": 9000.0,
+          "cellule": "S035-N",
+          "commune": "Bondy",
+          "rive": "nord"
+        },
+        "agricole": {
+          "pk_m": 9500.0,
+          "cellule": "S037-N",
+          "commune": "Bondy",
+          "rive": "nord"
+        }
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION"
+    }
+  ]
+}

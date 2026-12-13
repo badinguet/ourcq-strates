@@ -10,8 +10,8 @@ Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
 | 1 — Géométrie | terminée, tests verts |
 | 2 — Carte | terminée |
 | 3 — Annotation + préremplissage E5 | terminée — **arrêt à la porte B** (en attente de « annotations faites ») |
-| 4 — Indicateurs + diagramme | après la porte B |
-| 5 — Fiches, QA, build | après la porte B |
+| 4 — Indicateurs + diagramme | **code prêt et testé sur jeu fictif** ; résultats chiffrés après la porte B |
+| 5 — Fiches, QA, build | préparation en cours (lieux clés) ; QA finale après la porte B |
 
 ## Phase 0 — découverte (2026-12-12)
 
@@ -70,6 +70,20 @@ Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
   - Limite constatée : les chantiers récents (ex. S014-N, Pantin) ressortent en « activité » ; la validation humaine est indispensable.
 - Mode annotation (`?mode=annotation`, dev uniquement) : touches physiques 0–7 (compatibles AZERTY), `S` + chiffre pour la classe secondaire, Q/W/E pour la confiance avec passage automatique, Entrée pour accepter une suggestion E5, sauvegarde `POST /api/annotations` → `data/annotations.json` + localStorage + export/import JSON.
 - Testé avec Playwright (saisie, sauvegarde fichier, acceptation de suggestion) ; fichier d'annotations remis à zéro après les tests.
+
+## Phase 4 — préparation hors annotations (2026-12-13)
+
+Sur décision de l'utilisateur (« avancer hors annotations »), le code de la phase 4 est écrit avant la porte B, sans produire de résultat chiffré.
+
+- `pipeline/indicators.py` → `data/indicateurs.json` : parts de chaque classe (pondérées par la surface des cellules) sur le corridor, par rive et par commune ; couverture ; fronts industrie et agricole. Seules les annotations **validées** comptent. Statut `EXTRAPOLATION`. Avec les annotations actuelles (vides), chaque époque porte « pas encore de donnée ».
+  - Front industriel = PK de fin le plus à l'est d'une cellule à dominante industrie (4). Front agricole = PK de fin le plus à l'est d'une cellule où l'agricole (2) est dominant **ou secondaire** (lecture de « subsiste »). Choix prudent, à revoir au besoin.
+  - Une époque est marquée `partiel` tant qu'elle n'est pas entièrement annotée.
+- Diagramme du canal déroulé (`web/src/diagram.ts`, D3) sous la carte : une bande par époque, séparée des autres par un vide, rive nord en haut et sud en bas ; PK en abscisse ; limites communales en tirets ; opacité selon la confiance ; hachures pour « incertain », « illisible » et « pas de donnée » ; cellules non annotées en gris clair. Un clic centre la carte sur la cellule et passe en vue simple sur l'époque cliquée. Le survol de la carte met la cellule en évidence dans le diagramme, et inversement. Sur mobile, le diagramme défile horizontalement.
+- Panneau « Indicateurs » : barres empilées par époque et tableau (parts, couverture, fronts).
+- **Palette des classes refaite** : l'ancienne (Okabe-Ito avec deux gris) échouait au validateur sur la luminosité, la chroma (gris) et les contrastes. La nouvelle passe la bande de luminosité, la chroma et la séparation daltonisme et vision normale entre classes voisines, sur fond clair. « Illisible » reste un gris neutre, toujours hachuré. Les couleurs à contraste inférieur à 3:1 sont doublées d'étiquettes (légende, infobulle, tableau).
+- **Jeu FICTIF de test** : `tests/fixtures/annotations_fictives.json`, avec un motif arbitraire, fabriqué par `tests/fixtures/fabriquer_fictif.py`. Il n'est servi qu'en dev via `?fictif=1` (bandeau rouge « DONNÉES FICTIVES ») et n'est jamais copié dans `data/` ni dans la build. Le mode annotation refuse `?fictif=1` pour ne pas risquer d'écraser `data/annotations.json`.
+- Correctif carte : un changement d'époque demandé pendant le chargement des tuiles pouvait être perdu, car `setEpoque` attendait un second événement `load` qui ne vient jamais. Il est corrigé.
+- Tests : `tests/test_indicators.py` (6 tests : données vides, sommes à 1, couverture partielle, annotations non validées ignorées, fronts, segments sans donnée). pytest : 18/18. Captures Playwright (1440 et 390 px) sans erreur console.
 
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.

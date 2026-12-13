@@ -1,0 +1,65 @@
+"""Tests des indicateurs (phase 4) sur des données vides et sur un jeu FICTIF (tests/fixtures)."""
+import json
+from pathlib import Path
+
+import pytest
+
+from pipeline.indicators import calculer, main
+
+ROOT = Path(__file__).resolve().parents[1]
+GRILLE = [f["properties"] for f in json.loads((ROOT / "data/grille.geojson").read_text())["features"]]
+EPOQUES = json.loads((ROOT / "data/epoques.json").read_text())["epoques"]
+FICTIF = json.loads((ROOT / "tests/fixtures/annotations_fictives.json").read_text())
+
+
+def test_annotations_vides():
+    r = calculer(GRILLE, EPOQUES, {"annotations": {}})
+    assert r["statut"] == "EXTRAPOLATION"
+    for e in r["epoques"]:
+        assert e["etat"] == "pas encore de donnée"
+        assert e["corridor"]["parts"] is None
+        assert e["fronts"] == {"industrie": None, "agricole": None}
+        assert e["partiel"] is True
+
+
+def test_parts_somment_a_un_et_couverture():
+    r = calculer(GRILLE, EPOQUES, FICTIF)
+    e1 = next(e for e in r["epoques"] if e["id"] == "E1")
+    assert sum(e1["corridor"]["parts"].values()) == pytest.approx(1, abs=1e-3)
+    assert e1["corridor"]["couverture"] == pytest.approx(1)
+    assert e1["partiel"] is False
+    e3 = next(e for e in r["epoques"] if e["id"] == "E3")
+    assert 0 < e3["corridor"]["couverture"] < 1 and e3["partiel"]
+    for rive in ("nord", "sud"):
+        assert sum(e3["par_rive"][rive]["parts"].values()) == pytest.approx(1, abs=1e-3)
+
+
+def test_non_validees_ignorees():
+    r = calculer(GRILLE, EPOQUES, FICTIF)
+    e5 = next(e for e in r["epoques"] if e["id"] == "E5")
+    assert e5["corridor"]["cellules_annotees"] == len(GRILLE) - 2  # segment 5 non validé (2 rives)
+
+
+def test_fronts():
+    r = calculer(GRILLE, EPOQUES, FICTIF)
+    for e in r["epoques"]:
+        ann = FICTIF["annotations"].get(e["id"], {})
+        valides = {k: a for k, a in ann.items() if a["valide"]}
+        attendu = max((c["pk_fin"] for c in GRILLE if valides.get(c["id"], {}).get("classe") == 4), default=None)
+        f = e["fronts"]["industrie"]
+        assert (f["pk_m"] if f else None) == attendu
+
+
+def test_segments_sans_donnee_exclus():
+    ep = [{"id": "EX", "libelle": "x", "disponible": True, "couverture": {"segments_sans_donnee": [0]}}]
+    ann = {"annotations": {"EX": {"S000-N": {"classe": 4, "valide": True}, "S001-N": {"classe": 3, "valide": True}}}}
+    r = calculer(GRILLE, ep, ann)["epoques"][0]
+    assert r["corridor"]["cellules_annotables"] == len(GRILLE) - 2
+    assert r["corridor"]["cellules_annotees"] == 1
+    assert r["fronts"]["industrie"] is None
+
+
+def test_cli_ecrit_hors_data(tmp_path):
+    sortie = tmp_path / "ind.json"
+    main(["--annotations", str(ROOT / "tests/fixtures/annotations_fictives.json"), "--sortie", str(sortie)])
+    assert json.loads(sortie.read_text())["epoques"]

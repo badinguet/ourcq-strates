@@ -39,8 +39,11 @@ function donneesDuDepot(): Plugin {
           });
           return;
         }
-        if (url.startsWith('/data/') || url.startsWith('/config/')) {
-          const file = path.join(ROOT, decodeURIComponent(url));
+        // Jeu FICTIF de test (tests/fixtures) : servi par le serveur de dev seulement, jamais publié.
+        const estFixture = url.startsWith('/fixtures/');
+        if (url.startsWith('/data/') || url.startsWith('/config/') || estFixture) {
+          const rel = estFixture ? path.join('tests', decodeURIComponent(url)) : decodeURIComponent(url);
+          const file = path.join(ROOT, rel);
           if (!file.startsWith(ROOT) || file.includes(`${path.sep}raw${path.sep}`)) return next();
           try {
             const buf = await fs.readFile(file);

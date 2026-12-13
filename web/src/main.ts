@@ -15,10 +15,16 @@ async function demarrer() {
         app.innerHTML = '<p class="chargement">Le mode annotation n\'est disponible qu\'en développement (npm run dev).</p>';
         return;
       }
+      if (d.fictif) {
+        // garde-fou : le jeu fictif ne doit jamais être enregistré dans data/annotations.json
+        app.innerHTML = '<p class="chargement">Mode annotation impossible avec ?fictif=1 (jeu de test fictif).</p>';
+        return;
+      }
       const { lancerAnnotation } = await import('./annotate');
       document.body.classList.add('mode-annotation');
       lancerAnnotation(app, d);
     } else {
+      if (d.fictif) document.body.classList.add('fictif');
       lancerExploration(app, d);
     }
   } catch (e) {

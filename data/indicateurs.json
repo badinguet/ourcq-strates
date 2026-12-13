@@ -1,0 +1,454 @@
+{
+  "genere_le": "2026-12-13",
+  "statut": "EXTRAPOLATION",
+  "methode": "Agrégats des annotations validées (INTERPRÉTATION), pondérés par la surface des cellules. Part = surface où la classe est dominante / surface annotée. Front industriel = PK de fin le plus à l'est d'une cellule à dominante industrie (4). Front agricole = PK de fin le plus à l'est d'une cellule où l'agricole (2) est dominant ou secondaire. Indicateurs marqués « partiel » tant que l'époque n'est pas entièrement annotée. Pas d'interpolation entre époques.",
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0
+  ],
+  "epoques": [
+    {
+      "id": "E1",
+      "libelle": "vers 1820–1866",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    },
+    {
+      "id": "E2",
+      "libelle": "vers 1895–1900",
+      "disponible": true,
+      "segments_sans_donnee": [
+        0
+      ],
+      "corridor": {
+        "cellules_annotables": 76,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 38,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 38,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 18,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    },
+    {
+      "id": "E3",
+      "libelle": "1950–1965",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    },
+    {
+      "id": "E4",
+      "libelle": "1965–1980",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    },
+    {
+      "id": "E5",
+      "libelle": "aujourd'hui",
+      "disponible": true,
+      "segments_sans_donnee": [],
+      "corridor": {
+        "cellules_annotables": 78,
+        "cellules_annotees": 0,
+        "couverture": 0.0,
+        "surface_annotee_m2": 0,
+        "parts": null
+      },
+      "par_rive": {
+        "nord": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "sud": {
+          "cellules_annotables": 39,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "par_commune": {
+        "Bobigny": {
+          "cellules_annotables": 15,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Bondy": {
+          "cellules_annotables": 12,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Les Pavillons-sous-Bois": {
+          "cellules_annotables": 1,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Noisy-le-Sec": {
+          "cellules_annotables": 9,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Pantin": {
+          "cellules_annotables": 17,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Paris": {
+          "cellules_annotables": 20,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        },
+        "Romainville": {
+          "cellules_annotables": 4,
+          "cellules_annotees": 0,
+          "couverture": 0.0,
+          "surface_annotee_m2": 0,
+          "parts": null
+        }
+      },
+      "fronts": {
+        "industrie": null,
+        "agricole": null
+      },
+      "partiel": true,
+      "statut": "EXTRAPOLATION",
+      "etat": "pas encore de donnée"
+    }
+  ]
+}

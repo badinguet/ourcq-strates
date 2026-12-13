@@ -1,6 +1,7 @@
 // Vue d'exploration : sélecteur d'époques, comparaison par volet glissant, encart « Source de cette époque ».
 import type { MapLayerMouseEvent } from 'maplibre-gl';
-import { annotationValidee, fmtKm, sansDonnee, type Donnees, type Epoque } from './data';
+import { annotationValidee, fmtKm, sansDonnee, type CellProps, type Donnees, type Epoque } from './data';
+import { creerDiagramme, legendeDiagramme, panneauIndicateurs } from './diagram';
 import { creerCarte, emprise, synchroniser, type CarteEpoque } from './mapview';
 import { classe } from './classes';
 import { badge, el, esc, lienSource, panneauSources } from './ui';
@@ -36,6 +37,7 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
   const panneau = el(`<aside class="panneau" id="panneau">
     <section id="encartA"></section>
     <section id="encartB"></section>
+    <section id="indicateurs"></section>
     <section id="cellule" class="encart"><h3>Cellule</h3><p class="discret">Cliquez sur une cellule de la grille.</p></section>
     <section class="encart discret petit">
       <p><strong>PK</strong> : distance mesurée par nous le long de l'axe du canal depuis l'extrémité ouest du bassin de la Villette
@@ -43,7 +45,21 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
       <p>Époques = instantanés distincts : aucune interpolation entre elles.</p>
     </section>
   </aside>`);
-  racine.append(entete, zone, panneau);
+  const bandeDiag = el(`<section class="bande-diagramme" id="diagramme" aria-label="Diagramme du canal déroulé">
+    <div class="diag-entete">
+      <strong>Canal déroulé</strong>
+      <span class="discret petit">usage annoté par cellule, époque et rive</span> ${badge('INTERPRÉTATION')}
+      <span class="discret petit">· PK = notre mesure depuis la Rotonde · limites communales ${badge('FAIT')}</span>
+      <button class="btn btn-clair" id="btnDiag" aria-expanded="true">Masquer</button>
+    </div>
+    <div class="diag-corps"></div>
+  </section>`);
+  bandeDiag.querySelector('.diag-entete')!.after(legendeDiagramme());
+  racine.append(entete, zone, panneau, bandeDiag);
+  if (d.fictif) {
+    zone.append(el('<div class="banniere-fictif" role="alert">DONNÉES FICTIVES — jeu de test (?fictif=1), sans rapport avec le terrain</div>'));
+  }
+  panneau.querySelector('#indicateurs')!.replaceChildren(panneauIndicateurs(d));
 
   const cA = creerCarte(zone.querySelector('#carteA')!, d, { attribution: 'bottom-left' });
   const cB = creerCarte(zone.querySelector('#carteB')!, d);
@@ -92,6 +108,7 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
   const majEtiquettes = () => {
     const a = zone.querySelector<HTMLElement>('#etqA')!;
     const b = zone.querySelector<HTMLElement>('#etqB')!;
+    zone.classList.toggle('simple', !comparer);
     if (comparer) {
       a.textContent = `${epA.id} · ${epA.libelle}`; a.hidden = false;
       b.textContent = `${epB.id} · ${epB.libelle}`;
@@ -153,7 +170,10 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
   };
   // la carte B est au-dessus : elle reçoit les événements
   cB.map.on('mousemove', 'grille-fill', surCellule);
-  cB.map.on('mouseleave', 'grille-fill', () => { bulle.hidden = true; cA.surbrillance(null); cB.surbrillance(null); });
+  cB.map.on('mouseleave', 'grille-fill', () => {
+    bulle.hidden = true; cA.surbrillance(null); cB.surbrillance(null);
+    window.dispatchEvent(new CustomEvent('ourcq:survol', { detail: { id: null } }));
+  });
   cB.map.on('click', 'grille-fill', (e) => {
     const f = e.features?.[0];
     if (!f) return;
@@ -170,9 +190,49 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
     cB.map.on('mouseleave', l, () => { cB.map.getCanvas().style.cursor = ''; });
   }
 
+  // --- diagramme espace-temps ↔ carte
+  const indexCellule = new Map(d.grille.features.map((f, i) => [f.properties.id, i]));
+  const centrerSur = (id: string) => {
+    const f = d.grille.features[indexCellule.get(id) ?? -1];
+    if (!f) return;
+    let [x0, y0, x1, y1] = [180, 90, -180, -90];
+    const anneaux = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+    for (const poly of anneaux) for (const [x, y] of poly[0]) {
+      x0 = Math.min(x0, x); y0 = Math.min(y0, y); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
+    }
+    cB.map.fitBounds([[x0, y0], [x1, y1]], { padding: 60, maxZoom: 17, duration: 600 });
+  };
+  const diagramme = creerDiagramme(bandeDiag.querySelector('.diag-corps')!, d, {
+    clic(c: CellProps, ep: Epoque) {
+      if (!ep.disponible) return;
+      // « à cette époque » : on passe en vue simple sur l'époque cliquée
+      epA = ep; comparer = false;
+      entete.querySelector<HTMLSelectElement>('#selA')!.value = ep.id;
+      entete.querySelector<HTMLInputElement>('#chkComparer')!.checked = false;
+      majEtiquettes();
+      centrerSur(c.id);
+      const i = indexCellule.get(c.id) ?? null;
+      cA.surbrillance(i); cB.surbrillance(i);
+      panneau.querySelector('#cellule')!.replaceChildren(ficheCellule(d, c as unknown as Record<string, unknown>, ep));
+      if (!window.matchMedia('(max-width: 700px)').matches && panneau.classList.contains('replie')) basculerPanneau(true);
+    },
+    survol(c: CellProps | null) {
+      const i = c ? indexCellule.get(c.id) ?? null : null;
+      cA.surbrillance(i); cB.surbrillance(i);
+    },
+  });
+  window.addEventListener('ourcq:survol', (e) => diagramme.surligner((e as CustomEvent<{ id: string | null }>).detail.id));
+  const btnDiag = bandeDiag.querySelector<HTMLButtonElement>('#btnDiag')!;
+  btnDiag.addEventListener('click', () => {
+    const replie = bandeDiag.classList.toggle('replie');
+    btnDiag.textContent = replie ? 'Afficher' : 'Masquer';
+    btnDiag.setAttribute('aria-expanded', String(!replie));
+    setTimeout(() => { cA.map.resize(); cB.map.resize(); appliquerVolet(); }, 50);
+  });
+
   majEtiquettes();
-  // exposé pour les phases suivantes (diagramme) et les tests
-  (window as unknown as { ourcq: unknown }).ourcq = { cartes: [cA, cB], donnees: d };
+  // exposé pour les tests
+  (window as unknown as { ourcq: unknown }).ourcq = { cartes: [cA, cB], donnees: d, diagramme };
 }
 
 function encartSource(ep: Epoque, d: Donnees, cote: string): HTMLElement {

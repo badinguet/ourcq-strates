@@ -61,6 +61,18 @@ export interface Poi {
   sources: { url: string; titre: string; consulte_le: string }[];
 }
 
+export interface GroupeIndicateur {
+  cellules_annotables: number; cellules_annotees: number; couverture: number; surface_annotee_m2: number;
+  parts: Record<string, number> | null;
+}
+export interface Front { pk_m: number; cellule: string; commune: string; rive: string }
+export interface IndicateursEpoque {
+  id: string; libelle: string; disponible: boolean; segments_sans_donnee: number[];
+  corridor: GroupeIndicateur; par_rive: Record<string, GroupeIndicateur>; par_commune: Record<string, GroupeIndicateur>;
+  fronts: { industrie: Front | null; agricole: Front | null }; partiel: boolean; statut: Statut; etat?: string;
+}
+export interface Indicateurs { genere_le?: string; statut?: Statut; methode?: string; epoques: IndicateursEpoque[] }
+
 export interface Donnees {
   epoques: Epoque[];
   sources: Record<string, Source>;
@@ -72,7 +84,10 @@ export interface Donnees {
   annotations: AnnotationsFile;
   suggestions: { genere_le?: string; methode?: string; sources?: string[]; cellules: Record<string, Suggestion> };
   pois: Poi[];
+  indicateurs: Indicateurs;
   longueur_m: number;
+  /** Jeu d'annotations FICTIF chargé pour les tests (serveur de dev, ?fictif=1). Jamais en production. */
+  fictif: boolean;
 }
 
 async function getJson<T>(path: string, fallback?: T): Promise<T> {
@@ -88,7 +103,8 @@ async function getJson<T>(path: string, fallback?: T): Promise<T> {
 
 export async function chargerDonnees(): Promise<Donnees> {
   const base = './data/';
-  const [ep, src, canal, grille, communes, fr, bande, ann, sugg, pois] = await Promise.all([
+  const fictif = import.meta.env.DEV && new URLSearchParams(location.search).get('fictif') === '1';
+  const [ep, src, canal, grille, communes, fr, bande, ann, sugg, pois, ind] = await Promise.all([
     getJson<{ epoques: Epoque[] }>(base + 'epoques.json'),
     getJson<{ sources: Record<string, Source> }>(base + 'sources.json'),
     getJson<FeatureCollection<LineString>>(base + 'canal.geojson'),
@@ -96,16 +112,17 @@ export async function chargerDonnees(): Promise<Donnees> {
     getJson<Donnees['communes']>(base + 'communes.geojson'),
     getJson<{ frontieres: Frontiere[] }>(base + 'frontieres.json'),
     getJson<Donnees['bande']>(base + 'bande.geojson'),
-    getJson<AnnotationsFile>(base + 'annotations.json', { version: 1, annotations: {} }),
+    getJson<AnnotationsFile>(fictif ? './fixtures/annotations_fictives.json' : base + 'annotations.json', { version: 1, annotations: {} }),
     getJson<Donnees['suggestions']>(base + 'suggestions_e5.json', { cellules: {} }),
     getJson<{ pois: Poi[] }>(base + 'pois.json', { pois: [] }),
+    getJson<Indicateurs>(fictif ? './fixtures/indicateurs_fictifs.json' : base + 'indicateurs.json', { epoques: [] }),
   ]);
   // On numérote les entités pour pouvoir utiliser feature-state.
   grille.features.forEach((f, i) => { f.id = i; });
   const longueur = (canal.features[0]?.properties as { longueur_m?: number } | null)?.longueur_m ?? 0;
   return {
     epoques: ep.epoques, sources: src.sources, canal, grille, communes, frontieres: fr.frontieres, bande,
-    annotations: ann, suggestions: sugg, pois: pois.pois ?? [], longueur_m: longueur,
+    annotations: ann, suggestions: sugg, pois: pois.pois ?? [], indicateurs: ind, longueur_m: longueur, fictif,
   };
 }
 

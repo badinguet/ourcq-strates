@@ -6,7 +6,7 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; }
-#app { position: fixed; inset: 0 0 var(--h-pied) 0; display: grid; grid-template-rows: var(--h-entete) 1fr; grid-template-columns: 1fr auto; }
+#app { position: fixed; inset: 0 0 var(--h-pied) 0; display: grid; grid-template-rows: var(--h-entete) minmax(0, 1fr) auto; grid-template-columns: minmax(0, 1fr) auto; }
 .chargement { padding: 2rem; }
 a { color: var(--accent); }
 code { font-size: .85em; }
@@ -23,8 +23,9 @@ code { font-size: .85em; }
 .btn { font: inherit; font-size: .85rem; padding: .3rem .6rem; border: 1px solid #888; border-radius: 4px; background: #2d2d2a; color: #fff; cursor: pointer; }
 .btn:hover { background: #3c3c38; }
 
-.zone-carte { position: relative; overflow: hidden; grid-column: 1; }
+.zone-carte { position: relative; overflow: hidden; grid-column: 1; grid-row: 2; }
 .zone-carte > .carte { position: absolute; inset: 0; }
+.zone-carte.simple #carteA .maplibregl-control-container { display: none; } /* carte cachée en vue simple */
 .volet { position: absolute; top: 0; bottom: 0; width: 4px; margin-left: -2px; background: #fff; box-shadow: 0 0 4px rgba(0,0,0,.6); cursor: ew-resize; z-index: 3; touch-action: none; }
 .volet .poignee { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 34px; height: 34px; border-radius: 50%; background: #fff; color: #1d1d1b; display: grid; place-items: center; font-weight: 700; box-shadow: 0 1px 4px rgba(0,0,0,.5); }
 .etiquette { position: absolute; top: .6rem; z-index: 2; background: rgba(29,29,27,.85); color: #fff; padding: .25rem .5rem; border-radius: 4px; font-size: .85rem; pointer-events: none; }
@@ -32,7 +33,7 @@ code { font-size: .85em; }
 .maplibregl-ctrl-bottom-left .maplibregl-ctrl-attrib { max-width: 45vw; } .etiquette-b { right: .6rem; }
 .infobulle { position: absolute; z-index: 4; pointer-events: none; background: rgba(255,255,255,.95); border: 1px solid var(--ligne); border-radius: 4px; padding: .35rem .5rem; font-size: .8rem; max-width: 260px; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
 
-.panneau { grid-column: 2; width: var(--l-panneau); overflow-y: auto; background: #fff; border-left: 1px solid var(--ligne); transition: width .2s; }
+.panneau { grid-column: 2; grid-row: 2 / 4; width: var(--l-panneau); overflow-y: auto; background: #fff; border-left: 1px solid var(--ligne); transition: width .2s; }
 .panneau.replie { width: 0; border: 0; }
 .encart { padding: .7rem .9rem; border-bottom: 1px solid var(--ligne); }
 .encart h3 { margin: 0 0 .4rem; font-size: .95rem; }
@@ -62,6 +63,44 @@ dt { color: var(--discret); } dd { margin: 0; overflow-wrap: anywhere; }
 .tab-sources th, .tab-sources td { border-bottom: 1px solid var(--ligne); padding: .35rem; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
 .tab-sources th:nth-child(1) { width: 30%; } .tab-sources th:nth-child(5) { width: 6.5rem; }
 
+/* ---------- diagramme du canal déroulé ---------- */
+.bande-diagramme { grid-column: 1; grid-row: 3; position: relative; background: #fff; border-top: 2px solid #1d1d1b; padding: .3rem .6rem .2rem; }
+.diag-entete { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-size: .9rem; }
+.btn-clair { margin-left: auto; background: #fff; color: #1d1d1b; border-color: #bbb; padding: .1rem .5rem; font-size: .78rem; }
+.btn-clair:hover { background: #f0eee8; }
+.bande-diagramme.replie .diag-corps, .bande-diagramme.replie .diag-legende { display: none; }
+.diag-legende { list-style: none; display: flex; flex-wrap: wrap; gap: .15rem .8rem; padding: 0; margin: .25rem 0 .1rem; font-size: .75rem; }
+.diag-legende .carre { margin-right: .25rem; }
+.carre-hachure { background-image: repeating-linear-gradient(45deg, rgba(255,255,255,.75) 0 2px, transparent 2px 5px); }
+.carre-nodata { background: repeating-linear-gradient(45deg, #b9b5ab 0 2px, #f4f2ed 2px 5px); }
+.diag-corps { position: relative; }
+.diag-defile { overflow-x: auto; overflow-y: hidden; }
+.diag-defile svg { display: block; font-size: 11px; }
+.diag-communes text { fill: var(--discret); font-size: 11px; }
+.diag-communes line { stroke: #1d1d1b; stroke-width: 1; stroke-dasharray: 3 3; }
+.diag-ep-id { font-weight: 700; fill: var(--texte); }
+.diag-ep-lib { fill: var(--discret); font-size: 10px; }
+.diag-rive { fill: var(--discret); font-size: 9px; }
+.diag-vide { fill: var(--discret); font-size: 11px; font-style: italic; pointer-events: none; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
+.diag-cel { cursor: pointer; }
+.diag-cel:hover, .diag-cel.sel { stroke: #ff2d55; stroke-width: 2; }
+.diag-axe text { fill: var(--discret); }
+.diag-axe path, .diag-axe line { stroke: #bbb; }
+.bande-diagramme .infobulle { position: absolute; }
+.ind-barres { display: grid; gap: .3rem; margin: .4rem 0; }
+.ind-ligne { display: grid; grid-template-columns: 2rem 1fr 3rem; align-items: center; gap: .4rem; font-size: .8rem; }
+.ind-ep { font-weight: 700; }
+.ind-barre { display: flex; gap: 2px; height: 16px; border-radius: 3px; overflow: hidden; font-size: .72rem; line-height: 16px; }
+.ind-seg { min-width: 2px; }
+.ind-seg:first-child { border-radius: 3px 0 0 3px; } .ind-seg:last-child { border-radius: 0 3px 3px 0; }
+.ind-vide { background: #ebe8e1; color: var(--discret); padding-left: .4rem; font-style: italic; }
+.ind-nodata { background: repeating-linear-gradient(45deg, #b9b5ab 0 2px, #f4f2ed 2px 6px); color: #4a4a46; padding-left: .4rem; font-style: italic; }
+.ind-couv { text-align: right; color: var(--discret); }
+.tab-ind { border-collapse: collapse; font-size: .75rem; }
+.tab-ind th, .tab-ind td { border-bottom: 1px solid var(--ligne); padding: .2rem .3rem; text-align: right; white-space: nowrap; }
+.tab-ind th:first-child, .tab-ind td:first-child { text-align: left; }
+.banniere-fictif { position: absolute; top: 2.6rem; left: 50%; transform: translateX(-50%); z-index: 6; background: #b00020; color: #fff; font-weight: 700; padding: .2rem .7rem; border-radius: 4px; font-size: .8rem; pointer-events: none; max-width: 90%; text-align: center; }
+
 @media (max-width: 700px) {
   :root { --h-entete: auto; --l-panneau: 100vw; }
   #app { grid-template-rows: auto 1fr; grid-template-columns: 1fr; }
@@ -73,6 +112,9 @@ dt { color: var(--discret); } dd { margin: 0; overflow-wrap: anywhere; }
   .ctl select { max-width: 9.5rem; font-size: .8rem; }
   .btn { font-size: .78rem; padding: .25rem .45rem; }
   .zone-carte { grid-row: 2; grid-column: 1; }
+  .bande-diagramme { grid-row: 3; padding: .2rem .4rem; }
+  .diag-entete .discret { display: none; }
+  .diag-legende { font-size: .68rem; gap: .1rem .5rem; max-height: 2.6rem; overflow-y: auto; }
   .panneau { position: fixed; left: 0; right: 0; bottom: var(--h-pied); max-height: 55vh; width: 100%; border-left: 0; border-top: 2px solid #1d1d1b; z-index: 7; box-shadow: 0 -4px 12px rgba(0,0,0,.25); }
   .panneau.replie { width: 100%; max-height: 0; border: 0; }
   .legende { columns: 1; }

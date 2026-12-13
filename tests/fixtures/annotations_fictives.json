@@ -1,0 +1,1957 @@
+{
+ "_avertissement": "DONNÉES FICTIVES — tests uniquement, ne jamais publier ni copier dans data/",
+ "version": 1,
+ "fictif": true,
+ "annotations": {
+  "E1": {
+   "S000-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S000-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S001-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S001-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S002-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S002-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S003-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S003-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S004-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S004-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S005-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S005-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S006-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S006-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S007-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S007-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S008-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S008-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S009-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S009-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S010-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S010-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S011-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S011-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S012-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S012-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S013-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S013-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S014-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S014-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S015-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S015-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S016-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S016-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S017-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S017-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S018-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S018-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S019-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S019-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S020-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S020-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S021-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S021-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S022-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S022-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S023-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S023-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S024-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S024-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S025-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S025-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S026-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S026-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S027-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S027-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S028-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S028-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S029-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S029-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S030-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S030-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S031-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S031-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S032-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S032-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S033-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S033-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S034-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S034-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S035-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S035-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S036-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S036-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S037-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S037-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S038-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S038-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   }
+  },
+  "E3": {
+   "S000-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S000-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S001-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S001-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S002-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S002-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S004-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S004-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S005-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S005-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S006-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S006-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S008-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S008-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S009-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S009-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S010-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S010-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S012-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S012-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S013-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S013-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S014-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S014-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S016-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S016-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S017-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S017-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S018-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S018-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S020-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S020-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S021-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S021-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S022-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S022-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S024-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S024-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S025-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S025-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S026-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S026-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S028-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S028-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S029-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S029-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S030-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S030-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S032-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S032-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S033-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S033-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S034-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S034-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S036-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S036-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S037-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S037-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S038-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S038-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   }
+  },
+  "E5": {
+   "S000-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S000-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S001-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S001-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S002-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S002-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S003-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S003-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S004-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S004-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S005-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": false,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S005-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": false,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S006-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S006-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S007-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S007-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S008-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S008-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S009-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S009-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S010-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S010-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S011-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S011-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S012-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S012-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S013-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S013-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S014-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S014-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S015-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S015-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S016-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S016-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S017-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S017-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S018-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S018-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S019-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S019-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S020-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S020-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S021-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S021-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S022-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S022-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S023-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S023-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S024-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S024-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S025-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S025-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S026-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S026-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S027-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S027-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S028-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S028-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S029-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S029-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S030-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S030-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S031-N": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S031-S": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S032-N": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S032-S": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S033-N": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S033-S": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S034-N": {
+    "classe": 1,
+    "classe2": 2,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S034-S": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S035-N": {
+    "classe": 4,
+    "classe2": 2,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S035-S": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S036-N": {
+    "classe": 7,
+    "classe2": 2,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S036-S": {
+    "classe": 0,
+    "classe2": null,
+    "confiance": "incertain",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S037-N": {
+    "classe": 2,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S037-S": {
+    "classe": 3,
+    "classe2": null,
+    "confiance": "sûr",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S038-N": {
+    "classe": 5,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   },
+   "S038-S": {
+    "classe": 6,
+    "classe2": null,
+    "confiance": "probable",
+    "note": "FICTIF",
+    "valide": true,
+    "origine": "manuelle",
+    "maj": "2000-01-01T00:00:00Z"
+   }
+  }
+ }
+}
