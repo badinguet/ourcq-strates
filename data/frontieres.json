@@ -1,0 +1,1068 @@
+{
+  "genere_le": "2026-12-13",
+  "frontieres": [
+    {
+      "pk_m": 2450.0,
+      "de": "Paris",
+      "vers": "Pantin",
+      "lon": 2.39686,
+      "lat": 48.89606,
+      "statut": "FAIT",
+      "note": "Intersection de l'axe avec les contours communaux (ADMIN EXPRESS)."
+    },
+    {
+      "pk_m": 4475.0,
+      "de": "Pantin",
+      "vers": "Bobigny",
+      "lon": 2.42415,
+      "lat": 48.896261,
+      "statut": "FAIT",
+      "note": "Intersection de l'axe avec les contours communaux (ADMIN EXPRESS)."
+    },
+    {
+      "pk_m": 7355.0,
+      "de": "Bobigny",
+      "vers": "Noisy-le-Sec",
+      "lon": 2.461819,
+      "lat": 48.903523,
+      "statut": "FAIT",
+      "note": "Intersection de l'axe avec les contours communaux (ADMIN EXPRESS)."
+    },
+    {
+      "pk_m": 7990.0,
+      "de": "Noisy-le-Sec",
+      "vers": "Bobigny",
+      "lon": 2.470096,
+      "lat": 48.905202,
+      "statut": "FAIT",
+      "note": "Intersection de l'axe avec les contours communaux (ADMIN EXPRESS)."
+    },
+    {
+      "pk_m": 8060.0,
+      "de": "Bobigny",
+      "vers": "Bondy",
+      "lon": 2.471015,
+      "lat": 48.905372,
+      "statut": "FAIT",
+      "note": "Intersection de l'axe avec les contours communaux (ADMIN EXPRESS)."
+    },
+    {
+      "pk_m": 9575.0,
+      "de": "Bondy",
+      "vers": "Les Pavillons-sous-Bois",
+      "lon": 2.490779,
+      "lat": 48.909353,
+      "statut": "FAIT",
+      "note": "Intersection de l'axe avec les contours communaux (ADMIN EXPRESS)."
+    }
+  ],
+  "troncons": [
+    {
+      "commune": "Paris",
+      "pk_debut_m": 0.0,
+      "pk_fin_m": 2445.0
+    },
+    {
+      "commune": "Pantin",
+      "pk_debut_m": 2450.0,
+      "pk_fin_m": 4470.0
+    },
+    {
+      "commune": "Bobigny",
+      "pk_debut_m": 4475.0,
+      "pk_fin_m": 7350.0
+    },
+    {
+      "commune": "Noisy-le-Sec",
+      "pk_debut_m": 7355.0,
+      "pk_fin_m": 7985.0
+    },
+    {
+      "commune": "Bobigny",
+      "pk_debut_m": 7990.0,
+      "pk_fin_m": 8055.0
+    },
+    {
+      "commune": "Bondy",
+      "pk_debut_m": 8060.0,
+      "pk_fin_m": 9570.0
+    },
+    {
+      "commune": "Les Pavillons-sous-Bois",
+      "pk_debut_m": 9575.0,
+      "pk_fin_m": 9706.3
+    }
+  ],
+  "rives": [
+    {
+      "pk_m": 25,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 75,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 125,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 175,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 225,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 275,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 325,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 375,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 425,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 475,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 525,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 575,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 625,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 675,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 725,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 775,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 825,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 875,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 925,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 975,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1025,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1075,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1125,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1175,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1225,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1275,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1325,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1375,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1425,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1475,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1525,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1575,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1625,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1675,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1725,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1775,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1825,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1875,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1925,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 1975,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2025,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2075,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2125,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2175,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2225,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2275,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2325,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2375,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2425,
+      "nord": "Paris",
+      "sud": "Paris"
+    },
+    {
+      "pk_m": 2475,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2525,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2575,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2625,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2675,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2725,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2775,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2825,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2875,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2925,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 2975,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3025,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3075,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3125,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3175,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3225,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3275,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3325,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3375,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3425,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3475,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3525,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3575,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3625,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3675,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3725,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3775,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3825,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3875,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3925,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 3975,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4025,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4075,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4125,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4175,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4225,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4275,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4325,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4375,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4425,
+      "nord": "Pantin",
+      "sud": "Pantin"
+    },
+    {
+      "pk_m": 4475,
+      "nord": "Pantin",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4525,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4575,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4625,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4675,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4725,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4775,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4825,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4875,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4925,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 4975,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5025,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5075,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5125,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5175,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5225,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5275,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5325,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5375,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5425,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5475,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5525,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5575,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5625,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5675,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5725,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5775,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5825,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5875,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5925,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 5975,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6025,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6075,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6125,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6175,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6225,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6275,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6325,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6375,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6425,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6475,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6525,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6575,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6625,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6675,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6725,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6775,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6825,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6875,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6925,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 6975,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7025,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7075,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7125,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7175,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7225,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7275,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7325,
+      "nord": "Bobigny",
+      "sud": "Bobigny"
+    },
+    {
+      "pk_m": 7375,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7425,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7475,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7525,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7575,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7625,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7675,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7725,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7775,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7825,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7875,
+      "nord": "Noisy-le-Sec",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7925,
+      "nord": "Bobigny",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 7975,
+      "nord": "Bobigny",
+      "sud": "Noisy-le-Sec"
+    },
+    {
+      "pk_m": 8025,
+      "nord": "Bobigny",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8075,
+      "nord": "Bobigny",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8125,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8175,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8225,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8275,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8325,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8375,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8425,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8475,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8525,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8575,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8625,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8675,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8725,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8775,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8825,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8875,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8925,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 8975,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9025,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9075,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9125,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9175,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9225,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9275,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9325,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9375,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9425,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9475,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9525,
+      "nord": "Bondy",
+      "sud": "Bondy"
+    },
+    {
+      "pk_m": 9575,
+      "nord": "Bondy",
+      "sud": "Les Pavillons-sous-Bois"
+    },
+    {
+      "pk_m": 9625,
+      "nord": "Les Pavillons-sous-Bois",
+      "sud": "Les Pavillons-sous-Bois"
+    },
+    {
+      "pk_m": 9675,
+      "nord": "Les Pavillons-sous-Bois",
+      "sud": "Les Pavillons-sous-Bois"
+    }
+  ]
+}

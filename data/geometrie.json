@@ -1,0 +1,74 @@
+{
+  "genere_le": "2026-12-13",
+  "axe": {
+    "source": "IGN BD TOPO® (troncon_hydrographique)",
+    "source_retenue": "bdtopo",
+    "diagnostic": {
+      "osm": {
+        "longueur_m": 9948,
+        "atteint_bassin": false,
+        "traverse_Bondy": true
+      },
+      "bdtopo": {
+        "longueur_m": 14095,
+        "atteint_bassin": true,
+        "traverse_Bondy": true
+      }
+    },
+    "pk0_offset_sur_axe_brut_m": 169.7,
+    "fin_axe_dans_commune_m": 9571.3,
+    "fin_rive_dans_commune_m": 9706.3,
+    "longueur_m": 9706.3,
+    "provenance_telechargements": {
+      "communes": {
+        "source": "geo_api_gouv",
+        "statut": "prévu",
+        "detail": "geo.api.gouv.fr (contours issus d'ADMIN EXPRESS)"
+      },
+      "osm_telechargement": {
+        "reussi_cette_fois": false,
+        "extrait_present": true
+      }
+    }
+  },
+  "communes_traversees": [
+    "Paris",
+    "Pantin",
+    "Bobigny",
+    "Noisy-le-Sec",
+    "Bondy",
+    "Les Pavillons-sous-Bois"
+  ],
+  "communes_attendues": [
+    "Paris",
+    "Pantin",
+    "Bobigny",
+    "Noisy-le-Sec",
+    "Bondy"
+  ],
+  "ecarts": {
+    "en_plus": [
+      "Les Pavillons-sous-Bois"
+    ],
+    "manquantes": []
+  },
+  "communes_dans_la_grille": [
+    "Bobigny",
+    "Bondy",
+    "Les Pavillons-sous-Bois",
+    "Noisy-le-Sec",
+    "Pantin",
+    "Paris",
+    "Romainville"
+  ],
+  "cellules": {
+    "total": 78,
+    "par_rive": {
+      "nord": 39,
+      "sud": 39
+    },
+    "segments": 39,
+    "pas_m": 250,
+    "profondeur_m": 300
+  }
+}
