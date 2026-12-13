@@ -1,0 +1,11 @@
+{
+  "communes": {
+    "source": "geo_api_gouv",
+    "statut": "prévu",
+    "detail": "geo.api.gouv.fr (contours issus d'ADMIN EXPRESS)"
+  },
+  "osm_telechargement": {
+    "reussi_cette_fois": false,
+    "extrait_present": true
+  }
+}

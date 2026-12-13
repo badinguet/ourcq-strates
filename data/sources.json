@@ -1,0 +1,132 @@
+{
+  "_doc": "Toute donnée affichée doit renvoyer à une entrée de ce fichier.",
+  "sources": {
+    "ign_GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10": {
+      "titre": "Carte de l'état-major - environs de Paris (1818 - 1824)",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-EM-10K",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+      "usage": "Fond raster de l'époque E1 (WMTS GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10)",
+      "consulte_le": "2026-12-12",
+      "note": "Le SCAN État-major® 10K est une carte numérique obtenue par l’assemblage de dessins-minutes d’État-major au 1 : 10 000 du 19ème siècle.\n\nCette carte est utile pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au XIXème siècle et comparer avec aujourd’hui. \n\nLes levés initiaux ont été réalisés entre 1818 et 1866 avant d’être complétés par des mises à jour partielles (ajouts des voies de chemins de fer notamment) jusqu’en 1889.\n\nLe produit couvre seulement une partie de la région Île-de-France."
+    },
+    "ign_GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40": {
+      "titre": "Carte de l'état-major (1820-1866)",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-EM-40K",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+      "usage": "Fond raster de l'époque E1 (WMTS GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40)",
+      "consulte_le": "2026-12-12",
+      "note": "Le SCAN État-major® 40K est une carte numérique obtenue par l’assemblage de dessins-minutes d’État-major au 1 : 40 000 du 19ème siècle. \n\nCette carte est utile pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au XIXème siecle et comparer avec aujourd’hui. \n\nLes levés initiaux ont été réalisés entre 1825 et 1866 avant d’être complétés par des mises à jour partielles (ajouts des voies de chemins de fer notamment) jusqu’en 1889. En fonction des dessins-minutes d’origine, la représentation cartographiq"
+    },
+    "ign_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965": {
+      "titre": "Photographies aériennes 1950-1965",
+      "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO-HISTO",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+      "usage": "Fond raster de l'époque E3 (WMTS ORTHOIMAGERY.ORTHOPHOTOS.1950-1965)",
+      "consulte_le": "2026-12-12",
+      "note": "La BD ORTHO® Historique est une collection d’ortho images historiques géoréférencées numérisées et assemblées à partir des anciennes acquisitions aériennes de l’IGN, des années 1950 aux années 1995.\n\nCes images aériennes sont utiles pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au milieu et à la fin du XXème siècle et comparer avec aujourd’hui.\n\nSeul un millésime (1950-1965) en niveaux de gris est aujourd’hui complet sur le territoire. D’autres sont en cours de constitution. Le produit couvre l'"
+    },
+    "ign_ORTHOIMAGERY.ORTHOPHOTOS.1965-1980": {
+      "titre": "Photographies aériennes 1965-1980",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO-HISTO",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+      "usage": "Fond raster de l'époque E4 (WMTS ORTHOIMAGERY.ORTHOPHOTOS.1965-1980)",
+      "consulte_le": "2026-12-12",
+      "note": "La BD ORTHO® Historique est une collection d’ortho images historiques géoréférencées numérisées et assemblées à partir des anciennes acquisitions aériennes de l’IGN, des années 1950 aux années 1995.\n\nCes images aériennes sont utiles pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au milieu et à la fin du XXème siècle et comparer avec aujourd’hui.\n\nSeul un millésime (1950-1965) en niveaux de gris est aujourd’hui complet sur le territoire. D’autres sont en cours de constitution. Le produit couvre l'"
+    },
+    "ign_ORTHOIMAGERY.ORTHOPHOTOS": {
+      "titre": "Photographies aériennes",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+      "usage": "Fond raster de l'époque E5 (WMTS ORTHOIMAGERY.ORTHOPHOTOS)",
+      "consulte_le": "2026-12-12",
+      "note": "La BD ORTHO® est le référentiel national d'orthoimages aériennes produit par l'IGN à partir de prises de vues réalisées par avion \n\nCe produit constitue la donnée de référence pour la cartographie du territoire français : il est utilisé comme fond de plan dans les SIG, comme données d'entrée pour la mise à jour de la base de données topographiques de l’IGN, pour la production de l'OCS GE (Occupation du Sol Grande Echelle), ou encore comme référence pour la production du RPG (Registre Parcellaire Graphique). \n\nL'IGN assure le calage précis des images aériennes sur le Référentiel Grande Echelle,"
+    },
+    "ign_HR.ORTHOIMAGERY.ORTHOPHOTOS": {
+      "titre": "Ortho 20 cm",
+      "url": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+      "usage": "Fond raster de l'époque E5 (WMTS HR.ORTHOIMAGERY.ORTHOPHOTOS)",
+      "consulte_le": "2026-12-12",
+      "note": "La BD ORTHO® est le référentiel national d'orthoimages aériennes produit par l'IGN à partir de prises de vues réalisées par avion \n\nCe produit constitue la donnée de référence pour la cartographie du territoire français : il est utilisé comme fond de plan dans les SIG, comme données d'entrée pour la mise à jour de la base de données topographiques de l’IGN, pour la production de l'OCS GE (Occupation du Sol Grande Echelle), ou encore comme référence pour la production du RPG (Registre Parcellaire Graphique). \n\nL'IGN assure le calage précis des images aériennes sur le Référentiel Grande Echelle,"
+    },
+    "ign_wmts_capabilities": {
+      "titre": "GetCapabilities WMTS de la Géoplateforme",
+      "url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0 (selon fiches CSW)",
+      "usage": "Découverte des couches et paramètres de service",
+      "consulte_le": "2026-12-12"
+    },
+    "osm": {
+      "titre": "OpenStreetMap — Canal de l'Ourcq et plans d'eau (Overpass)",
+      "url": "https://www.openstreetmap.org/copyright",
+      "producteur": "Contributeurs OpenStreetMap",
+      "licence": "ODbL 1.0",
+      "usage": "Contrôle croisé de l'axe ; préremplissage E5 si disponible",
+      "consulte_le": "2026-12-12"
+    },
+    "geo_api_gouv": {
+      "titre": "API Découpage administratif (geo.api.gouv.fr)",
+      "url": "https://geo.api.gouv.fr/decoupage-administratif",
+      "producteur": "DINUM / IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Contours communaux",
+      "consulte_le": "2026-12-12"
+    },
+    "ign_adminexpress": {
+      "titre": "ADMIN EXPRESS COG — communes (WFS Géoplateforme)",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_ADMIN-EXPRESS-COG",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Contours communaux",
+      "consulte_le": "2026-12-12"
+    },
+    "ign_bdtopo_hydro": {
+      "titre": "BD TOPO® — tronçons et surfaces hydrographiques (WFS Géoplateforme)",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Axe du canal et surface en eau",
+      "consulte_le": "2026-12-12"
+    },
+    "apur_Atlas_departement_de_Seine_1895_Paris_et_environs": {
+      "titre": "Atlas du département de la Seine, 1895 ; couche utilisée dans l'application \"Plans historiques\"",
+      "url": "https://carto2.apur.org/apur/rest/services/PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs/MapServer",
+      "producteur": "Apur (copyright du service : Apur, IGN)",
+      "licence": "ODbL (d'après la fiche du géocatalogue APUR — non relue directement, à confirmer)",
+      "usage": "Fond raster de l'époque E2 (ArcGIS export)",
+      "consulte_le": "2026-12-12",
+      "note": "Fiche descriptive : https://geocatalogue.apur.org/catalogue/srv/api/records/a08c9f45-fa87-4715-b5b4-7cd5afe56694"
+    },
+    "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965": {
+      "titre": "Graphe de mosaïquage — Photographies aériennes 1950-1965",
+      "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&REQUEST=GetCapabilities",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Dates des prises de vue sur le corridor (ORTHOIMAGERY.ORTHOPHOTOS.1950-1965)",
+      "consulte_le": "2026-12-12"
+    },
+    "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS.1965-1980": {
+      "titre": "Graphe de mosaïquage — Photographies aériennes 1965-1980",
+      "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&REQUEST=GetCapabilities",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Dates des prises de vue sur le corridor (ORTHOIMAGERY.ORTHOPHOTOS.1965-1980)",
+      "consulte_le": "2026-12-12"
+    },
+    "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS": {
+      "titre": "Graphe de mosaïquage — Photographies aériennes",
+      "url": "https://data.geopf.fr/wfs/ows?SERVICE=WFS&REQUEST=GetCapabilities",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Dates des prises de vue sur le corridor (ORTHOIMAGERY.ORTHOPHOTOS)",
+      "consulte_le": "2026-12-12"
+    }
+  }
+}

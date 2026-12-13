@@ -1,0 +1,96 @@
+{
+  "_doc": "Paramètres réglables du projet. Les distances sont en mètres (Lambert-93).",
+  "crs_travail": "EPSG:2154",
+  "crs_web": "EPSG:4326",
+  "bande_carte_m": 500,
+  "bande_grille_m": 300,
+  "pas_segment_m": 250,
+  "communes_attendues": [
+    "Paris",
+    "Pantin",
+    "Bobigny",
+    "Noisy-le-Sec",
+    "Bondy"
+  ],
+  "commune_fin": "Bondy",
+  "departements": [
+    "75",
+    "93"
+  ],
+  "bbox_recherche_wgs84": [
+    2.355,
+    48.87,
+    2.54,
+    48.92
+  ],
+  "nom_canal": "Canal de l'Ourcq",
+  "nom_bassin": "Bassin de la Villette",
+  "wmts_url": "https://data.geopf.fr/wmts",
+  "wfs_url": "https://data.geopf.fr/wfs/ows",
+  "overpass_url": "https://overpass-api.de/api/interpreter",
+  "zoom_apercu": 16,
+  "epoques": [
+    {
+      "id": "E1",
+      "libelle": "vers 1820–1866",
+      "indispensable": true,
+      "candidats": [
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10",
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40"
+      ],
+      "mots_cles": [
+        "ETATMAJOR"
+      ]
+    },
+    {
+      "id": "E2",
+      "libelle": "vers 1895–1900",
+      "indispensable": false,
+      "candidats": [],
+      "mots_cles": [
+        "ATLAS",
+        "1900"
+      ],
+      "arcgis": {
+        "serveur": "https://carto2.apur.org/apur/rest/services",
+        "dossier": "PLANS_HISTORIQUES",
+        "motif": "(?i)atlas.*seine.*189",
+        "portail": "https://opendata.apur.org"
+      }
+    },
+    {
+      "id": "E3",
+      "libelle": "1950–1965",
+      "indispensable": true,
+      "candidats": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965"
+      ],
+      "mots_cles": [
+        "ORTHOPHOTOS.1950-1965"
+      ]
+    },
+    {
+      "id": "E4",
+      "libelle": "1965–1980",
+      "indispensable": false,
+      "candidats": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980"
+      ],
+      "mots_cles": [
+        "1965-1980"
+      ]
+    },
+    {
+      "id": "E5",
+      "libelle": "aujourd'hui",
+      "indispensable": true,
+      "candidats": [
+        "ORTHOIMAGERY.ORTHOPHOTOS",
+        "HR.ORTHOIMAGERY.ORTHOPHOTOS"
+      ],
+      "mots_cles": [
+        "ORTHOPHOTOS"
+      ]
+    }
+  ]
+}

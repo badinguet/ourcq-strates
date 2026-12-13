@@ -1,0 +1,57 @@
+# PROGRESS — Ourcq, strates
+
+Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
+
+## État des phases
+
+| Phase | État |
+|---|---|
+| 0 — Mise en place et découverte | terminée (pas de blocage : porte A non déclenchée) |
+| 1 — Géométrie | terminée, tests verts |
+| 2 — Carte | en cours |
+| 3 — Annotation + préremplissage E5 | à faire, puis **porte B** |
+| 4 — Indicateurs + diagramme | après la porte B |
+| 5 — Fiches, QA, build | après la porte B |
+
+## Phase 0 — découverte (2026-12-12)
+
+### Réseau de l'environnement de travail
+- Hôtes autorisés à la demande : `data.geopf.fr`, `overpass-api.de`, `geo.api.gouv.fr`, `opendata.apur.org`, `api.bdnb.io`, `carto2.apur.org`.
+- **Overpass (overpass-api.de) est instable** depuis l'environnement : une requête a réussi, puis une vingtaine d'échecs (« connexion réinitialisée » au niveau du tunnel de sortie). geo.api.gouv.fr a été intermittent mais a répondu.
+- `geocatalogue.apur.org` et `www.apur.org` ne sont pas joignables (ni depuis le conteneur, ni par l'outil de lecture web).
+
+### Couches retenues (fait foi : `config/layers.json`, généré par `pipeline/discover.py`)
+| Époque | Couche | Couverture du corridor | Dates (FAIT) |
+|---|---|---|---|
+| E1 | `GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10` (repli `ETATMAJOR40` aussi couvrant) | complète (3/3 points) | Titre GetCapabilities : « environs de Paris (1818 - 1824) » ; fiche CSW : levés initiaux 1818–1866, mises à jour partielles (voies ferrées notamment) jusqu'en 1889 |
+| E2 | APUR `PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs` (ArcGIS, opération `export`) | partielle (voir plus bas) | « Atlas du département de la Seine, 1895 » (description du service) |
+| E3 | `ORTHOIMAGERY.ORTHOPHOTOS.1950-1965` | complète | **Sur le corridor : prises de vue de 1949** (graphe de mosaïquage : vol du 1949-06-16 au 1949-07-27 ; graphes départementaux 75 et 93 : mission 1949) |
+| E4 | `ORTHOIMAGERY.ORTHOPHOTOS.1965-1980` | complète | Sur le corridor : mission 1965 (graphes départementaux 75 et 93 ; année seule) |
+| E5 | `ORTHOIMAGERY.ORTHOPHOTOS` (et `HR.ORTHOIMAGERY.ORTHOPHOTOS`) | complète | Sur le corridor : vols des 2024-08-12 et 2024-08-27 (graphe de mosaïquage BD ORTHO) |
+
+- Licence des couches IGN : « Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0) », lue dans chaque fiche CSW.
+- Les jeux de tuiles ne s'appellent pas `PM` mais `PM_6_16`, `PM_0_18`, `PM_3_18`, `PM_0_19`… : on utilise ceux annoncés par le GetCapabilities.
+- Vignettes de contrôle : `docs/apercus/` (+ `couverture.json`).
+
+### Décisions et replis
+1. **Axe du canal : BD TOPO au lieu d'OSM (repli).** L'extrait OSM obtenu (`waterway=canal` + `name="Canal de l'Ourcq"`) commence à la jonction avec le canal Saint-Denis : il manque le bassin de la Villette et ~640 m jusqu'au bassin (ces tronçons portent un autre nom ou aucun nom dans OSM). Overpass étant ensuite resté injoignable, l'axe complet est pris dans `BDTOPO_V3:troncon_hydrographique` (toponyme « Canal de l'Ourcq », bassin compris), et l'eau dans `BDTOPO_V3:surface_hydrographique`. L'extrait OSM est conservé dans `data/raw/` pour contrôle. `geometry.py` choisit automatiquement OSM si un extrait complet devient disponible.
+2. **Communes** : geo.api.gouv.fr a répondu ; ADMIN EXPRESS (WFS IGN) est codé en repli.
+3. **E2 conservée (bonus) avec réserves** :
+   - accès ouvert (service ArcGIS public, sans jeton, CORS autorisé) ;
+   - le service n'a pas de cache Web Mercator : on passe par `export` avec reprojection à la volée (`{bbox-epsg-3857}`), plus lent que des tuiles ;
+   - **couverture partielle** : l'atlas « Paris et environs » ne couvre pas tout Paris ; le PK 0 tombe dans une marge blanche de feuille ;
+   - **décalage de géoréférencement** mesuré à l'œil vers PK 7,3 km : ≈ 200–250 m entre le canal dessiné et l'axe actuel (identique en Lambert-93 et en Web Mercator, donc propre au calage de l'atlas). → annoter E2 en suivant le canal dessiné, pas la grille ; confiance plafonnée conseillée ;
+   - licence : voir « Non vérifié ».
+4. **E1** : un décalage d'environ 80 m entre le canal dessiné sur la minute d'état-major et l'axe actuel est visible au PK ~9 km (estimation visuelle).
+
+## Phase 1 — géométrie (2026-12-12)
+- Axe : 9 706 m, orienté ouest → est. PK 0 = sortie ouest de l'axe hors du polygone « Bassin de la Villette » (BD TOPO).
+- **Fin** : l'axe quitte Bondy à PK 9 571 m, mais la rive nord reste bondynoise jusqu'à PK 9 706 m (le canal y sert de limite avec Les Pavillons-sous-Bois). Pour inclure toute la rive bondynoise, l'axe est prolongé jusqu'à 9 706 m.
+- Communes traversées (calculées) : Paris, Pantin, Bobigny, Noisy-le-Sec, Bondy, **Les Pavillons-sous-Bois** (écart signalé : les 136 derniers mètres, voir ci-dessus). Bobigny est retraversée sur ~65 m entre Noisy-le-Sec et Bondy.
+- **Romainville** n'est pas traversée mais apparaît comme commune majoritaire de cellules de la grille (bande de 300 m).
+- Grille : 39 segments × 2 rives = 78 cellules. Partition par Voronoï sur l'axe densifié (pas de chevauchement), eau BD TOPO retirée.
+- Tests `pytest` : 9 verts.
+
+## Non vérifié
+- **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
+- Les décalages E1 (~80 m) et E2 (~200–250 m) sont des estimations visuelles ponctuelles, pas des mesures systématiques.

@@ -1,0 +1,367 @@
+{
+  "genere_le": "2026-12-13",
+  "points": {
+    "pk0": [
+      2.370406,
+      48.883073
+    ],
+    "milieu": [
+      2.429192,
+      48.896954
+    ],
+    "fin": [
+      2.49249,
+      48.909704
+    ]
+  },
+  "couches": {
+    "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10": {
+      "epoque": "E1",
+      "couvre_corridor": true,
+      "couverture": "complete",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 35.8,
+          "http": 200,
+          "fichier": "docs/apercus/E1_ETATMAJOR10_pk0.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 37.6,
+          "http": 200,
+          "fichier": "docs/apercus/E1_ETATMAJOR10_milieu.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 39.2,
+          "http": 200,
+          "fichier": "docs/apercus/E1_ETATMAJOR10_fin.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": null
+    },
+    "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40": {
+      "epoque": "E1",
+      "couvre_corridor": true,
+      "couverture": "complete",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 41.1,
+          "http": 200,
+          "fichier": "docs/apercus/E1_ETATMAJOR40_pk0.jpg",
+          "zoom": 15,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 36.3,
+          "http": 200,
+          "fichier": "docs/apercus/E1_ETATMAJOR40_milieu.jpg",
+          "zoom": 15,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 32.4,
+          "http": 200,
+          "fichier": "docs/apercus/E1_ETATMAJOR40_fin.jpg",
+          "zoom": 15,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": null
+    },
+    "PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs": {
+      "epoque": "E2",
+      "couvre_corridor": false,
+      "couverture": "partielle",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": true,
+          "transparent": 0.0,
+          "blanc": 0.716,
+          "noir": 0.0,
+          "ecart_type": 30.2,
+          "http": 200,
+          "fichier": "docs/apercus/E2_Atlas_departement_de_Seine_1895_Paris_et_environs_pk0.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 33.2,
+          "http": 200,
+          "fichier": "docs/apercus/E2_Atlas_departement_de_Seine_1895_Paris_et_environs_milieu.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 33.1,
+          "http": 200,
+          "fichier": "docs/apercus/E2_Atlas_departement_de_Seine_1895_Paris_et_environs_fin.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": {
+        "0": false,
+        "1": true,
+        "2": true,
+        "3": true,
+        "4": true,
+        "5": true,
+        "6": true,
+        "7": true,
+        "8": true,
+        "9": true,
+        "10": true,
+        "11": true,
+        "12": true,
+        "13": true,
+        "14": true,
+        "15": true,
+        "16": true,
+        "17": true,
+        "18": true,
+        "19": true,
+        "20": true,
+        "21": true,
+        "22": true,
+        "23": true,
+        "24": true,
+        "25": true,
+        "26": true,
+        "27": true,
+        "28": true,
+        "29": true,
+        "30": true,
+        "31": true,
+        "32": true,
+        "33": true,
+        "34": true,
+        "35": true,
+        "36": true,
+        "37": true,
+        "38": true
+      }
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965": {
+      "epoque": "E3",
+      "couvre_corridor": true,
+      "couverture": "complete",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 49.5,
+          "http": 200,
+          "fichier": "docs/apercus/E3_ORTHOPHOTOS_1950_1965_pk0.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 46.3,
+          "http": 200,
+          "fichier": "docs/apercus/E3_ORTHOPHOTOS_1950_1965_milieu.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 48.8,
+          "http": 200,
+          "fichier": "docs/apercus/E3_ORTHOPHOTOS_1950_1965_fin.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": null
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980": {
+      "epoque": "E4",
+      "couvre_corridor": true,
+      "couverture": "complete",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 39.8,
+          "http": 200,
+          "fichier": "docs/apercus/E4_ORTHOPHOTOS_1965_1980_pk0.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 39.9,
+          "http": 200,
+          "fichier": "docs/apercus/E4_ORTHOPHOTOS_1965_1980_milieu.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 47.8,
+          "http": 200,
+          "fichier": "docs/apercus/E4_ORTHOPHOTOS_1965_1980_fin.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": null
+    },
+    "ORTHOIMAGERY.ORTHOPHOTOS": {
+      "epoque": "E5",
+      "couvre_corridor": true,
+      "couverture": "complete",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 40.5,
+          "http": 200,
+          "fichier": "docs/apercus/E5_ORTHOPHOTOS_pk0.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 40.8,
+          "http": 200,
+          "fichier": "docs/apercus/E5_ORTHOPHOTOS_milieu.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 37.2,
+          "http": 200,
+          "fichier": "docs/apercus/E5_ORTHOPHOTOS_fin.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": null
+    },
+    "HR.ORTHOIMAGERY.ORTHOPHOTOS": {
+      "epoque": "E5",
+      "couvre_corridor": true,
+      "couverture": "complete",
+      "points": {
+        "pk0": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 40.5,
+          "http": 200,
+          "fichier": "docs/apercus/E5_HR_ORTHOPHOTOS_pk0.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "milieu": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 40.8,
+          "http": 200,
+          "fichier": "docs/apercus/E5_HR_ORTHOPHOTOS_milieu.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        },
+        "fin": {
+          "vide": false,
+          "partiel": false,
+          "transparent": 0.0,
+          "blanc": 0.0,
+          "noir": 0.0,
+          "ecart_type": 37.2,
+          "http": 200,
+          "fichier": "docs/apercus/E5_HR_ORTHOPHOTOS_fin.jpg",
+          "zoom": 16,
+          "tuiles_recues": 9
+        }
+      },
+      "segments": null
+    }
+  }
+}

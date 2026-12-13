@@ -1,0 +1,1300 @@
+{
+  "_doc": "Généré par pipeline/discover.py à partir du GetCapabilities. Ne pas éditer à la main.",
+  "genere_le": "2026-12-12",
+  "wmts_url": "https://data.geopf.fr/wmts",
+  "capabilities_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetCapabilities",
+  "epoques": {
+    "E1": {
+      "libelle": "vers 1820–1866",
+      "indispensable": true,
+      "candidats_trouves": [
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10",
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40"
+      ],
+      "candidats_absents": [],
+      "correspondances_mots_cles": [
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10",
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40"
+      ],
+      "couches": [
+        {
+          "id": "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10",
+          "titre": "Carte de l'état-major - environs de Paris (1818 - 1824)",
+          "resume": "Carte des environs de Paris au 1 : 10 000 établie entre 1818 et 1824.",
+          "format": "image/jpeg",
+          "style": "normal",
+          "styles": [
+            "normal"
+          ],
+          "tile_matrix_set": "PM_6_16",
+          "zoom_min": 6,
+          "zoom_max": 16,
+          "bbox_wgs84": [
+            1.82682,
+            48.3847,
+            2.79738,
+            49.5142
+          ],
+          "metadonnees": [
+            "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_SCAN-EM-10K",
+            "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-EM-10K"
+          ],
+          "fiche_resume": "Le SCAN État-major® 10K est une carte numérique obtenue par l’assemblage de dessins-minutes d’État-major au 1 : 10 000 du 19ème siècle.\n\nCette carte est utile pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au XIXème siècle et comparer avec aujourd’hui. \n\nLes levés initiaux ont été réalisés entre 1818 et 1866 avant d’être complétés par des mises à jour partielles (ajouts des voies de chemins de fer notamment) jusqu’en 1889.\n\nLe produit couvre seulement une partie de la région Île-de-France.",
+          "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+          "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+          "attribution": "© IGN – Géoplateforme",
+          "tuile_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10&STYLE=normal&TILEMATRIXSET=PM_6_16&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+          "couverture": {
+            "couvre_corridor": true,
+            "etat": "complete",
+            "controle_le": "2026-12-13"
+          }
+        },
+        {
+          "id": "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40",
+          "titre": "Carte de l'état-major (1820-1866)",
+          "resume": "Carte française en couleurs du XIXè siècle en couleurs superposable aux cartes et données modernes.",
+          "format": "image/jpeg",
+          "style": "normal",
+          "styles": [
+            "normal"
+          ],
+          "tile_matrix_set": "PM_6_15",
+          "zoom_min": 6,
+          "zoom_max": 15,
+          "bbox_wgs84": [
+            -6.08889,
+            41.1844,
+            10.961,
+            51.2745
+          ],
+          "metadonnees": [
+            "https://cartes.gouv.fr/catalogue/dataset/IGNF_SCAN-EM-40K",
+            "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_SCAN-EM-40K",
+            "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-EM-40K"
+          ],
+          "fiche_resume": "Le SCAN État-major® 40K est une carte numérique obtenue par l’assemblage de dessins-minutes d’État-major au 1 : 40 000 du 19ème siècle. \n\nCette carte est utile pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au XIXème siecle et comparer avec aujourd’hui. \n\nLes levés initiaux ont été réalisés entre 1825 et 1866 avant d’être complétés par des mises à jour partielles (ajouts des voies de chemins de fer notamment) jusqu’en 1889. En fonction des dessins-minutes d’origine, la représentation cartographique peut être différente. Le produit couvre l'ensemble du territoire français métropolitain de l’époque.",
+          "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+          "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+          "attribution": "© IGN – Géoplateforme",
+          "tuile_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40&STYLE=normal&TILEMATRIXSET=PM_6_15&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+          "couverture": {
+            "couvre_corridor": true,
+            "etat": "complete",
+            "controle_le": "2026-12-13"
+          }
+        }
+      ],
+      "couche_retenue": "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10"
+    },
+    "E2": {
+      "libelle": "vers 1895–1900",
+      "indispensable": false,
+      "candidats_trouves": [
+        "PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs"
+      ],
+      "candidats_absents": [],
+      "correspondances_mots_cles": [
+        "GEOGRAPHICALGRIDSYSTEMS.1900TYPEMAPS"
+      ],
+      "couches": [
+        {
+          "id": "PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs",
+          "type": "arcgis_export",
+          "titre": "Atlas du département de la Seine, 1895 ; couche utilisée dans l'application \"Plans historiques\"",
+          "resume": "//** NE PAS SUPPRIMER **// Atlas du département de la Seine, 1895 ; couche utilisée dans l'application \"Cassini | Grand Paris\"",
+          "format": "image/png",
+          "copyright": "Apur, IGN",
+          "srs_natif": {
+            "wkid": 102110,
+            "latestWkid": 2154
+          },
+          "etendue_native": {
+            "xmin": 639012.4262216336,
+            "ymin": 6846972.051471419,
+            "xmax": 669297.544407001,
+            "ymax": 6875459.2195187975,
+            "spatialReference": {
+              "wkid": 102110,
+              "latestWkid": 2154
+            }
+          },
+          "echelle_min": 250000,
+          "echelle_max": 1000,
+          "zoom_min": 10,
+          "zoom_max": 18,
+          "metadonnees": [
+            "https://carto2.apur.org/apur/rest/services/PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs/MapServer"
+          ],
+          "attribution": "© Apur, IGN – Atlas du département de la Seine",
+          "tuile_url": "https://carto2.apur.org/apur/rest/services/PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs/MapServer/export?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&f=image",
+          "licence": "ODbL (d'après la fiche du géocatalogue APUR — non relue directement, à confirmer)",
+          "licence_url": "https://geocatalogue.apur.org/catalogue/srv/api/records/a08c9f45-fa87-4715-b5b4-7cd5afe56694",
+          "licence_a_confirmer": true,
+          "couverture": {
+            "couvre_corridor": false,
+            "etat": "partielle",
+            "controle_le": "2026-12-13",
+            "segments_sans_donnee": [
+              0
+            ]
+          }
+        }
+      ],
+      "couche_retenue": "PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs"
+    },
+    "E3": {
+      "libelle": "1950–1965",
+      "indispensable": true,
+      "candidats_trouves": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965"
+      ],
+      "candidats_absents": [],
+      "correspondances_mots_cles": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965"
+      ],
+      "couches": [
+        {
+          "id": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+          "titre": "Photographies aériennes 1950-1965",
+          "resume": "Couverture en photographies aériennes de la France des années 50, telle qu'elle se présentait avant les grands aménagements des années 60. Cette couverture a été réalisée à partir des photographies aériennes historiques numérisées par l'IGN. Elle est disponible sur la France métropolitaine, les départements et régions d'Outre-Mer (la Guyane n'est que partiellement couverte) et les collectivités d'Outre-Mer sauf la Polynésie française. Les photographies sont orthorectifiées, c'est-à-dire corrigées des déformations dues à la prise de vue et au relief du terrain, et assemblées pour fournir une visualisation continue superposable avec le Référentiel à Grande Echelle (RGE®) ou les cartes.",
+          "format": "image/png",
+          "style": "BDORTHOHISTORIQUE",
+          "styles": [
+            "BDORTHOHISTORIQUE",
+            "normal"
+          ],
+          "tile_matrix_set": "PM_0_18",
+          "zoom_min": 0,
+          "zoom_max": 18,
+          "bbox_wgs84": [
+            -67.7214,
+            -21.4013,
+            55.8464,
+            51.0945
+          ],
+          "metadonnees": [
+            "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO-HISTO",
+            "https://cartes.gouv.fr/catalogue/dataset/IGNF_BD-ORTHO-HISTO",
+            "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO-HISTO"
+          ],
+          "fiche_resume": "La BD ORTHO® Historique est une collection d’ortho images historiques géoréférencées numérisées et assemblées à partir des anciennes acquisitions aériennes de l’IGN, des années 1950 aux années 1995.\n\nCes images aériennes sont utiles pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au milieu et à la fin du XXème siècle et comparer avec aujourd’hui.\n\nSeul un millésime (1950-1965) en niveaux de gris est aujourd’hui complet sur le territoire. D’autres sont en cours de constitution. Le produit couvre l'ensemble du territoire français métropolitain et ultramarin (sauf la Polynésie Française, la Nouvelle-Calédonie et Wallis et Futuna).",
+          "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+          "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+          "attribution": "© IGN – Géoplateforme",
+          "tuile_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLE=BDORTHOHISTORIQUE&TILEMATRIXSET=PM_0_18&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+          "dates_corridor": {
+            "statut": "FAIT",
+            "source": "Graphes de mosaïquage IGN (WFS Géoplateforme) : ORTHOIMAGERY.ORTHOPHOTOS.1950-1965.GRAPHE-MOSAIQUAGE:graphe, ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1950-1965:graphe_bdortho",
+            "annees": [
+              "1949"
+            ],
+            "dates_precises": [
+              "1949-06-16",
+              "1949-07-27"
+            ],
+            "detail": [
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965.GRAPHE-MOSAIQUAGE:graphe",
+                "mission": "1949_F 2214-2414_P_25000",
+                "departement": null,
+                "dates": [
+                  "1949-06-16",
+                  "1949-07-27"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965.GRAPHE-MOSAIQUAGE:graphe",
+                "mission": "1949_F 2214-2414_P_25000",
+                "departement": null,
+                "dates": [
+                  "1949-06-16",
+                  "1949-07-27"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965.GRAPHE-MOSAIQUAGE:graphe",
+                "mission": "1949_F 2214-2414_P_25000",
+                "departement": null,
+                "dates": [
+                  "1949-06-16",
+                  "1949-07-27"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1950-1965:graphe_bdortho",
+                "mission": 1949,
+                "departement": "95",
+                "dates": [
+                  "1949-06-16"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1950-1965:graphe_bdortho",
+                "mission": 1949,
+                "departement": "93",
+                "dates": [
+                  "1949-01-01"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1950-1965:graphe_bdortho",
+                "mission": 1949,
+                "departement": "75",
+                "dates": [
+                  "1949-01-01"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1950-1965:graphe_bdortho",
+                "mission": 1949,
+                "departement": "77",
+                "dates": [
+                  "1949-06-16"
+                ]
+              }
+            ],
+            "controle_le": "2026-12-12",
+            "note": "Une date au 1er janvier dans un graphe départemental signifie que seule l'année est connue."
+          },
+          "couverture": {
+            "couvre_corridor": true,
+            "etat": "complete",
+            "controle_le": "2026-12-13"
+          }
+        }
+      ],
+      "couche_retenue": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965"
+    },
+    "E4": {
+      "libelle": "1965–1980",
+      "indispensable": false,
+      "candidats_trouves": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980"
+      ],
+      "candidats_absents": [],
+      "correspondances_mots_cles": [
+        "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980"
+      ],
+      "couches": [
+        {
+          "id": "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+          "titre": "Photographies aériennes 1965-1980",
+          "resume": "Couverture en photographies aériennes de la France des années 1965 à 1980. Cette couverture a été réalisée à partir des photographies aériennes historiques numérisées par l'IGN. Elle est disponible sur la France métropolitaine, les départements et régions d'Outre-Mer (la Guyane n'est que partiellement couverte) et les collectivités d'Outre-Mer sauf la Polynésie française. Les photographies sont orthorectifiées, c'est-à-dire corrigées des déformations dues à la prise de vue et au relief du terrain, et assemblées pour fournir une visualisation continue superposable avec le Référentiel à Grande Echelle (RGE®) ou les cartes.",
+          "format": "image/png",
+          "style": "BDORTHOHISTORIQUE",
+          "styles": [
+            "BDORTHOHISTORIQUE"
+          ],
+          "tile_matrix_set": "PM_3_18",
+          "zoom_min": 3,
+          "zoom_max": 18,
+          "bbox_wgs84": [
+            -67.7214,
+            -21.4013,
+            55.8464,
+            51.0945
+          ],
+          "metadonnees": [
+            "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO-HISTO",
+            "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO-HISTO"
+          ],
+          "fiche_resume": "La BD ORTHO® Historique est une collection d’ortho images historiques géoréférencées numérisées et assemblées à partir des anciennes acquisitions aériennes de l’IGN, des années 1950 aux années 1995.\n\nCes images aériennes sont utiles pour des études historiques, des analyses environnementales ou des projets d'aménagement du territoire, permettant de visualiser l'état des lieux au milieu et à la fin du XXème siècle et comparer avec aujourd’hui.\n\nSeul un millésime (1950-1965) en niveaux de gris est aujourd’hui complet sur le territoire. D’autres sont en cours de constitution. Le produit couvre l'ensemble du territoire français métropolitain et ultramarin (sauf la Polynésie Française, la Nouvelle-Calédonie et Wallis et Futuna).",
+          "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+          "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+          "attribution": "© IGN – Géoplateforme",
+          "tuile_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS.1965-1980&STYLE=BDORTHOHISTORIQUE&TILEMATRIXSET=PM_3_18&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+          "dates_corridor": {
+            "statut": "FAIT",
+            "source": "Graphes de mosaïquage IGN (WFS Géoplateforme) : ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1965-1980:graphe_bdortho",
+            "annees": [
+              "1965"
+            ],
+            "dates_precises": [],
+            "detail": [
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1965-1980:graphe_bdortho",
+                "mission": 1965,
+                "departement": "75",
+                "dates": [
+                  "1965-01-01"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1965-1980:graphe_bdortho",
+                "mission": 1965,
+                "departement": "93",
+                "dates": [
+                  "1965-01-01"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE.1965-1980:graphe_bdortho",
+                "mission": 1965,
+                "departement": "94",
+                "dates": [
+                  "1965-01-01"
+                ]
+              }
+            ],
+            "controle_le": "2026-12-12",
+            "note": "Une date au 1er janvier dans un graphe départemental signifie que seule l'année est connue."
+          },
+          "couverture": {
+            "couvre_corridor": true,
+            "etat": "complete",
+            "controle_le": "2026-12-13"
+          }
+        }
+      ],
+      "couche_retenue": "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980"
+    },
+    "E5": {
+      "libelle": "aujourd'hui",
+      "indispensable": true,
+      "candidats_trouves": [
+        "ORTHOIMAGERY.ORTHOPHOTOS",
+        "HR.ORTHOIMAGERY.ORTHOPHOTOS"
+      ],
+      "candidats_absents": [],
+      "correspondances_mots_cles": [
+        "HR.ORTHOIMAGERY.ORTHOPHOTOS",
+        "HR.ORTHOIMAGERY.ORTHOPHOTOS.L93",
+        "IGNF_ORTHOIMAGERY.ORTHOPHOTOS-MIXTE.BDORTHO",
+        "IGNF_ORTHOIMAGERY.ORTHOPHOTOS-MIXTE.ORTHO-EXPRESS",
+        "ORTHOIMAGERY.ORTHOPHOTOS",
+        "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+        "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+        "ORTHOIMAGERY.ORTHOPHOTOS.1980-1995",
+        "ORTHOIMAGERY.ORTHOPHOTOS.BDORTHO",
+        "ORTHOIMAGERY.ORTHOPHOTOS.COAST2000",
+        "ORTHOIMAGERY.ORTHOPHOTOS.GENEVE",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ILESDUNORD",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2023",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2024",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2025",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC-EXPRESS.2026",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2012",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2013",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2014",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2015",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2016",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2017",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2018",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2019",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2020",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2021",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2022",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2023",
+        "ORTHOIMAGERY.ORTHOPHOTOS.IRC.2024",
+        "ORTHOIMAGERY.ORTHOPHOTOS.LOW_RES.CRS84",
+        "ORTHOIMAGERY.ORTHOPHOTOS.NCL",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-ASP_PAC2020",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-ASP_PAC2021",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-ASP_PAC2022",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-ASP_PAC2024",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-ASP_PAC2025",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-ASP_PAC2026",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-EXPRESS.2023",
+        "ORTHOIMAGERY.ORTHOPHOTOS.ORTHO-EXPRESS.2024"
+      ],
+      "couches": [
+        {
+          "id": "ORTHOIMAGERY.ORTHOPHOTOS",
+          "titre": "Photographies aériennes",
+          "resume": "Photographies aériennes. Date de prise de vue aérienne disponible via cet url: https://data.geopf.fr/annexes/ressources/fiches/photographies-aeriennes-RVB/geoportail_dates_des_prises_de_vues_aeriennes-RVB.pdf",
+          "format": "image/jpeg",
+          "style": "normal",
+          "styles": [
+            "normal"
+          ],
+          "tile_matrix_set": "PM_0_19",
+          "zoom_min": 0,
+          "zoom_max": 19,
+          "bbox_wgs84": [
+            -180.0,
+            -80.0,
+            180.0,
+            80.0
+          ],
+          "metadonnees": [
+            "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO",
+            "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"
+          ],
+          "fiche_resume": "La BD ORTHO® est le référentiel national d'orthoimages aériennes produit par l'IGN à partir de prises de vues réalisées par avion \n\nCe produit constitue la donnée de référence pour la cartographie du territoire français : il est utilisé comme fond de plan dans les SIG, comme données d'entrée pour la mise à jour de la base de données topographiques de l’IGN, pour la production de l'OCS GE (Occupation du Sol Grande Echelle), ou encore comme référence pour la production du RPG (Registre Parcellaire Graphique). \n\nL'IGN assure le calage précis des images aériennes sur le Référentiel Grande Echelle, RGE®, leur orthorectification sur un Modèle Numérique de Terrain (MNT) et leur assemblage sous forme d’une ortho-mosaïque égalisée radiométriquement.  \n\nLa BD ORTHO® se distingue de l'Ortho-Express par un mosaïquage soigné avec des retouches permettant un rendu homogène à l'échelle nationale.\n\n**CARACTÉRISTIQUES TECHNIQUES**\n\n<table style=\"border-collapse:collapse; border:3px solid black; font-family:Arial;\">\n<caption style=\"font-weight:bold; padding:8px;\"></caption>\n<tr>\n<th style=\"border:1px solid black; padding:8px; background:#000; color:#fff;\">Résolution</th>\n<th style=\"border:1px solid black; padding:8px; background:#000; color:#fff;\">20 cm</th>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Flux</td>\n<td style=\"border:1px solid black; padding:8px;\">Ortho-mosaïque 8 bits – 3 canaux RVB et IRC¹</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Téléchargement</td>\n<td style=\"border:1px solid black; padding:8px;\">Ortho-mosaïque 8 bits – 3 canaux RVB et IRC¹</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Classe de précision</td>\n<td style=\"border:1px solid black; padding:8px;\">20 cm</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Type de rectification</td>\n<td style=\"border:1px solid black; padding:8px;\">Ortho classique (MNT)</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Délai de mise à disposition</td>\n<td style=\"border:1px solid black; padding:8px;\">6 à 12 mois après la fin de l’acquisition</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Fenêtre d'acquisition</td>\n<td style=\"border:1px solid black; padding:8px;\">Avril – Octobre</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Couverture</td>\n<td style=\"border:1px solid black; padding:8px;\">France métropolitaine et DROM, cycle 3 ans</td>\n</tr>\n</table>\n\n¹ RVB et IRC : Rouge Vert Bleu et Infra-Rouge fausses Couleurs",
+          "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+          "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+          "attribution": "© IGN – Géoplateforme",
+          "tuile_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM_0_19&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+          "dates_corridor": {
+            "statut": "FAIT",
+            "source": "Graphes de mosaïquage IGN (WFS Géoplateforme) : ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+            "annees": [
+              "2024"
+            ],
+            "dates_precises": [
+              "2024-08-12",
+              "2024-08-27"
+            ],
+            "detail": [
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+                "mission": 2024,
+                "departement": "75",
+                "dates": [
+                  "2024-08-27"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+                "mission": 2024,
+                "departement": "93",
+                "dates": [
+                  "2024-08-12"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+                "mission": 2024,
+                "departement": "75",
+                "dates": [
+                  "2024-08-27"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+                "mission": 2024,
+                "departement": "93",
+                "dates": [
+                  "2024-08-12"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+                "mission": 2024,
+                "departement": "93",
+                "dates": [
+                  "2024-08-27"
+                ]
+              },
+              {
+                "graphe": "ORTHOIMAGERY.ORTHOPHOTOS.GRAPHE-MOSAIQUAGE:graphe_bdortho",
+                "mission": 2024,
+                "departement": "93",
+                "dates": [
+                  "2024-08-27"
+                ]
+              }
+            ],
+            "controle_le": "2026-12-12",
+            "note": "Une date au 1er janvier dans un graphe départemental signifie que seule l'année est connue."
+          },
+          "couverture": {
+            "couvre_corridor": true,
+            "etat": "complete",
+            "controle_le": "2026-12-13"
+          }
+        },
+        {
+          "id": "HR.ORTHOIMAGERY.ORTHOPHOTOS",
+          "titre": "Ortho 20 cm",
+          "resume": "Le produit BD ORTHO® V3 est une collection de mosaïques d'orthophotographies numériques en couleurs ou en Infra Rouge couleurs, rectifiées dans la projection adaptée au territoire couvert. La BD ORTHO® V3 se compose d'images numériques (sans habillage ni surcharge) et d'indications de géoréférencement. Le contenu informationnel permet localement une utilisation jusqu'au 1 :2,000ième pour mettre en valeur le territoire, enrichir la visualisation des données et des projets. Date de prise de vue aérienne disponible via cet url: https://data.geopf.fr/annexes/ressources/fiches/photographies-aeriennes-RVB/geoportail_dates_des_prises_de_vues_aeriennes-RVB.pdf",
+          "format": "image/jpeg",
+          "style": "normal",
+          "styles": [
+            "normal"
+          ],
+          "tile_matrix_set": "PM_6_19",
+          "zoom_min": 6,
+          "zoom_max": 19,
+          "bbox_wgs84": [
+            -180.0,
+            -80.0,
+            180.0,
+            80.0
+          ],
+          "metadonnees": [
+            "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO",
+            "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO"
+          ],
+          "fiche_resume": "La BD ORTHO® est le référentiel national d'orthoimages aériennes produit par l'IGN à partir de prises de vues réalisées par avion \n\nCe produit constitue la donnée de référence pour la cartographie du territoire français : il est utilisé comme fond de plan dans les SIG, comme données d'entrée pour la mise à jour de la base de données topographiques de l’IGN, pour la production de l'OCS GE (Occupation du Sol Grande Echelle), ou encore comme référence pour la production du RPG (Registre Parcellaire Graphique). \n\nL'IGN assure le calage précis des images aériennes sur le Référentiel Grande Echelle, RGE®, leur orthorectification sur un Modèle Numérique de Terrain (MNT) et leur assemblage sous forme d’une ortho-mosaïque égalisée radiométriquement.  \n\nLa BD ORTHO® se distingue de l'Ortho-Express par un mosaïquage soigné avec des retouches permettant un rendu homogène à l'échelle nationale.\n\n**CARACTÉRISTIQUES TECHNIQUES**\n\n<table style=\"border-collapse:collapse; border:3px solid black; font-family:Arial;\">\n<caption style=\"font-weight:bold; padding:8px;\"></caption>\n<tr>\n<th style=\"border:1px solid black; padding:8px; background:#000; color:#fff;\">Résolution</th>\n<th style=\"border:1px solid black; padding:8px; background:#000; color:#fff;\">20 cm</th>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Flux</td>\n<td style=\"border:1px solid black; padding:8px;\">Ortho-mosaïque 8 bits – 3 canaux RVB et IRC¹</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Téléchargement</td>\n<td style=\"border:1px solid black; padding:8px;\">Ortho-mosaïque 8 bits – 3 canaux RVB et IRC¹</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Classe de précision</td>\n<td style=\"border:1px solid black; padding:8px;\">20 cm</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Type de rectification</td>\n<td style=\"border:1px solid black; padding:8px;\">Ortho classique (MNT)</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Délai de mise à disposition</td>\n<td style=\"border:1px solid black; padding:8px;\">6 à 12 mois après la fin de l’acquisition</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Fenêtre d'acquisition</td>\n<td style=\"border:1px solid black; padding:8px;\">Avril – Octobre</td>\n</tr>\n<tr>\n<td style=\"border:1px solid black; padding:8px;\">Couverture</td>\n<td style=\"border:1px solid black; padding:8px;\">France métropolitaine et DROM, cycle 3 ans</td>\n</tr>\n</table>\n\n¹ RVB et IRC : Rouge Vert Bleu et Infra-Rouge fausses Couleurs",
+          "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+          "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+          "attribution": "© IGN – Géoplateforme",
+          "tuile_url": "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=HR.ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM_6_19&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}",
+          "couverture": {
+            "couvre_corridor": true,
+            "etat": "complete",
+            "controle_le": "2026-12-13"
+          }
+        }
+      ],
+      "couche_retenue": "ORTHOIMAGERY.ORTHOPHOTOS"
+    }
+  },
+  "tile_matrix_sets": {
+    "PM": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    "PM_0_10": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "PM_0_11": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ]
+    },
+    "PM_0_12": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    "PM_0_13": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    "PM_0_14": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "PM_0_15": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    "PM_0_16": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "PM_0_17": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    "PM_0_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_0_19": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ]
+    },
+    "PM_0_20": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    "PM_0_21": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    "PM_10_15": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    "PM_10_16": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "PM_10_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_13_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_15_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_1_8": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "PM_1_9": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "PM_3_15": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    "PM_3_16": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "PM_3_17": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    "PM_3_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_4_14": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "PM_4_15": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    "PM_4_16": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "PM_4_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_5_13": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    "PM_5_17": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    "PM_6_10": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ]
+    },
+    "PM_6_13": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    "PM_6_14": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ]
+    },
+    "PM_6_15": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    "PM_6_16": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "PM_6_17": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    "PM_6_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_6_19": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ]
+    },
+    "PM_6_20": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ]
+    },
+    "PM_6_21": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20",
+        "21"
+      ]
+    },
+    "PM_7_17": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ]
+    },
+    "PM_7_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    },
+    "PM_8_18": {
+      "crs": "EPSG:3857",
+      "levels": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ]
+    }
+  }
+}
