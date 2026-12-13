@@ -59,3 +59,15 @@
 028 S 4 3 incertain grand hangar, immeubles récents, voies
 029 N 4 5 incertain bâtiments d'activité, stationnement, voies rapides au nord
 029 S 3 7 probable immeubles récents, chantier
+030 N 3 5 incertain maisons, bâtiments d'activité, autoroute
+030 S 3 7 incertain immeubles récents, grand chantier, autoroute
+031 N 3 4 probable maisons, bâtiments d'activité
+031 S 7 3 incertain grand chantier ou démolition, maisons, autoroutes
+032 N 3 5 incertain maisons, échangeur autoroutier
+032 S 5 3 probable autoroute et bretelles, maisons
+033 N 7 4 incertain chantier et immeubles neufs, bâtiments d'activité
+033 S 4 5 probable grand bâtiment commercial ou d'activité, autoroute
+034 N 3 - probable immeubles neufs et maisons
+034 S 4 3 incertain grand bâtiment commercial, immeubles
+035 N 3 4 probable maisons, long hangar
+035 S 3 4 incertain immeubles, bâtiments commerciaux
