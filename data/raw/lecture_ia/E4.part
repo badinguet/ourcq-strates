@@ -1,0 +1,37 @@
+# segment rive classe classe2 confiance note
+000 N 3 4 incertain grand bâtiment neuf en U sur le terrain clair de 1949, îlots autour
+000 S 3 - probable îlots denses, boulevard planté
+001 N 3 4 probable immeubles, quelques toitures d'ateliers
+001 S 3 4 incertain immeubles et grandes toitures
+002 N 3 4 incertain îlots, cours couvertes
+002 S 4 3 incertain toitures d'entrepôts, immeubles
+003 N 3 - probable îlots denses
+003 S 3 4 incertain îlots et ateliers
+004 N 3 - probable îlots denses
+004 S 4 5 incertain ateliers, voie ferrée traversante
+005 N 3 5 incertain immeubles, voie ferrée, emprise claire au bord de l'eau
+005 S 4 - probable très grande halle et entrepôts
+006 N 4 1 probable rangées de longues halles, darse
+006 S 4 - probable grandes halles parallèles
+007 N 4 7 probable halles, grand chantier et bâtiment long en construction
+007 S 4 5 probable grandes halles, faisceau de voies
+008 N 7 4 probable vaste chantier (terrassements), bâtiment long neuf
+008 S 5 7 incertain voies ferrées, terrain remué
+009 N 4 5 probable grands bâtiments d'activité, voies au nord
+009 S 6 7 probable deux terrains de sport, terrain nu
+010 N 3 5 incertain bâtiments, voies ferrées au nord
+010 S 3 7 incertain bâti dense, grande parcelle dégagée
+011 N 3 4 incertain bâti, terrain de sport, hangars, voies au nord
+011 S 3 4 incertain bâti dense et ateliers
+012 N 4 - probable grandes toitures industrielles
+012 S 3 4 incertain bâti mêlé, ateliers
+013 N 4 - probable grands bâtiments industriels (l'emprise claire de 1949 est bâtie)
+013 S 3 4 incertain bâti, parcelle dégagée
+014 N 4 5 probable grandes halles industrielles, voies au nord
+014 S 3 4 incertain bâti mêlé, arbres
+015 N 5 4 probable faisceau de voies, dépôts au bord de l'eau
+015 S 4 3 incertain ateliers et bâti
+016 N 5 4 probable faisceau de voies, entrepôts au bord de l'eau
+016 S 3 4 probable petit bâti dense, entrepôts au bord de l'eau
+017 N 5 - probable faisceau de voies
+017 S 4 3 probable grande usine en sheds, parcelle dégagée

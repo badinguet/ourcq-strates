@@ -1,0 +1,79 @@
+# segment rive classe classe2 confiance note
+# Lecture faite par rapport au canal DESSINÉ (décalé de ≈200–250 m vers le sud-est par rapport à la grille).
+# L'atlas ne dessine pas le bâti courant dans les îlots parisiens : îlots = bâti supposé.
+001 N 3 - incertain rues et îlots (bâti courant non dessiné)
+001 S 0 - incertain hors feuille de l'atlas (zone blanche)
+002 N 3 - incertain rues et îlots, église Saint-Jacques-Saint-Christophe
+002 S 3 - incertain rues et îlots, partie hors feuille
+003 N 3 - incertain rues et îlots, écoles, église
+003 S 3 - incertain rues et îlots
+004 N 3 - incertain rues et îlots, école
+004 S 3 5 incertain îlots, voie ferrée de ceinture
+005 N 4 1 incertain abattoirs au nord-est, jonction des canaux
+005 S 4 - probable marché aux bestiaux (légende de l'atlas)
+006 N 4 - probable abattoirs (légende de l'atlas)
+006 S 4 - probable marché aux bestiaux (légende de l'atlas)
+007 N 4 5 incertain abattoirs, fortifications, voies ferrées
+007 S 5 4 incertain boulevard, fortifications, marché aux bestiaux
+008 N 5 - probable faisceau de voies ferrées, fortifications
+008 S 2 4 incertain « Fonds de Rouvray » non bâti, quelques bâtiments
+009 N 5 4 probable faisceau de voies, gare, bâtiments
+009 S 4 2 incertain bâtiments épars et terrain non bâti
+010 N 5 3 probable gare des marchandises, station et mairie de Pantin
+010 S 3 4 incertain îlots et bâtiments
+011 N 5 3 incertain voies ferrées, bâti de Pantin, grand bâtiment
+011 S 3 - incertain rues, bâti épars
+012 N 5 4 incertain voies ferrées, bâtiments d'activité
+012 S 2 3 incertain « le Trou Carré » non bâti, rues
+013 N 2 5 probable « Les Longues Rayes », parcelles non bâties, voie ferrée au nord
+013 S 3 2 incertain rues et quelques bâtiments
+014 N 2 4 probable parcelles « Sous l'Église », dépôt le long du canal
+014 S 3 2 incertain route et bâti épars
+015 N 2 4 probable « les Groux », dépôt le long du canal
+015 S 3 - incertain bâti du Petit-Pantin
+016 N 2 5 probable « la Sente de Bobigny », dépôt, voies au nord
+016 S 3 2 incertain Petit-Pantin, route
+017 N 2 5 probable parcelles non bâties, gare de triage au nord
+017 S 4 3 incertain Petit-Bobigny, briqueterie
+018 N 2 5 probable « les Bornes », voies ferrées
+018 S 3 2 incertain Petit-Bobigny, route
+019 N 2 5 probable parcelles, voies ferrées
+019 S 2 5 incertain route, quelques bâtiments
+020 N 5 2 incertain voies ferrées, « la Haute Borne »
+020 S 2 5 incertain « Bordeau » non bâti, route
+021 N 2 5 probable parcelles, croisement de voies
+021 S 2 5 incertain « Brisset », route nationale
+022 N 2 3 probable « la Cerisaie », quelques bâtiments le long du chemin
+022 S 3 2 incertain hameau de la Folie, moulin
+023 N 2 - probable parcelles non bâties
+023 S 2 3 incertain quelques bâtiments, terrain non bâti
+024 N 2 3 probable parcelles, quelques bâtiments
+024 S 2 4 incertain « la Bergère », tuilerie
+025 N 2 - probable « les Sablons », « la Violette »
+025 S 2 4 incertain non bâti, tuilerie à l'ouest
+026 N 2 - probable « les Sablons »
+026 S 2 5 incertain non bâti, route de Paris
+027 N 2 - probable non bâti
+027 S 2 5 incertain « les Guérets », route
+028 N 2 1 probable non bâti, mares
+028 S 2 - incertain « la Madeleine » non bâti
+029 N 2 - probable non bâti
+029 S 2 - incertain « la Madeleine » non bâti
+030 N 2 - probable « la Madeleine » non bâti
+030 S 1 3 incertain « la Gare du Canal ou le Petit-Noisy »
+031 N 2 - probable « l'Abreuvoir » non bâti
+031 S 3 1 incertain bâti du Petit-Noisy, gare d'eau
+032 N 2 - probable non bâti
+032 S 2 3 incertain « Ancien Parc », bâti le long de la route au sud
+033 N 2 1 probable non bâti, mare
+033 S 2 3 incertain « Derrière le Parc », bâti au sud du canal
+034 N 2 - probable « le Chemin d'Aulnay » non bâti
+034 S 2 5 incertain non bâti, route
+035 N 2 - probable non bâti
+035 S 2 5 incertain « la Mare Rossignol », route
+036 N 2 - probable non bâti
+036 S 2 - incertain « la Mare Rossignol »
+037 N 2 1 probable « le Grand Étang »
+037 S 2 5 incertain « le Merisier », route
+038 N 2 6 incertain étang, « Bois »
+038 S 6 2 incertain « la Queue du Bois », boisement au sud du canal

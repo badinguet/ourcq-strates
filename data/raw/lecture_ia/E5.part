@@ -1,0 +1,25 @@
+# segment rive classe classe2 confiance note
+000 N 3 6 probable îlots denses, alignements d'arbres
+000 S 3 6 probable îlots denses, quai planté
+001 N 3 - probable îlots denses
+001 S 3 6 probable îlots, cœurs d'îlot plantés
+002 N 3 - probable îlots denses
+002 S 3 6 probable îlots, jardin
+003 N 3 - probable îlots denses
+003 S 3 - probable îlots denses
+004 N 3 - probable îlots denses
+004 S 3 5 probable îlots, voie ferrée de ceinture
+005 N 3 - probable îlots denses
+005 S 3 5 probable îlots, voie ferrée
+006 N 6 3 incertain parc et grands équipements, immeubles à l'ouest
+006 S 6 - probable parc arboré, grande halle
+007 N 6 4 incertain très grand équipement (pas de classe dédiée) et parc
+007 S 6 - probable parc
+008 N 6 5 incertain parc, équipements, courbe ferroviaire
+008 S 6 5 probable parc, salle de spectacle, boulevard périphérique
+009 N 5 4 probable faisceau de voies, périphérique, bâtiments d'activité
+009 S 6 5 probable terrains de sport, périphérique
+010 N 3 5 incertain immeubles récents, voies ferrées au nord
+010 S 3 4 incertain grandes toitures et immeubles
+011 N 3 5 probable immeubles récents, voies ferrées au nord
+011 S 3 - probable îlots denses
