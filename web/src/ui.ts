@@ -59,6 +59,20 @@ export function panneauSources(d: Donnees) {
     <ul class="legende">${legende}</ul>
     <h3>Époques</h3>
     <p>Les époques sont des instantanés distincts : aucune continuité n'est supposée entre elles. Une époque sans donnée sur une cellule est hachurée.</p>
+    <h3>Annotation et indicateurs</h3>
+    <p>Chaque cellule est annotée à la main, époque par époque, en mode annotation (serveur de développement). Seules les annotations
+    validées sont affichées (${badge('INTERPRÉTATION')}). Pour l'époque actuelle, une suggestion automatique tirée de la BD TOPO et de l'APUR
+    est proposée (${badge('EXTRAPOLATION', 'suggestion automatique')}) ; elle ne compte qu'une fois validée.</p>
+    <p>Les indicateurs (${badge('EXTRAPOLATION')}) agrègent les annotations validées, pondérées par la surface des cellules :
+    part de chaque classe dominante, couverture, « front industriel » (PK de fin le plus à l'est d'une cellule à dominante industrie)
+    et « front agricole » (PK de fin le plus à l'est d'une cellule où l'agricole est dominant ou secondaire). Une époque non entièrement
+    annotée est marquée d'un astérisque.</p>
+    <p>Le diagramme du canal déroulé place une bande par époque, sans transition entre elles ; l'opacité suit la confiance
+    (sûr › probable › incertain) et les hachures signalent « incertain », « illisible » et « pas de donnée ».</p>
+    <h3>Lieux clés</h3>
+    <p>Les fiches sont rédigées uniquement à partir des passages lus dans les sources citées (de préférence primaires : base Mérimée,
+    Inventaire général, Ville de Paris, avis de l'autorité environnementale, aménageurs). Les « époques concernées » sont déduites
+    des dates de construction (${badge('EXTRAPOLATION')}). Pour les ZAC, la position est un point indicatif, pas un périmètre.</p>
     <h3>Sources et licences</h3>
     <div class="defile"><table class="tab-sources"><thead><tr><th>Source</th><th>Producteur</th><th>Licence</th><th>Usage</th><th>Consulté le</th></tr></thead>
     <tbody>${lignes}</tbody></table></div>
@@ -66,6 +80,8 @@ export function panneauSources(d: Donnees) {
     <ul>
       <li>Les cartes anciennes sont calées approximativement (décalages de plusieurs dizaines à centaines de mètres observés) : on annote ce que montre l'image.</li>
       <li>Les classes d'usage sont une lecture humaine, avec un niveau de confiance ; les agrégats en sont des extrapolations.</li>
+      <li>La grille de 250 m × 300 m est grossière : une cellule mêle souvent plusieurs usages, résumés par une classe dominante.</li>
+      <li>Les dates d'une époque sont celles de la couche entière ; sur le corridor, elles sont précisées quand les métadonnées le permettent.</li>
     </ul>
   </dialog>`);
   document.body.append(dlg);

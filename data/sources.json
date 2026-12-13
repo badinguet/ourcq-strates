@@ -144,6 +144,94 @@
       "usage": "Indices d'âge du bâti en E5 (suggestion automatique)",
       "consulte_le": "2026-12-13",
       "note": "Services carto2.apur.org/apur/rest/services/OPENDATA/EMPRISE_BATIE_PARIS et EMPRISE_BATIE_PETITE_COURONNE"
+    },
+    "poi_rotonde_0": {
+      "titre": "Ancienne barrière d'octroi de la Villette ou rotonde de la Villette — base Mérimée (PA00086761), ministère de la Culture",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086761",
+      "producteur": "Ministère de la Culture — Plateforme ouverte du patrimoine (POP)",
+      "licence": "Licence Ouverte Etalab 2.0 (mention en pied de page du site POP)",
+      "usage": "Lieu clé : Rotonde de la Villette",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_bassin_0": {
+      "titre": "10 choses que vous ignoriez (peut-être) sur le canal de l'Ourcq — Ville de Paris (mise à jour le 04/01/2022)",
+      "url": "https://www.paris.fr/pages/10-choses-a-savoir-sur-le-canal-de-l-ourcq-19869",
+      "producteur": "Ville de Paris",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : Bassin de la Villette",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_abattoirs_0": {
+      "titre": "Marchés et abattoirs de la Villette (anciens) — base Mérimée (PA00086767), ministère de la Culture",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086767",
+      "producteur": "Ministère de la Culture — Plateforme ouverte du patrimoine (POP)",
+      "licence": "Licence Ouverte Etalab 2.0 (mention en pied de page du site POP)",
+      "usage": "Lieu clé : Anciens marchés et abattoirs de la Villette",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_grands-moulins_0": {
+      "titre": "Minoterie appelée Grands Moulins de Pantin — dossier d'Inventaire général (IA93000093), Région Île-de-France / Département de la Seine-Saint-Denis",
+      "url": "https://pop.culture.gouv.fr/notice/merimee/IA93000093",
+      "producteur": "Ministère de la Culture — Plateforme ouverte du patrimoine (POP)",
+      "licence": "Licence Ouverte Etalab 2.0 (mention en pied de page du site POP)",
+      "usage": "Lieu clé : Grands Moulins de Pantin",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_magasins-generaux-zac-port_0": {
+      "titre": "Sortie d'usines — parcours d'architecture, Ville de Pantin (mars 2003)",
+      "url": "https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/Sortie_d_usines.pdf",
+      "producteur": "Ville de Pantin",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : Magasins généraux et ZAC du Port (Pantin)",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_magasins-generaux-zac-port_1": {
+      "titre": "Cartoguide de la Plaine de l'Ourcq — Séquano (2022), p. 19–20",
+      "url": "https://www.sequano.fr/wp-content/uploads/2022/07/SEQUANO_Cartoguide-PDO-2022_WEB_CP.pdf",
+      "producteur": "Séquano (aménageur)",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : Magasins généraux et ZAC du Port (Pantin)",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_zac-ecocite_0": {
+      "titre": "Cartoguide de la Plaine de l'Ourcq — Séquano (2022), p. 7 et 28",
+      "url": "https://www.sequano.fr/wp-content/uploads/2022/07/SEQUANO_Cartoguide-PDO-2022_WEB_CP.pdf",
+      "producteur": "Séquano (aménageur)",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : ZAC Écocité – Canal de l'Ourcq (Bobigny)",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_zac-noisy_0": {
+      "titre": "Avis délibéré de la MRAe d'Île-de-France sur la ZAC du quartier durable de la plaine de l'Ourcq à Noisy-le-Sec (17 août 2018)",
+      "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/avis_mrae-zac_plaine_de_l_ourcq_a_noisy-le-sec_93_-_17_aout_2018.pdf",
+      "producteur": "MRAe Île-de-France (publié par la DRIEAT)",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : ZAC du Quartier durable de la Plaine de l'Ourcq (Noisy-le-Sec)",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_zac-noisy_1": {
+      "titre": "Cartoguide de la Plaine de l'Ourcq — Séquano (2022), p. 7 et 34",
+      "url": "https://www.sequano.fr/wp-content/uploads/2022/07/SEQUANO_Cartoguide-PDO-2022_WEB_CP.pdf",
+      "producteur": "Séquano (aménageur)",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : ZAC du Quartier durable de la Plaine de l'Ourcq (Noisy-le-Sec)",
+      "consulte_le": "2026-12-13"
+    },
+    "poi_port-bondy-rives-ourcq_0": {
+      "titre": "Avis délégué de la MRAe d'Île-de-France sur la ZAC des Rives de l'Ourcq à Bondy, n° MRAe 2021-1675 (19 avril 2021)",
+      "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/avis_zac_rives_de_l_ourcq_bondy_a_adopter_signe_annexe_.pdf",
+      "producteur": "MRAe Île-de-France (publié par la DRIEAT)",
+      "licence": "non vérifiée : source seulement citée, texte reformulé, aucune reproduction",
+      "usage": "Lieu clé : Port de Bondy, Halle des Salins et ZAC des Rives de l'Ourcq",
+      "consulte_le": "2026-12-13"
+    },
+    "ign_geocodage": {
+      "titre": "Service de géocodage de la Géoplateforme",
+      "url": "https://data.geopf.fr/geocodage/search",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte / Open License (Etalab 2.0)",
+      "usage": "Position des lieux clés (géocodage d'adresses)",
+      "consulte_le": "2026-12-13"
     }
   }
 }

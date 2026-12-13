@@ -59,6 +59,7 @@ export interface Frontiere { pk_m: number; de: string; vers: string; lon: number
 export interface Poi {
   id: string; nom: string; coords: [number, number]; epoques: string[]; texte: string; statut: Statut;
   sources: { url: string; titre: string; consulte_le: string }[];
+  coords_statut?: Statut; coords_note?: string; reserves?: string[];
 }
 
 export interface GroupeIndicateur {

@@ -24,6 +24,8 @@ uv run python -m pipeline.coverage   # vignettes de contrôle → docs/apercus/ 
 uv run python -m pipeline.dates      # dates réelles des prises de vue (graphes de mosaïquage IGN)
 uv run python -m pipeline.epochs     # description consolidée des époques → data/epoques.json
 uv run python -m pipeline.prefill    # suggestions automatiques pour E5 → data/suggestions_e5.json
+uv run python -m pipeline.indicators # indicateurs agrégés des annotations validées → data/indicateurs.json
+uv run python -m pipeline.pois       # lieux clés (config/pois_sources.json + géocodage IGN) → data/pois.json
 uv run pytest                        # tests du pipeline
 ```
 
@@ -31,8 +33,11 @@ uv run pytest                        # tests du pipeline
 ```bash
 npm run dev       # http://127.0.0.1:5173/            exploration
                   # http://127.0.0.1:5173/?mode=annotation   annotation (dev uniquement)
+                  # http://127.0.0.1:5173/?fictif=1          jeu d'annotations FICTIF de test (dev uniquement)
 npm run build     # build statique dans web/dist (données copiées dans dist/data)
 ```
+
+Le jeu fictif (`tests/fixtures/annotations_fictives.json`, motif arbitraire) sert uniquement à tester le diagramme et les indicateurs : il n'est jamais copié dans `data/` ni dans la build, et le mode annotation le refuse.
 
 Captures et erreurs console : `node tests/e2e/capture.cjs "<url>" <préfixe_sortie> [attente_ms]` (Playwright).
 
@@ -56,6 +61,7 @@ La liste complète (URL, licence, date de consultation) est dans `data/sources.j
 - **APUR** : Atlas du département de la Seine 1895 (licence ODbL d'après le géocatalogue APUR, **à confirmer**), emprise bâtie Paris / Métropole du Grand Paris — ODbL.
 - **OpenStreetMap** (contrôle de l'axe) — © contributeurs OpenStreetMap, ODbL.
 - **geo.api.gouv.fr** (contours communaux) — Licence Ouverte Etalab 2.0.
+- **Lieux clés** : base Mérimée et Inventaire général (ministère de la Culture, plateforme POP — Licence Ouverte Etalab 2.0), Ville de Paris, Ville de Pantin, avis de la MRAe d'Île-de-France, Séquano. Ces sources sont citées et reformulées, sans reproduction ; leurs licences propres ne sont pas vérifiées (voir `data/sources.json`). Positions : service de géocodage de la Géoplateforme (IGN).
 - **BDNB (CSTB)** : prévue par le cahier des charges mais **non utilisée** (licence non vérifiable depuis l'environnement de travail ; l'emprise bâtie APUR couvre déjà tout le corridor).
 
 ## Statuts affichés

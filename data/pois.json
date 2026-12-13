@@ -1,1 +1,229 @@
-{"_doc": "Lieux clés : rempli en phase 5, uniquement avec des faits sourcés.", "pois": []}
+{
+  "_doc": "Lieux clés. Textes : config/pois_sources.json (rédigés d'après les sources citées). 'epoques' : époques postérieures à la construction attestée (déduction). coords_statut EXTRAPOLATION = point indicatif, pas un périmètre.",
+  "pois": [
+    {
+      "id": "rotonde",
+      "nom": "Rotonde de la Villette",
+      "coords": [
+        2.370108,
+        48.883205
+      ],
+      "coords_statut": "FAIT",
+      "coords_note": "adresse de la notice Mérimée : place Stalingrad ; boulevard de la Villette ; géocodage IGN : Place de la Bataille de Stalingrad 75019 Paris",
+      "epoques": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "texte": "Ancienne barrière d'octroi de la Villette, dite rotonde de la Villette, œuvre de l'architecte Claude Nicolas Ledoux. Campagnes de construction : 1782 et 1789. Classée monument historique par arrêté du 24 avril 1907 ; le site est inscrit par arrêté du 6 août 1975. Propriété de la commune.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086761",
+          "titre": "Ancienne barrière d'octroi de la Villette ou rotonde de la Villette — base Mérimée (PA00086761), ministère de la Culture",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": []
+    },
+    {
+      "id": "bassin",
+      "nom": "Bassin de la Villette",
+      "coords": [
+        2.37325,
+        48.885302
+      ],
+      "coords_statut": "FAIT",
+      "coords_note": "point intérieur du plan d'eau « bassin de la Villette » (BD TOPO, surfaces hydrographiques)",
+      "epoques": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "texte": "Le décret du 29 floréal an X (19 mai 1802) lance le canal de dérivation de l'Ourcq ; les travaux débutent le 23 septembre 1802, avec un bassin de partage à la Villette. Le canal est inauguré le 15 août 1813, et la portion entre Mareuil et Paris ouvre en 1822. La Ville de Paris rachète le canal en 1876. Dans les années 1910, le port de la Villette compte parmi les premiers ports intérieurs de France.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://www.paris.fr/pages/10-choses-a-savoir-sur-le-canal-de-l-ourcq-19869",
+          "titre": "10 choses que vous ignoriez (peut-être) sur le canal de l'Ourcq — Ville de Paris (mise à jour le 04/01/2022)",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": []
+    },
+    {
+      "id": "abattoirs",
+      "nom": "Anciens marchés et abattoirs de la Villette",
+      "coords": [
+        2.392454,
+        48.888952
+      ],
+      "coords_statut": "FAIT",
+      "coords_note": "adresse de la notice Mérimée : 187 à 205 avenue Jean-Jaurès ; point géocodé au 211, à proximité ; géocodage IGN : 211 Avenue Jean Jaurès 75019 Paris",
+      "epoques": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "texte": "Campagnes de construction : 1859 et 1867, sous la maîtrise d'œuvre de Louis Adolphe Janvier. La grande halle aux bœufs, les façades et toitures des deux pavillons d'entrée, l'intérieur du pavillon Ouest et la fontaine provenant de la place du Château-d'Eau sont inscrits monuments historiques par arrêté du 2 mars 1979. Propriété de l'État ; destination actuelle : lieu d'exposition.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://pop.culture.gouv.fr/notice/merimee/PA00086767",
+          "titre": "Marchés et abattoirs de la Villette (anciens) — base Mérimée (PA00086767), ministère de la Culture",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": [
+        "La date d'ouverture du parc de la Villette n'a pas été vérifiée dans une source primaire : elle n'est pas affichée."
+      ]
+    },
+    {
+      "id": "grands-moulins",
+      "nom": "Grands Moulins de Pantin",
+      "coords": [
+        2.396691,
+        48.897495
+      ],
+      "coords_statut": "FAIT",
+      "coords_note": "adresse du dossier d'inventaire ; géocodage IGN : 9 Rue du Débarcadère 93500 Pantin",
+      "epoques": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "texte": "En 1882, le minotier Abel Stanislas Leblanc fait construire un moulin entre le canal de l'Ourcq et les voies de l'Est. La minoterie actuelle, de l'architecte Eugène Haug, est bâtie à partir de 1923. Après l'incendie du 19 août 1944, le magasin à farine est reconstruit (1945–1948). La meunerie cesse en juin 2001 et l'ensachage en mars 2004. Vendu en 2004, le site doit être converti en bureaux par Reichen et Robert.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://pop.culture.gouv.fr/notice/merimee/IA93000093",
+          "titre": "Minoterie appelée Grands Moulins de Pantin — dossier d'Inventaire général (IA93000093), Région Île-de-France / Département de la Seine-Saint-Denis",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": [
+        "L'E2 (vers 1895–1900) montre le moulin de 1882, pas la minoterie actuelle (1923 et après).",
+        "La reconversion effective en bureaux n'est pas datée par la source (rédigée en 2001–2004)."
+      ]
+    },
+    {
+      "id": "magasins-generaux-zac-port",
+      "nom": "Magasins généraux et ZAC du Port (Pantin)",
+      "coords": [
+        2.418457,
+        48.894406
+      ],
+      "coords_statut": "FAIT",
+      "coords_note": "adresse des entrepôts de la CCI donnée par la Ville de Pantin (2003) ; géocodage IGN : 201 Avenue Jean Lolive 93500 Pantin",
+      "epoques": [
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "texte": "Selon la Ville de Pantin (2003), deux entrepôts jumeaux de la Chambre de commerce et d'industrie, construits au bord du canal en 1928–1929, offraient six niveaux de plateaux de 2 000 m² pour le grain et la farine ; ils étaient alors désaffectés. Selon Séquano (2022), la réhabilitation des Magasins généraux en 20 500 m² de bureaux et commerces est livrée en 2016, dans la ZAC du Port (6,5 ha, aménageur Semip, concession 2006–2023).",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://citoyen.pantin.fr/fileadmin/Brochures_Parcours_d_architecture/Sortie_d_usines.pdf",
+          "titre": "Sortie d'usines — parcours d'architecture, Ville de Pantin (mars 2003)",
+          "consulte_le": "2026-12-13"
+        },
+        {
+          "url": "https://www.sequano.fr/wp-content/uploads/2022/07/SEQUANO_Cartoguide-PDO-2022_WEB_CP.pdf",
+          "titre": "Cartoguide de la Plaine de l'Ourcq — Séquano (2022), p. 19–20",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": [
+        "Le rapprochement entre les « entrepôts de la CCI » (Ville de Pantin) et les « Magasins généraux » (Séquano) est une INTERPRÉTATION : aucune des sources lues ne l'écrit explicitement.",
+        "La brochure de la Ville de Pantin donne 1928 dans une légende et 1929 dans le texte : d'où la fourchette."
+      ]
+    },
+    {
+      "id": "zac-ecocite",
+      "nom": "ZAC Écocité – Canal de l'Ourcq (Bobigny)",
+      "coords": [
+        2.443034,
+        48.899686
+      ],
+      "coords_statut": "EXTRAPOLATION",
+      "coords_note": "point indicatif sur l'axe du canal, au milieu du tronçon de Bobigny ; périmètre de la ZAC non représenté (PK 5.91 km)",
+      "epoques": [
+        "E5"
+      ],
+      "texte": "Zone d'aménagement concerté de 20 ha à Bobigny, concédée par Est Ensemble à Séquano (concession 2007–2025). Le programme prévisionnel prévoit des bureaux, des locaux d'activités, des logements, deux ports d'activités et des équipements publics. La passerelle Pierre-Simon-Girard, dessinée par Christian Devillers, est livrée en juin 2014.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://www.sequano.fr/wp-content/uploads/2022/07/SEQUANO_Cartoguide-PDO-2022_WEB_CP.pdf",
+          "titre": "Cartoguide de la Plaine de l'Ourcq — Séquano (2022), p. 7 et 28",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": [
+        "Le nombre de logements n'est pas repris : le document donne le même chiffre (1 380) pour deux ZAC différentes."
+      ]
+    },
+    {
+      "id": "zac-noisy",
+      "nom": "ZAC du Quartier durable de la Plaine de l'Ourcq (Noisy-le-Sec)",
+      "coords": [
+        2.465917,
+        48.904374
+      ],
+      "coords_statut": "EXTRAPOLATION",
+      "coords_note": "point indicatif sur l'axe du canal, au milieu du tronçon de Noisy-le-Sec (la ZAC est projetée de part et d'autre du canal selon la MRAe) ; périmètre non représenté (PK 7.67 km)",
+      "epoques": [
+        "E5"
+      ],
+      "texte": "Selon l'autorité environnementale (2018), le projet porte sur 27,9 hectares de friches industrielles et de terrains urbanisés, dans un tissu principalement industriel, et inclut d'anciens sites industriels aux sols pollués, dont le secteur Engelhard. Aménageur : Séquano (concession 2014–2029). La passerelle Romy-Schneider, de Dietmar Feichtinger, franchit le canal depuis 2019.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/avis_mrae-zac_plaine_de_l_ourcq_a_noisy-le-sec_93_-_17_aout_2018.pdf",
+          "titre": "Avis délibéré de la MRAe d'Île-de-France sur la ZAC du quartier durable de la plaine de l'Ourcq à Noisy-le-Sec (17 août 2018)",
+          "consulte_le": "2026-12-13"
+        },
+        {
+          "url": "https://www.sequano.fr/wp-content/uploads/2022/07/SEQUANO_Cartoguide-PDO-2022_WEB_CP.pdf",
+          "titre": "Cartoguide de la Plaine de l'Ourcq — Séquano (2022), p. 7 et 34",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": [
+        "Séquano donne 27 ha, l'avis de la MRAe 27,9 ha : c'est la valeur de l'avis qui est retenue."
+      ]
+    },
+    {
+      "id": "port-bondy-rives-ourcq",
+      "nom": "Port de Bondy, Halle des Salins et ZAC des Rives de l'Ourcq",
+      "coords": [
+        2.480871,
+        48.907341
+      ],
+      "coords_statut": "EXTRAPOLATION",
+      "coords_note": "point indicatif sur l'axe du canal, au milieu du tronçon de Bondy ; périmètre de la ZAC et emprise du port non représentés (PK 8.81 km)",
+      "epoques": [
+        "E5"
+      ],
+      "texte": "ZAC de 11,4 hectares créée le 9 avril 2013 par Est Ensemble (dossier de réalisation approuvé le 15 décembre 2015), sur un site jusqu'alors voué à des activités économiques. Elle comprend le port de Bondy (3 ha), que la Ville de Paris a souhaité requalifier sur une emprise réduite (10 000 m²) en y réorganisant deux centrales à béton. La Halle des Salins serait conservée, sous réserve, pour un équipement culturel.",
+      "statut": "FAIT",
+      "sources": [
+        {
+          "url": "https://www.drieat.ile-de-france.developpement-durable.gouv.fr/IMG/pdf/avis_zac_rives_de_l_ourcq_bondy_a_adopter_signe_annexe_.pdf",
+          "titre": "Avis délégué de la MRAe d'Île-de-France sur la ZAC des Rives de l'Ourcq à Bondy, n° MRAe 2021-1675 (19 avril 2021)",
+          "consulte_le": "2026-12-13"
+        }
+      ],
+      "reserves": [
+        "L'avis date de 2021 : l'état d'avancement actuel n'est pas vérifié."
+      ]
+    }
+  ]
+}

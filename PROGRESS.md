@@ -85,8 +85,26 @@ Sur décision de l'utilisateur (« avancer hors annotations »), le code de la p
 - Correctif carte : un changement d'époque demandé pendant le chargement des tuiles pouvait être perdu, car `setEpoque` attendait un second événement `load` qui ne vient jamais. Il est corrigé.
 - Tests : `tests/test_indicators.py` (6 tests : données vides, sommes à 1, couverture partielle, annotations non validées ignorées, fronts, segments sans donnée). pytest : 18/18. Captures Playwright (1440 et 390 px) sans erreur console.
 
+## Phase 5 — préparation : lieux clés (2026-12-13)
+
+- **Réseau** : la lecture des sources primaires était bloquée (pop.culture.gouv.fr, paris.fr, DRIEAT/MRAe, sequano.fr, pantin.fr, iledefrance.fr). Ces sept hôtes ont été ajoutés à l'environnement, avec l'approbation de l'utilisateur. iledefrance.fr répond « Access Denied » : source non utilisée.
+- **Méthode** : documents téléchargés puis lus en texte intégral (pdftotext pour les PDF). Fiches rédigées dans `config/pois_sources.json` à partir des seuls passages lus ; `pipeline/pois.py` géocode les lieux (géocodeur de la Géoplateforme), contrôle les 80 mots et enregistre les sources.
+- **8 lieux** : Rotonde (Mérimée PA00086761), bassin de la Villette (paris.fr), anciens marchés et abattoirs de la Villette (Mérimée PA00086767), Grands Moulins de Pantin (dossier d'Inventaire IA93000093), Magasins généraux et ZAC du Port (Ville de Pantin 2003 + Séquano 2022), ZAC Écocité (Séquano), ZAC du Quartier durable à Noisy-le-Sec (avis MRAe 2018 + Séquano), port de Bondy, Halle des Salins et ZAC des Rives de l'Ourcq (avis MRAe 2021).
+- **Corrections apportées par la lecture des sources primaires**, par rapport aux résumés de moteur de recherche :
+  - la Rotonde est datée 1782 et 1789 par Mérimée, et non 1784–1788 ;
+  - la Grande Halle et les pavillons sont **inscrits**, et non classés, monuments historiques (arrêté du 2 mars 1979) ;
+  - la notice PA00125672, proposée par un moteur, est une halle d'Angoulême.
+- La Halle des Salins et le port de Bondy sont regroupés avec la ZAC des Rives de l'Ourcq (même source), et les Magasins généraux avec la ZAC du Port.
+- Le parc de la Villette n'a pas de fiche propre : sa date d'ouverture n'est pas vérifiée dans une source primaire.
+- « Époques concernées » d'un lieu = époques postérieures à la construction attestée (déduction, affichée en EXTRAPOLATION). Positions des ZAC = points indicatifs (EXTRAPOLATION).
+
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
 - Les décalages E1 (~80 m) et E2 (~200–250 m) sont des estimations visuelles ponctuelles, pas des mesures systématiques.
 - **Licence de la BDNB** (non utilisée pour cette raison).
 - Le libellé du cahier des charges « E2 : vers 1895–1900 » : le service APUR date l'atlas de 1895 ; la fourchette 1895–1900 n'a été vue que dans un résumé de moteur de recherche. L'interface affiche « daté 1895 par le producteur ».
+- **Magasins généraux** : la Ville de Pantin (2003) date les entrepôts de la CCI de 1928 (légende) ou 1929 (texte), et un résumé de moteur citant Google Arts & Culture donne 1931 (page non lue). Le rapprochement « entrepôts de la CCI = Magasins généraux » n'est écrit explicitement dans aucune source lue : il est affiché comme réserve (INTERPRÉTATION).
+- **Nombre de logements des ZAC Écocité et Quartier durable** : le cartoguide Séquano 2022 donne « 1 380 logements » pour les deux, ce qui ressemble à une erreur de copie. Chiffre non repris.
+- **Date d'ouverture du parc de la Villette** et **état d'avancement actuel des ZAC** (sources de 2018 à 2022) : non vérifiés.
+- **Licences des sources des lieux clés** autres que POP (paris.fr, Pantin, MRAe, Séquano) : non vérifiées. Ces sources sont seulement citées et reformulées.
+

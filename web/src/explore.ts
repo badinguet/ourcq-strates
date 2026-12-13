@@ -1,6 +1,6 @@
 // Vue d'exploration : sélecteur d'époques, comparaison par volet glissant, encart « Source de cette époque ».
 import type { MapLayerMouseEvent } from 'maplibre-gl';
-import { annotationValidee, fmtKm, sansDonnee, type CellProps, type Donnees, type Epoque } from './data';
+import { annotationValidee, fmtKm, sansDonnee, type CellProps, type Donnees, type Epoque, type Poi } from './data';
 import { creerDiagramme, legendeDiagramme, panneauIndicateurs } from './diagram';
 import { creerCarte, emprise, synchroniser, type CarteEpoque } from './mapview';
 import { classe } from './classes';
@@ -37,6 +37,8 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
   const panneau = el(`<aside class="panneau" id="panneau">
     <section id="encartA"></section>
     <section id="encartB"></section>
+    <section id="lieu"></section>
+    <section id="lieux" class="encart"></section>
     <section id="indicateurs"></section>
     <section id="cellule" class="encart"><h3>Cellule</h3><p class="discret">Cliquez sur une cellule de la grille.</p></section>
     <section class="encart discret petit">
@@ -181,9 +183,28 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
     panneau.querySelector('#cellule')!.replaceChildren(ficheCellule(d, f.properties as Record<string, unknown>, ep));
     if (panneau.classList.contains('replie')) basculerPanneau(true);
   });
+  // --- lieux clés : liste + fiche
+  const ouvrirLieu = (id: string, voler = false) => {
+    const poi = d.pois.find((x) => x.id === id);
+    if (!poi) return;
+    const sec = panneau.querySelector('#lieu')!;
+    sec.replaceChildren(ficheLieu(poi, d));
+    if (voler) cB.map.flyTo({ center: poi.coords, zoom: Math.max(cB.map.getZoom(), 15), duration: 700 });
+    if (panneau.classList.contains('replie')) basculerPanneau(true);
+    (sec as HTMLElement).scrollIntoView({ block: 'start', behavior: 'smooth' });
+    window.dispatchEvent(new CustomEvent('ourcq:poi', { detail: { id } }));
+  };
+  const lieux = panneau.querySelector<HTMLElement>('#lieux')!;
+  if (d.pois.length) {
+    lieux.innerHTML = `<h3>Lieux clés</h3><ul class="liste-lieux">${d.pois.map((p) => `<li><button class="lien" data-poi="${esc(p.id)}">${esc(p.nom)}</button></li>`).join('')}</ul>`;
+    lieux.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>('[data-poi]');
+      if (b) ouvrirLieu(b.dataset.poi!, true);
+    });
+  } else lieux.hidden = true;
   cB.map.on('click', 'pois', (e) => {
     const id = e.features?.[0]?.properties?.id;
-    window.dispatchEvent(new CustomEvent('ourcq:poi', { detail: { id } }));
+    if (id) ouvrirLieu(String(id));
   });
   for (const l of ['grille-fill', 'pois']) {
     cB.map.on('mouseenter', l, () => { cB.map.getCanvas().style.cursor = 'pointer'; });
@@ -272,4 +293,19 @@ function ficheCellule(d: Donnees, p: Record<string, unknown>, epActive: Epoque):
     <p>PK ${fmtKm(Number(p.pk_debut))} → ${fmtKm(Number(p.pk_fin))} km · rive ${esc(String(p.rive))} · ${esc(String(p.commune))}
     <span class="discret">(commune majoritaire, ${Math.round(Number(p.part_commune) * 100)} %)</span> ${badge('FAIT')}</p>
     <table class="tab-cellule"><thead><tr><th>Époque</th><th>Usage</th><th>Statut</th></tr></thead><tbody>${lignes}</tbody></table></div>`);
+}
+
+function ficheLieu(p: Poi, d: Donnees): HTMLElement {
+  const eps = p.epoques.map((id) => d.epoques.find((e) => e.id === id)).filter(Boolean)
+    .map((e) => `<span class="pastille" title="${esc(e!.libelle)}">${e!.id}</span>`).join(' ');
+  const src = p.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.titre)}</a> <span class="discret">· consulté le ${esc(s.consulte_le)}</span></li>`).join('');
+  const res = (p.reserves ?? []).map((r) => `<li>${esc(r)}</li>`).join('');
+  return el(`<div class="encart fiche-lieu">
+    <h3>${esc(p.nom)}</h3>
+    <p>${esc(p.texte)} ${badge(p.statut)}</p>
+    <p class="petit">Époques concernées : ${eps} ${badge('EXTRAPOLATION', 'déduit des dates')}</p>
+    ${p.coords_note ? `<p class="petit discret">Position : ${esc(p.coords_note)} ${badge(p.coords_statut ?? 'FAIT')}</p>` : ''}
+    ${res ? `<p class="petit"><strong>Réserves</strong></p><ul class="avert">${res}</ul>` : ''}
+    <p class="petit"><strong>Sources</strong></p><ul class="avert">${src}</ul>
+  </div>`);
 }
