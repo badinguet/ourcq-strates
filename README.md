@@ -2,11 +2,11 @@
 
 Outil web autonome pour voir comment l'urbanisme a changé le long du canal de l'Ourcq, de la Rotonde de la Villette (Paris 19e) jusqu'à la sortie de Bondy, entre les années 1820 et aujourd'hui.
 
-> État : phases 0 à 3 faites (données, géométrie, carte, annotation). Les phases 4 (indicateurs, diagramme) et 5 (fiches, contrôle qualité final) viendront une fois les annotations réalisées. Voir `PROGRESS.md`.
+> État : phases 0 à 5 faites. **Les usages affichés (carte, diagramme, indicateurs) reposent sur une lecture par un assistant IA, non relue par une personne** : ils sont marqués « EXTRAPOLATION — lecture IA, faible confiance ». Toute cellule validée en mode annotation remplace cette lecture. Voir `PROGRESS.md`.
 
 ## Installation
 
-Prérequis : Python 3.12+ avec [`uv`](https://docs.astral.sh/uv/), Node.js 20+.
+Prérequis : Python 3.12+ avec [`uv`](https://docs.astral.sh/uv/) (pour le pipeline seulement), Node.js (version LTS, pour le front). Pour simplement consulter l'outil, Node.js suffit : les données sont déjà dans `data/`.
 
 ```bash
 uv sync                    # dépendances du pipeline
@@ -26,7 +26,7 @@ uv run python -m pipeline.epochs     # description consolidée des époques → 
 uv run python -m pipeline.prefill    # suggestions automatiques pour E5 → data/suggestions_e5.json
 uv run python -m pipeline.vignettes E1 E3  # planches de vignettes par segment → data/raw/planches/ (non versionné)
 uv run python -m pipeline.lecture_ia # lectures IA notées dans data/raw/lecture_ia/*.txt → data/suggestions_ia.json
-uv run python -m pipeline.indicators # indicateurs agrégés des annotations validées → data/indicateurs.json
+uv run python -m pipeline.indicators # indicateurs agrégés (validées, sinon lecture IA) → data/indicateurs.json ; --sans-lecture-ia
 uv run python -m pipeline.pois       # lieux clés (config/pois_sources.json + géocodage IGN) → data/pois.json
 uv run pytest                        # tests du pipeline
 ```
@@ -39,11 +39,12 @@ npm run dev       # http://127.0.0.1:5173/            exploration
 npm run build     # build statique dans web/dist (données copiées dans dist/data)
 ```
 
-**Pré-annotation par lecture IA.** Un assistant IA a lu chaque cellule, époque par époque, sur les planches de vignettes, et a noté sa lecture dans `data/raw/lecture_ia/{E}.txt`. Ces lectures sont affichées « EXTRAPOLATION — lecture IA, faible confiance », jamais en « sûr ». Elles n'entrent ni dans le diagramme ni dans les indicateurs. En mode annotation, Entrée accepte la lecture affichée (sauf en E5, où Entrée accepte la suggestion BD TOPO) ; une fois validée, elle devient une INTERPRÉTATION.
+**Lecture IA.** Un assistant IA a lu chaque cellule, époque par époque, sur les planches de vignettes, et a noté sa lecture dans `data/raw/lecture_ia/{E}.txt` (388 lectures). Ces lectures sont affichées « EXTRAPOLATION — lecture IA, faible confiance », jamais en « sûr ». Faute de validation humaine, ce sont elles qui colorent la carte et le diagramme et qui alimentent les indicateurs. En mode annotation, Entrée accepte la lecture affichée (sauf en E5, où Entrée accepte la suggestion BD TOPO) ; une cellule validée devient une INTERPRÉTATION, remplace la lecture IA et porte un contour foncé dans le diagramme. Après des validations, relancer `uv run python -m pipeline.indicators`.
 
 Le jeu fictif (`tests/fixtures/annotations_fictives.json`, motif arbitraire) sert uniquement à tester le diagramme et les indicateurs : il n'est jamais copié dans `data/` ni dans la build, et le mode annotation le refuse.
 
-Captures et erreurs console : `node tests/e2e/capture.cjs "<url>" <préfixe_sortie> [attente_ms]` (Playwright).
+Contrôle qualité (Playwright, sur la build servie par `npm run preview` sur le port 4173) :
+`node tests/e2e/qa.cjs http://127.0.0.1:4173/ docs/captures` — captures de la carte, du volet de comparaison, du diagramme et d'une fiche, sur ordinateur (1440 px) et mobile (390 px), et relevé des erreurs console. Captures du 2026-12-13 dans `docs/captures/`.
 
 ## Époques
 
@@ -72,10 +73,12 @@ La liste complète (URL, licence, date de consultation) est dans `data/sources.j
 
 - `FAIT` : vient directement d'une source.
 - `INTERPRÉTATION` : lecture humaine d'une image (annotation validée).
-- `EXTRAPOLATION` : déduit ou calculé au-delà de la source (suggestions automatiques, agrégats).
+- `EXTRAPOLATION` : déduit ou calculé au-delà de la source (suggestions automatiques, lecture IA, agrégats).
 
 ## Limites
 
 - Le PK est notre mesure le long de l'axe BD TOPO depuis l'extrémité ouest du bassin de la Villette ; ce n'est pas le PK officiel de navigation.
 - Les cartes anciennes sont calées approximativement (≈ 80 m observés sur E1, ≈ 200 m sur E2, estimations visuelles ponctuelles).
-- Les classes d'usage sont des interprétations ; les suggestions automatiques de E5 sont des extrapolations à valider.
+- Les usages affichés sont une lecture IA non relue. Seul contrôle disponible : sur l'époque actuelle, la lecture IA et la suggestion BD TOPO/APUR ont la même classe dominante dans 60 % des 78 cellules (92 % en accord « souple »). La justesse réelle n'est pas mesurée ; elle est probablement plus faible sur les photos noir et blanc et les cartes anciennes.
+- Les indicateurs (parts, fronts) héritent de cette incertitude : ordre de grandeur seulement.
+- Les grands équipements (Cité des sciences, salles de spectacle, cimetières) n'ont pas de classe dédiée.

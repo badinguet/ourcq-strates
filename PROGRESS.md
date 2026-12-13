@@ -9,9 +9,9 @@ Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
 | 0 — Mise en place et découverte | terminée (pas de blocage : porte A non déclenchée) |
 | 1 — Géométrie | terminée, tests verts |
 | 2 — Carte | terminée |
-| 3 — Annotation + préremplissage E5 | terminée — **arrêt à la porte B** (en attente de « annotations faites ») ; pré-annotation par lecture IA faite pour les 5 époques (à valider) |
-| 4 — Indicateurs + diagramme | **code prêt et testé sur jeu fictif** ; résultats chiffrés après la porte B |
-| 5 — Fiches, QA, build | préparation en cours (lieux clés) ; QA finale après la porte B |
+| 3 — Annotation + préremplissage E5 | terminée ; porte B levée par l'utilisateur, qui a choisi de **ne pas annoter** et de s'appuyer sur la lecture IA (2026-12-13) |
+| 4 — Indicateurs + diagramme | terminée, **sur la base de la lecture IA non validée** (EXTRAPOLATION) |
+| 5 — Fiches, QA, build | terminée : pytest 43/43, build OK, Playwright sans erreur console |
 
 ## Phase 0 — découverte (2026-12-12)
 
@@ -112,6 +112,57 @@ Choix de l'utilisateur : l'assistant IA pré-annote toutes les cellules, l'utili
   - E3/E4 : photos en noir et blanc. Distinguer un atelier d'un immeuble, ou une friche d'un jardin, est souvent impossible à cette échelle.
   - Les grands équipements (Cité des sciences, salles de spectacle) n'ont pas de classe dédiée : ils sont lus « parc » ou « activité », en incertain.
   - Lectures faites en une passe, sans relecture humaine.
+
+## Porte B : décision de l'utilisateur (2026-12-13)
+
+Après la pré-annotation, l'utilisateur a écrit : « je ne vais pas faire l'exercice et me reposer sur ton travail ». Conséquences :
+- aucune cellule n'est validée par une personne : aucune donnée d'usage n'a le statut INTERPRÉTATION ;
+- la carte, le diagramme et les indicateurs affichent la lecture IA, marquée « EXTRAPOLATION — lecture IA, faible confiance » (en-tête du diagramme, infobulles, fiches, panneau d'indicateurs, page Sources et méthode) ;
+- une cellule validée plus tard en mode annotation remplace la lecture IA (contour foncé dans le diagramme) ; relancer alors `pipeline.indicators`.
+
+## Phase 4 — indicateurs et diagramme (2026-12-13)
+
+- `pipeline/indicators.py` : une cellule sans annotation validée prend la lecture IA. La provenance est comptée par groupe (`cellules_lecture_ia`) et par époque (`base`). L'option `--sans-lecture-ia` revient au calcul sur les seules validations. Test ajouté (fusion validée / IA).
+- Résultats actuels, tous en **EXTRAPOLATION** (agrégats de lectures IA non validées, pondérés par la surface ; ordre de grandeur seulement) :
+
+| Époque | 3 premières classes (part de surface) | Front industriel (PK) | Front agricole (PK) |
+|---|---|---|---|
+| E1 | agricole 94 %, résidentiel 5 %, parc 1 % | — | 9,71 km |
+| E2 | agricole 57 %, résidentiel 21 %, infrastructure 10 % | 4,50 km | 9,71 km |
+| E3 | résidentiel 42 %, industrie 21 %, infrastructure 15 % | 7,50 km | 9,71 km |
+| E4 | résidentiel 42 %, industrie 34 %, infrastructure 13 % | 8,50 km | 8,00 km |
+| E5 | résidentiel 55 %, parc 14 %, infrastructure 13 % | 8,75 km | — |
+
+- Lecture prudente :
+  - le front agricole à 9,71 km (fin de l'axe) pour E1 à E3 signifie seulement qu'une cellule de l'extrémité est lue agricole, dominante ou secondaire ;
+  - la progression du front industriel vers l'est (4,5 → 7,5 → 8,5 → 8,75 km) et le recul de l'agricole de E3 à E5 sont cohérents avec les images, mais reposent sur peu de cellules ;
+  - en E5, le front industriel est celui de bâtiments commerciaux ou d'activité lus près de Bondy.
+- Diagramme : l'en-tête indique le nombre de cellules validées et non validées, avec leur statut ; la légende explique le contour des cellules validées. La carte colore la grille de la même façon ; le mode annotation, lui, ne colore que les validations.
+
+## Phase 5 — contrôle qualité et build (2026-12-13)
+
+- `pytest` : 43 tests réussis (9 avertissements de dépréciation shapely).
+- `npm run build` : réussi, sans avertissement affiché. Paquet JS d'environ 1,15 Mo (324 Ko compressé), principalement MapLibre et D3.
+- `tests/e2e/qa.cjs` (Playwright, sur la build) : captures de la carte, du volet de comparaison, du diagramme et d'une fiche de lieu, à 1440 px et à 390 px, dans `docs/captures/`. **Aucune erreur console.** Les tuiles annulées par MapLibre pendant un déplacement (`net::ERR_ABORTED`) sont comptées à part, car ce ne sont pas des erreurs.
+- Correctif mobile : MapLibre rouvrait les crédits de la carte à chaque changement de source, et ils masquaient le bas de la carte. Ils sont désormais repliés tant que l'utilisateur n'appuie pas sur ⓘ. Ils restent affichés en permanence dans le bandeau du bas et dans la page Sources et méthode.
+- Les captures peuvent montrer des zones grises : ce sont des tuiles encore en chargement dans l'environnement de test. Vérification faite : les tuiles concernées existent (HTTP 200) et s'affichent après une attente plus longue.
+- Relecture des statuts : chaque usage affiché porte INTERPRÉTATION ou EXTRAPOLATION ; les dates, noms et chiffres des fiches et des époques portent FAIT, avec leur source dans `data/sources.json`.
+
+## Résumé final
+
+**Ce qui marche**
+- Carte des cinq époques (1820–1866, 1895, 1949, 1965, aujourd'hui), avec un volet de comparaison synchronisé, la grille de 78 cellules, les limites communales et 8 lieux clés sourcés par des sources primaires.
+- Diagramme du canal déroulé et indicateurs, sur ordinateur et sur mobile.
+- Mode annotation (en développement) pour remplacer la lecture IA par des validations humaines.
+
+**Ce qui n'est pas vérifié** : voir la rubrique « Non vérifié » ci-dessous. Le point principal est que la justesse des 388 lectures IA n'est pas mesurée.
+
+**Pistes suivantes**
+- Faire valider au moins un échantillon de cellules par une personne (par exemple 10 % par époque) pour mesurer la justesse de la lecture IA.
+- Recaler les cartes anciennes (E1, E2) pour supprimer les décalages de 80 et 200–250 m.
+- Géoréférencer d'autres plans anciens (Gallica, archives départementales), hors périmètre de la version actuelle.
+- Ajouter une classe « grand équipement ».
+- Mettre l'outil en ligne (seulement sur demande : la build statique `web/dist` est prête).
 
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
