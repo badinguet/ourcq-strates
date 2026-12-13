@@ -71,3 +71,9 @@
 034 S 3 4 probable maisons, un grand bâtiment
 035 N 3 4 incertain maisons, longs hangars, jardins
 035 S 3 - probable maisons et quelques immeubles
+036 N 3 7 incertain maisons, boisement ou friche, chantier au nord-est
+036 S 3 4 probable maisons et ateliers
+037 N 7 3 probable terrain inculte, barres neuves à l'ouest
+037 S 3 - probable grand ensemble de bâtiments, maisons, tours
+038 N 3 7 incertain maisons, terrain remué à l'est
+038 S 3 - probable tours neuves et maisons

@@ -1645,6 +1645,558 @@
         }
       }
     },
+    "E4": {
+      "n": 78,
+      "manquantes": [],
+      "cellules": {
+        "S000-N": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "grand bâtiment neuf en U sur le terrain clair de 1949, îlots autour",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S000-S": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "îlots denses, boulevard planté",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S001-N": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "immeubles, quelques toitures d'ateliers",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S001-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "immeubles et grandes toitures",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S002-N": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "îlots, cours couvertes",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S002-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "toitures d'entrepôts, immeubles",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S003-N": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "îlots denses",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S003-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "îlots et ateliers",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S004-N": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "îlots denses",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S004-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "incertain",
+          "note": "ateliers, voie ferrée traversante",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S005-N": {
+          "classe": 3,
+          "classe2": 5,
+          "confiance": "incertain",
+          "note": "immeubles, voie ferrée, emprise claire au bord de l'eau",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S005-S": {
+          "classe": 4,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "très grande halle et entrepôts",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S006-N": {
+          "classe": 4,
+          "classe2": 1,
+          "confiance": "probable",
+          "note": "rangées de longues halles, darse",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S006-S": {
+          "classe": 4,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "grandes halles parallèles",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S007-N": {
+          "classe": 4,
+          "classe2": 7,
+          "confiance": "probable",
+          "note": "halles, grand chantier et bâtiment long en construction",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S007-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "grandes halles, faisceau de voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S008-N": {
+          "classe": 7,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "vaste chantier (terrassements), bâtiment long neuf",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S008-S": {
+          "classe": 5,
+          "classe2": 7,
+          "confiance": "incertain",
+          "note": "voies ferrées, terrain remué",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S009-N": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "grands bâtiments d'activité, voies au nord",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S009-S": {
+          "classe": 6,
+          "classe2": 7,
+          "confiance": "probable",
+          "note": "deux terrains de sport, terrain nu",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S010-N": {
+          "classe": 3,
+          "classe2": 5,
+          "confiance": "incertain",
+          "note": "bâtiments, voies ferrées au nord",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S010-S": {
+          "classe": 3,
+          "classe2": 7,
+          "confiance": "incertain",
+          "note": "bâti dense, grande parcelle dégagée",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S011-N": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "bâti, terrain de sport, hangars, voies au nord",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S011-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "bâti dense et ateliers",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S012-N": {
+          "classe": 4,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "grandes toitures industrielles",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S012-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "bâti mêlé, ateliers",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S013-N": {
+          "classe": 4,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "grands bâtiments industriels (l'emprise claire de 1949 est bâtie)",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S013-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "bâti, parcelle dégagée",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S014-N": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "grandes halles industrielles, voies au nord",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S014-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "bâti mêlé, arbres",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S015-N": {
+          "classe": 5,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "faisceau de voies, dépôts au bord de l'eau",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S015-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "ateliers et bâti",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S016-N": {
+          "classe": 5,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "faisceau de voies, entrepôts au bord de l'eau",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S016-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "petit bâti dense, entrepôts au bord de l'eau",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S017-N": {
+          "classe": 5,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "faisceau de voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S017-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "probable",
+          "note": "grande usine en sheds, parcelle dégagée",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S018-N": {
+          "classe": 5,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "faisceau de voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S018-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "ateliers et bâti le long de la route",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S019-N": {
+          "classe": 5,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "faisceau de voies, grand dépôt",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S019-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "bâtiments d'activité, stockage ; les lanières de 1949 ont disparu",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S020-N": {
+          "classe": 5,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "voies et hangars de dépôt",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S020-S": {
+          "classe": 4,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "bâtiments d'activité, stockage",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S021-N": {
+          "classe": 5,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "courbe ferroviaire, terrain quadrillé, pavillons",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S021-S": {
+          "classe": 5,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "voies ferrées, route large, bâtiments d'activité",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S022-N": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "pavillons, quelques immeubles",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S022-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "grand entrepôt, voies ferrées",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S023-N": {
+          "classe": 3,
+          "classe2": 2,
+          "confiance": "probable",
+          "note": "barres d'immeubles et parcelles cultivées",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S023-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "bâtiments d'activité, voies ferrées",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S024-N": {
+          "classe": 2,
+          "classe2": 3,
+          "confiance": "probable",
+          "note": "parcelles cultivées, maisons",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S024-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "bâtiments d'activité, faisceau de voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S025-N": {
+          "classe": 2,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "parcelles, maisons, bâtiments d'activité au bord du canal",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S025-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "hangars industriels, voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S026-N": {
+          "classe": 7,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "terrassements à l'est, bâtiments d'activité à l'ouest",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S026-S": {
+          "classe": 5,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "voies et hangars",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S027-N": {
+          "classe": 7,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "terrain remué et broussailles",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S027-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "bâtiments d'activité, voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S028-N": {
+          "classe": 7,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "terrain inculte, boisement spontané",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S028-S": {
+          "classe": 4,
+          "classe2": 5,
+          "confiance": "probable",
+          "note": "grande usine, voies",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S029-N": {
+          "classe": 7,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "terrain inculte, un grand bâtiment, terrassements",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S029-S": {
+          "classe": 4,
+          "classe2": 6,
+          "confiance": "probable",
+          "note": "usine, stade",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S030-N": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "maisons, bâtiments d'activité au bord du canal, courbe ferroviaire",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S030-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "bâtiments d'activité et maisons, voie ferrée",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S031-N": {
+          "classe": 3,
+          "classe2": 2,
+          "confiance": "incertain",
+          "note": "maisons, jardins en lanières",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S031-S": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "maisons",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S032-N": {
+          "classe": 3,
+          "classe2": 7,
+          "confiance": "incertain",
+          "note": "maisons et jardins, terrain dégagé au bord du canal",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S032-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "maisons, ateliers au bord du canal",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S033-N": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "hangars, terrassements au bord du canal, maisons",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S033-S": {
+          "classe": 4,
+          "classe2": 3,
+          "confiance": "incertain",
+          "note": "ateliers et maisons",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S034-N": {
+          "classe": 3,
+          "classe2": 7,
+          "confiance": "incertain",
+          "note": "maisons, aire dégagée de stockage au bord du canal",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S034-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "maisons, un grand bâtiment",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S035-N": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "incertain",
+          "note": "maisons, longs hangars, jardins",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S035-S": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "maisons et quelques immeubles",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S036-N": {
+          "classe": 3,
+          "classe2": 7,
+          "confiance": "incertain",
+          "note": "maisons, boisement ou friche, chantier au nord-est",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S036-S": {
+          "classe": 3,
+          "classe2": 4,
+          "confiance": "probable",
+          "note": "maisons et ateliers",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S037-N": {
+          "classe": 7,
+          "classe2": 3,
+          "confiance": "probable",
+          "note": "terrain inculte, barres neuves à l'ouest",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S037-S": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "grand ensemble de bâtiments, maisons, tours",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S038-N": {
+          "classe": 3,
+          "classe2": 7,
+          "confiance": "incertain",
+          "note": "maisons, terrain remué à l'est",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        },
+        "S038-S": {
+          "classe": 3,
+          "classe2": null,
+          "confiance": "probable",
+          "note": "tours neuves et maisons",
+          "statut": "EXTRAPOLATION — lecture IA, faible confiance"
+        }
+      }
+    },
     "E5": {
       "n": 78,
       "manquantes": [],

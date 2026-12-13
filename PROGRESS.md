@@ -9,7 +9,7 @@ Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
 | 0 — Mise en place et découverte | terminée (pas de blocage : porte A non déclenchée) |
 | 1 — Géométrie | terminée, tests verts |
 | 2 — Carte | terminée |
-| 3 — Annotation + préremplissage E5 | terminée — **arrêt à la porte B** (en attente de « annotations faites ») |
+| 3 — Annotation + préremplissage E5 | terminée — **arrêt à la porte B** (en attente de « annotations faites ») ; pré-annotation par lecture IA faite pour les 5 époques (à valider) |
 | 4 — Indicateurs + diagramme | **code prêt et testé sur jeu fictif** ; résultats chiffrés après la porte B |
 | 5 — Fiches, QA, build | préparation en cours (lieux clés) ; QA finale après la porte B |
 
@@ -98,6 +98,21 @@ Sur décision de l'utilisateur (« avancer hors annotations »), le code de la p
 - Le parc de la Villette n'a pas de fiche propre : sa date d'ouverture n'est pas vérifiée dans une source primaire.
 - « Époques concernées » d'un lieu = époques postérieures à la construction attestée (déduction, affichée en EXTRAPOLATION). Positions des ZAC = points indicatifs (EXTRAPOLATION).
 
+## Pré-annotation par lecture IA (option A, 2026-12-13)
+
+Choix de l'utilisateur : l'assistant IA pré-annote toutes les cellules, l'utilisateur valide ou corrige.
+
+- **Méthode** : `pipeline/vignettes.py` produit, pour chaque époque, une vignette par segment de 250 m (cellule nord en rouge, sud en jaune), à partir des mêmes services que la carte (tuiles en cache dans `data/raw/tuiles/`, planches dans `data/raw/planches/`, non versionnées). L'assistant a lu chaque planche à l'œil et noté une ligne par cellule dans `data/raw/lecture_ia/{E}.txt` (classe, classe secondaire, confiance, note). `pipeline/lecture_ia.py` contrôle ces fichiers et produit `data/suggestions_ia.json`.
+- **Statut** : « EXTRAPOLATION — lecture IA, faible confiance ». La confiance « sûr » est refusée (test). Ces lectures n'entrent **ni dans le diagramme ni dans les indicateurs** : elles s'affichent dans la fiche de cellule (« non validée par un humain ») et dans le mode annotation, où Entrée les accepte (origine `suggestion_ia_acceptee`). Elles deviennent alors des INTERPRÉTATIONS. En E5, Entrée accepte toujours la suggestion BD TOPO ; la lecture IA sert seulement de comparaison.
+- **Volume** : 388 lectures (E1 78, E2 76 car le segment 0 est hors couverture, E3 78, E4 78, E5 78).
+- **Contrôle indirect (E5, EXTRAPOLATION)** : sur les 78 cellules, la lecture IA de l'orthophoto actuelle et la suggestion BD TOPO/APUR ont la même classe dominante dans 60 % des cas. L'accord « souple » (dominante de l'une = dominante ou secondaire de l'autre) est de 92 %. Désaccord le plus fréquent : l'IA voit du résidentiel là où les vecteurs voient de l'activité (14 cellules). Ce n'est pas une mesure de justesse (aucune des deux n'est une vérité terrain).
+- **Limites connues** :
+  - E1 : décalage de calage d'environ 80 m, donc les cellules sud contiennent souvent le canal et la route dessinés.
+  - E2 : décalage d'environ 200 à 250 m. La lecture suit le canal **dessiné**, pas la grille ; la rive sud du canal dessiné est peu visible dans les vignettes ; l'atlas ne dessine pas le bâti courant des îlots parisiens (les îlots y sont lus « résidentiel, incertain »).
+  - E3/E4 : photos en noir et blanc. Distinguer un atelier d'un immeuble, ou une friche d'un jardin, est souvent impossible à cette échelle.
+  - Les grands équipements (Cité des sciences, salles de spectacle) n'ont pas de classe dédiée : ils sont lus « parc » ou « activité », en incertain.
+  - Lectures faites en une passe, sans relecture humaine.
+
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
 - Les décalages E1 (~80 m) et E2 (~200–250 m) sont des estimations visuelles ponctuelles, pas des mesures systématiques.
@@ -107,4 +122,4 @@ Sur décision de l'utilisateur (« avancer hors annotations »), le code de la p
 - **Nombre de logements des ZAC Écocité et Quartier durable** : le cartoguide Séquano 2022 donne « 1 380 logements » pour les deux, ce qui ressemble à une erreur de copie. Chiffre non repris.
 - **Date d'ouverture du parc de la Villette** et **état d'avancement actuel des ZAC** (sources de 2018 à 2022) : non vérifiés.
 - **Licences des sources des lieux clés** autres que POP (paris.fr, Pantin, MRAe, Séquano) : non vérifiées. Ces sources sont seulement citées et reformulées.
-
+- **Justesse des lectures IA** (388 cellules) : non mesurée. Seul l'accord avec la BD TOPO en E5 est connu (60 % pour la classe dominante).
