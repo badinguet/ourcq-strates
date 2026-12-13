@@ -71,3 +71,9 @@
 034 S 4 3 incertain grand bâtiment commercial, immeubles
 035 N 3 4 probable maisons, long hangar
 035 S 3 4 incertain immeubles, bâtiments commerciaux
+036 N 3 - probable maisons et immeubles
+036 S 3 4 incertain maisons, bâtiments commerciaux
+037 N 3 - probable grand ensemble de bâtiments, maisons
+037 S 3 4 probable maisons, immeubles, commerces
+038 N 3 4 incertain maisons, activité portuaire et stockage à l'est
+038 S 3 - probable tours et maisons
