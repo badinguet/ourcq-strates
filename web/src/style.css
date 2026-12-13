@@ -77,3 +77,31 @@ dt { color: var(--discret); } dd { margin: 0; overflow-wrap: anywhere; }
   .panneau.replie { width: 100%; max-height: 0; border: 0; }
   .legende { columns: 1; }
 }
+
+/* ---------- mode annotation ---------- */
+.mode-annotation { --l-panneau: 400px; }
+kbd { display: inline-block; min-width: 1.3em; padding: 0 .25em; border: 1px solid #999; border-bottom-width: 2px; border-radius: 3px; background: #fafafa; font: 600 .75rem ui-monospace, monospace; text-align: center; color: #222; }
+.etat-sauvegarde { font-size: .78rem; color: #cfcfc9; max-width: 22rem; }
+.etat-sauvegarde.ok { color: #8fe3a8; } .etat-sauvegarde.ko { color: #ffb4a8; }
+.prog { display: grid; grid-template-columns: 2rem 1fr 4.2rem; align-items: center; gap: .4rem; font-size: .8rem; margin: .15rem 0; }
+.prog.actif { font-weight: 700; }
+.barre { height: 8px; background: #e8e5de; border-radius: 4px; overflow: hidden; }
+.barre > div { height: 100%; background: var(--interp); }
+.classes { display: grid; grid-template-columns: 1fr; gap: .2rem; }
+.classes button, .confiances button { text-align: left; font: inherit; font-size: .85rem; padding: .25rem .4rem; border: 1px solid var(--ligne); background: #fff; border-radius: 4px; cursor: pointer; }
+.classes button.sel { border-color: #1d1d1b; box-shadow: inset 4px 0 0 #1d1d1b; font-weight: 700; }
+.classes button.sel2 { border-color: #888; box-shadow: inset 4px 0 0 #aaa; font-style: italic; }
+.confiances { display: flex; gap: .3rem; margin: .5rem 0; }
+.confiances button { flex: 1; text-align: center; }
+.confiances button.sel { background: #1d1d1b; color: #fff; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+.note { display: block; font-size: .85rem; }
+.note textarea { width: 100%; font: inherit; margin-top: .2rem; }
+.nav { display: flex; gap: .3rem; margin-top: .5rem; }
+.btn-c { flex: 1; font: inherit; font-size: .85rem; padding: .35rem; border: 1px solid #1d1d1b; border-radius: 4px; background: #fff; cursor: pointer; }
+#valider { background: #1d1d1b; color: #fff; }
+.suggestion { border: 1px dashed var(--extrap); border-radius: 4px; padding: .3rem .5rem; margin-top: .4rem; background: #fff8f2; }
+.suggestion p { margin: .2rem 0; }
+.bloc { padding: .4rem; border-radius: 4px; }
+.raccourcis { padding-left: 1rem; margin: 0; }
+.raccourcis li { margin: .15rem 0; }

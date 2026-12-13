@@ -127,6 +127,23 @@
       "licence": "Licence Ouverte Etalab 2.0",
       "usage": "Dates des prises de vue sur le corridor (ORTHOIMAGERY.ORTHOPHOTOS)",
       "consulte_le": "2026-12-12"
+    },
+    "ign_bdtopo_occupation": {
+      "titre": "BD TOPO® — bâtiments, zones d'activité, végétation, réseaux (WFS Géoplateforme)",
+      "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO",
+      "producteur": "IGN",
+      "licence": "Licence Ouverte Etalab 2.0",
+      "usage": "Préremplissage E5 (suggestion automatique)",
+      "consulte_le": "2026-12-13"
+    },
+    "apur_emprise_batie": {
+      "titre": "APUR — Emprise bâtie Paris et Métropole du Grand Paris (année de construction)",
+      "url": "https://opendata.apur.org",
+      "producteur": "Apur",
+      "licence": "ODbL (métadonnées du portail opendata.apur.org)",
+      "usage": "Indices d'âge du bâti en E5 (suggestion automatique)",
+      "consulte_le": "2026-12-13",
+      "note": "Services carto2.apur.org/apur/rest/services/OPENDATA/EMPRISE_BATIE_PARIS et EMPRISE_BATIE_PETITE_COURONNE"
     }
   }
 }

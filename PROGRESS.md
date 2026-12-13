@@ -8,8 +8,8 @@ Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
 |---|---|
 | 0 — Mise en place et découverte | terminée (pas de blocage : porte A non déclenchée) |
 | 1 — Géométrie | terminée, tests verts |
-| 2 — Carte | en cours |
-| 3 — Annotation + préremplissage E5 | à faire, puis **porte B** |
+| 2 — Carte | terminée |
+| 3 — Annotation + préremplissage E5 | terminée — **arrêt à la porte B** (en attente de « annotations faites ») |
 | 4 — Indicateurs + diagramme | après la porte B |
 | 5 — Fiches, QA, build | après la porte B |
 
@@ -52,6 +52,27 @@ Journal de bord, tenu à jour au fil de l'eau. Dates au format AAAA-MM-JJ.
 - Grille : 39 segments × 2 rives = 78 cellules. Partition par Voronoï sur l'axe densifié (pas de chevauchement), eau BD TOPO retirée.
 - Tests `pytest` : 9 verts.
 
+## Phase 2 — carte (2026-12-13)
+- `pipeline/epochs.py` → `data/epoques.json` : chaque texte d'époque (dates, licence, avertissements) vient de `config/layers.json` et porte un statut + une source.
+- Deux cartes MapLibre synchronisées, volet glissant (souris, tactile, flèches au clavier), sélecteurs d'époques, mode « une époque ».
+- Couches : axe, frontières communales (+ points de passage), bande 500 m, grille masquable, hachures « pas de donnée », POI (vides jusqu'à la phase 5).
+- E2 passe par l'opération `export` d'ArcGIS (`{bbox-epsg-3857}`) : plus lente que des tuiles en cache.
+- Corrigé : la CSS MapLibre (`.maplibregl-map { position: relative }`) écrasait le positionnement des cartes.
+- Captures Playwright 1440 px et 390 px : aucune erreur console.
+
+## Phase 3 — annotation et préremplissage (2026-12-13)
+- `pipeline/prefill.py` → `data/suggestions_e5.json` (78 cellules, `EXTRAPOLATION — suggestion automatique`, confiance plafonnée à « probable ») :
+  - BD TOPO : bâtiments par usage, zones d'activité, végétation, terrains de sport, voies ferrées et routes majeures élargies, eau ;
+  - APUR emprise bâtie (Paris + Métropole du Grand Paris) : année médiane du bâti, part construite avant 1914 / depuis 2000 ;
+  - **OSM landuse : non utilisé** (Overpass injoignable lors du calcul ; le code le prend si disponible) ;
+  - **BDNB : non utilisée** — licence non vérifiable depuis l'environnement (bdnb.io, data.gouv.fr injoignables ; l'API ne publie pas sa description). Repli : APUR, qui couvre déjà tout le corridor.
+  - Répartition des classes suggérées : activité 32, résidentiel 23, parc 12, infrastructure 11 ; confiance : 38 probable, 40 incertain.
+  - Limite constatée : les chantiers récents (ex. S014-N, Pantin) ressortent en « activité » ; la validation humaine est indispensable.
+- Mode annotation (`?mode=annotation`, dev uniquement) : touches physiques 0–7 (compatibles AZERTY), `S` + chiffre pour la classe secondaire, Q/W/E pour la confiance avec passage automatique, Entrée pour accepter une suggestion E5, sauvegarde `POST /api/annotations` → `data/annotations.json` + localStorage + export/import JSON.
+- Testé avec Playwright (saisie, sauvegarde fichier, acceptation de suggestion) ; fichier d'annotations remis à zéro après les tests.
+
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
 - Les décalages E1 (~80 m) et E2 (~200–250 m) sont des estimations visuelles ponctuelles, pas des mesures systématiques.
+- **Licence de la BDNB** (non utilisée pour cette raison).
+- Le libellé du cahier des charges « E2 : vers 1895–1900 » : le service APUR date l'atlas de 1895 ; la fourchette 1895–1900 n'a été vue que dans un résumé de moteur de recherche. L'interface affiche « daté 1895 par le producteur ».

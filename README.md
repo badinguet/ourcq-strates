@@ -1,0 +1,71 @@
+# Ourcq, strates
+
+Outil web autonome pour voir comment l'urbanisme a changé le long du canal de l'Ourcq, de la Rotonde de la Villette (Paris 19e) jusqu'à la sortie de Bondy, entre les années 1820 et aujourd'hui.
+
+> État : phases 0 à 3 faites (données, géométrie, carte, annotation). Les phases 4 (indicateurs, diagramme) et 5 (fiches, contrôle qualité final) viendront une fois les annotations réalisées. Voir `PROGRESS.md`.
+
+## Installation
+
+Prérequis : Python 3.12+ avec [`uv`](https://docs.astral.sh/uv/), Node.js 20+.
+
+```bash
+uv sync                    # dépendances du pipeline
+cd web && npm install      # dépendances du front
+```
+
+## Commandes
+
+### Pipeline (depuis la racine)
+```bash
+uv run python -m pipeline.discover   # GetCapabilities WMTS (+ service APUR) → config/layers.json
+uv run python -m pipeline.axis       # axe (OSM / BD TOPO), eau, communes → data/raw/
+uv run python -m pipeline.geometry   # axe orienté, PK, communes, grille → data/*.geojson
+uv run python -m pipeline.coverage   # vignettes de contrôle → docs/apercus/ + couverture
+uv run python -m pipeline.dates      # dates réelles des prises de vue (graphes de mosaïquage IGN)
+uv run python -m pipeline.epochs     # description consolidée des époques → data/epoques.json
+uv run python -m pipeline.prefill    # suggestions automatiques pour E5 → data/suggestions_e5.json
+uv run pytest                        # tests du pipeline
+```
+
+### Front (depuis `web/`)
+```bash
+npm run dev       # http://127.0.0.1:5173/            exploration
+                  # http://127.0.0.1:5173/?mode=annotation   annotation (dev uniquement)
+npm run build     # build statique dans web/dist (données copiées dans dist/data)
+```
+
+Captures et erreurs console : `node tests/e2e/capture.cjs "<url>" <préfixe_sortie> [attente_ms]` (Playwright).
+
+## Époques
+
+| Id | Libellé | Source retenue |
+|---|---|---|
+| E1 | vers 1820–1866 | IGN SCAN État-major 10k (`GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10`) |
+| E2 | vers 1895–1900 | APUR, Atlas du département de la Seine 1895 (service ArcGIS, bonus) |
+| E3 | 1950–1965 | IGN `ORTHOIMAGERY.ORTHOPHOTOS.1950-1965` (corridor : prises de vue de 1949) |
+| E4 | 1965–1980 | IGN `ORTHOIMAGERY.ORTHOPHOTOS.1965-1980` (corridor : mission 1965) |
+| E5 | aujourd'hui | IGN `ORTHOIMAGERY.ORTHOPHOTOS` (corridor : vols d'août 2024) |
+
+Le fichier `config/layers.json` (généré) fait foi pour les noms de couches et paramètres de service.
+
+## Sources et licences
+
+La liste complète (URL, licence, date de consultation) est dans `data/sources.json` et dans la fenêtre « Sources et méthode » de l'interface.
+
+- **IGN – Géoplateforme** : SCAN État-major, BD ORTHO et BD ORTHO historique, BD TOPO, ADMIN EXPRESS, graphes de mosaïquage — Licence Ouverte Etalab 2.0.
+- **APUR** : Atlas du département de la Seine 1895 (licence ODbL d'après le géocatalogue APUR, **à confirmer**), emprise bâtie Paris / Métropole du Grand Paris — ODbL.
+- **OpenStreetMap** (contrôle de l'axe) — © contributeurs OpenStreetMap, ODbL.
+- **geo.api.gouv.fr** (contours communaux) — Licence Ouverte Etalab 2.0.
+- **BDNB (CSTB)** : prévue par le cahier des charges mais **non utilisée** (licence non vérifiable depuis l'environnement de travail ; l'emprise bâtie APUR couvre déjà tout le corridor).
+
+## Statuts affichés
+
+- `FAIT` : vient directement d'une source.
+- `INTERPRÉTATION` : lecture humaine d'une image (annotation validée).
+- `EXTRAPOLATION` : déduit ou calculé au-delà de la source (suggestions automatiques, agrégats).
+
+## Limites
+
+- Le PK est notre mesure le long de l'axe BD TOPO depuis l'extrémité ouest du bassin de la Villette ; ce n'est pas le PK officiel de navigation.
+- Les cartes anciennes sont calées approximativement (≈ 80 m observés sur E1, ≈ 200 m sur E2, estimations visuelles ponctuelles).
+- Les classes d'usage sont des interprétations ; les suggestions automatiques de E5 sont des extrapolations à valider.

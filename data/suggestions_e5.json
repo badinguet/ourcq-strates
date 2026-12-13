@@ -1,1 +1,1502 @@
-{"cellules": {}}
+{
+  "genere_le": "2026-12-13",
+  "statut": "EXTRAPOLATION — suggestion automatique",
+  "methode": "Part de surface de chaque classe dans la cellule (bâtiments BD TOPO par usage, zones d'activité, végétation, terrains de sport, voies ferrées et routes majeures élargies, eau) ; classe dominante = plus grande part ; secondaire si ≥ 25 % de la dominante ; confiance « probable » si la dominante couvre ≥ 25 % de la cellule et ≥ 50 % de la surface classée, sinon « incertain ». Les parts peuvent se recouvrir (une zone d'activité contient des bâtiments) : leur somme peut dépasser 100 %.",
+  "osm_landuse_utilise": false,
+  "sources": [
+    "ign_bdtopo_occupation",
+    "apur_emprise_batie"
+  ],
+  "cellules": {
+    "S000-N": {
+      "classe": 6,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.142,
+        "4": 0.123,
+        "6": 0.189,
+        "5": 0.083
+      },
+      "part_non_couverte": 0.463,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1993,
+        "part_bati_avant_1914": 0.21,
+        "part_bati_depuis_2000": 0.08,
+        "n_emprises_datees": 50,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S000-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.304,
+        "4": 0.115,
+        "6": 0.014
+      },
+      "part_non_couverte": 0.567,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1991,
+        "part_bati_avant_1914": 0.3,
+        "part_bati_depuis_2000": 0.15,
+        "n_emprises_datees": 74,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S001-N": {
+      "classe": 3,
+      "classe2": 6,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.204,
+        "4": 0.058,
+        "6": 0.197,
+        "5": 0.047
+      },
+      "part_non_couverte": 0.494,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1987,
+        "part_bati_avant_1914": 0.11,
+        "part_bati_depuis_2000": 0.02,
+        "n_emprises_datees": 55,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S001-S": {
+      "classe": 3,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.292,
+        "4": 0.065,
+        "6": 0.068
+      },
+      "part_non_couverte": 0.575,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1986,
+        "part_bati_avant_1914": 0.19,
+        "part_bati_depuis_2000": 0.19,
+        "n_emprises_datees": 60,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S002-N": {
+      "classe": 3,
+      "classe2": 6,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.287,
+        "4": 0.039,
+        "6": 0.115,
+        "5": 0.047
+      },
+      "part_non_couverte": 0.512,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1961,
+        "part_bati_avant_1914": 0.23,
+        "part_bati_depuis_2000": 0.03,
+        "n_emprises_datees": 79,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S002-S": {
+      "classe": 3,
+      "classe2": 6,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.233,
+        "4": 0.063,
+        "6": 0.188,
+        "5": 0.011
+      },
+      "part_non_couverte": 0.505,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1908,
+        "part_bati_avant_1914": 0.65,
+        "part_bati_depuis_2000": 0.09,
+        "n_emprises_datees": 74,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S003-N": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.257,
+        "4": 0.153,
+        "6": 0.104,
+        "5": 0.012
+      },
+      "part_non_couverte": 0.474,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1972,
+        "part_bati_avant_1914": 0.38,
+        "part_bati_depuis_2000": 0.12,
+        "n_emprises_datees": 70,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S003-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.283,
+        "4": 0.127,
+        "6": 0.074
+      },
+      "part_non_couverte": 0.516,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1984,
+        "part_bati_avant_1914": 0.22,
+        "part_bati_depuis_2000": 0.15,
+        "n_emprises_datees": 86,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S004-N": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.257,
+        "4": 0.143,
+        "6": 0.083
+      },
+      "part_non_couverte": 0.517,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1923,
+        "part_bati_avant_1914": 0.37,
+        "part_bati_depuis_2000": 0.12,
+        "n_emprises_datees": 80,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S004-S": {
+      "classe": 3,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.263,
+        "4": 0.036,
+        "6": 0.01
+      },
+      "part_non_couverte": 0.691,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1973,
+        "part_bati_avant_1914": 0.05,
+        "part_bati_depuis_2000": 0.22,
+        "n_emprises_datees": 46,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S005-N": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.225,
+        "4": 0.148,
+        "6": 0.023,
+        "5": 0.044
+      },
+      "part_non_couverte": 0.56,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1976,
+        "part_bati_avant_1914": 0.2,
+        "part_bati_depuis_2000": 0.08,
+        "n_emprises_datees": 60,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S005-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.263,
+        "4": 0.112,
+        "6": 0.028,
+        "5": 0.02
+      },
+      "part_non_couverte": 0.577,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2000,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.62,
+        "n_emprises_datees": 42,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S006-N": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.095,
+        "4": 0.04,
+        "6": 0.618,
+        "1": 0.126
+      },
+      "part_non_couverte": 0.121,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1930,
+        "part_bati_avant_1914": 0.39,
+        "part_bati_depuis_2000": 0.39,
+        "n_emprises_datees": 34,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S006-S": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.176,
+        "6": 0.986
+      },
+      "part_non_couverte": 0.0,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1863,
+        "part_bati_avant_1914": 1.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 2,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S007-N": {
+      "classe": 6,
+      "classe2": 4,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.306,
+        "6": 1.0,
+        "1": 0.125
+      },
+      "part_non_couverte": 0.0,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1983,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 3,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S007-S": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.068,
+        "6": 1.0
+      },
+      "part_non_couverte": 0.0,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1863,
+        "part_bati_avant_1914": 0.91,
+        "part_bati_depuis_2000": 0.09,
+        "n_emprises_datees": 2,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S008-N": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.169,
+        "6": 0.804,
+        "5": 0.137,
+        "1": 0.034
+      },
+      "part_non_couverte": 0.0,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1983,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.08,
+        "n_emprises_datees": 2,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S008-S": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.12,
+        "6": 0.674,
+        "5": 0.155
+      },
+      "part_non_couverte": 0.051,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1989,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.41,
+        "n_emprises_datees": 5,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S009-N": {
+      "classe": 5,
+      "classe2": 4,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.013,
+        "4": 0.169,
+        "6": 0.005,
+        "5": 0.319
+      },
+      "part_non_couverte": 0.494,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1980,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 2,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S009-S": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.017,
+        "4": 0.01,
+        "6": 0.484,
+        "5": 0.096
+      },
+      "part_non_couverte": 0.393,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2013,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 5,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S010-N": {
+      "classe": 5,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.139,
+        "4": 0.122,
+        "6": 0.034,
+        "5": 0.195
+      },
+      "part_non_couverte": 0.51,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2017,
+        "part_bati_avant_1914": 0.15,
+        "part_bati_depuis_2000": 0.79,
+        "n_emprises_datees": 44,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S010-S": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.083,
+        "4": 0.24,
+        "5": 0.052
+      },
+      "part_non_couverte": 0.625,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1900,
+        "part_bati_avant_1914": 0.87,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 48,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S011-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.03,
+        "4": 0.2,
+        "6": 0.036,
+        "5": 0.194
+      },
+      "part_non_couverte": 0.54,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1990,
+        "part_bati_avant_1914": 0.25,
+        "part_bati_depuis_2000": 0.34,
+        "n_emprises_datees": 20,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S011-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.247,
+        "4": 0.18,
+        "6": 0.051,
+        "5": 0.006
+      },
+      "part_non_couverte": 0.516,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2002,
+        "part_bati_avant_1914": 0.31,
+        "part_bati_depuis_2000": 0.59,
+        "n_emprises_datees": 130,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S012-N": {
+      "classe": 4,
+      "classe2": 6,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.039,
+        "4": 0.359,
+        "6": 0.143,
+        "5": 0.048
+      },
+      "part_non_couverte": 0.411,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1990,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 41,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S012-S": {
+      "classe": 3,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.29,
+        "4": 0.027,
+        "6": 0.022
+      },
+      "part_non_couverte": 0.661,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2009,
+        "part_bati_avant_1914": 0.12,
+        "part_bati_depuis_2000": 0.57,
+        "n_emprises_datees": 114,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S013-N": {
+      "classe": 4,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.06,
+        "4": 0.464,
+        "5": 0.048
+      },
+      "part_non_couverte": 0.428,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1978,
+        "part_bati_avant_1914": 0.32,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 46,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S013-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.194,
+        "4": 0.165,
+        "6": 0.051,
+        "5": 0.02
+      },
+      "part_non_couverte": 0.57,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1961,
+        "part_bati_avant_1914": 0.09,
+        "part_bati_depuis_2000": 0.07,
+        "n_emprises_datees": 81,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S014-N": {
+      "classe": 4,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.835,
+        "5": 0.04
+      },
+      "part_non_couverte": 0.125,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2012,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.88,
+        "n_emprises_datees": 8,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S014-S": {
+      "classe": 3,
+      "classe2": 6,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.193,
+        "4": 0.089,
+        "6": 0.137,
+        "5": 0.064
+      },
+      "part_non_couverte": 0.517,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1994,
+        "part_bati_avant_1914": 0.09,
+        "part_bati_depuis_2000": 0.23,
+        "n_emprises_datees": 85,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S015-N": {
+      "classe": 4,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.583
+      },
+      "part_non_couverte": 0.417,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1914,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.18,
+        "n_emprises_datees": 7,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S015-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.165,
+        "4": 0.135,
+        "6": 0.13,
+        "5": 0.03
+      },
+      "part_non_couverte": 0.54,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1999,
+        "part_bati_avant_1914": 0.21,
+        "part_bati_depuis_2000": 0.43,
+        "n_emprises_datees": 89,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S016-N": {
+      "classe": 4,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.375,
+        "5": 0.033
+      },
+      "part_non_couverte": 0.592,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1914,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 1,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S016-S": {
+      "classe": 3,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.296,
+        "4": 0.05,
+        "6": 0.021,
+        "7": 0.042,
+        "5": 0.047
+      },
+      "part_non_couverte": 0.544,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2003,
+        "part_bati_avant_1914": 0.21,
+        "part_bati_depuis_2000": 0.53,
+        "n_emprises_datees": 149,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S017-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.016,
+        "4": 0.142,
+        "5": 0.08
+      },
+      "part_non_couverte": 0.762,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2016,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 4,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S017-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.13,
+        "4": 0.105,
+        "6": 0.007,
+        "7": 0.036,
+        "5": 0.055
+      },
+      "part_non_couverte": 0.667,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1973,
+        "part_bati_avant_1914": 0.05,
+        "part_bati_depuis_2000": 0.09,
+        "n_emprises_datees": 46,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S018-N": {
+      "classe": 5,
+      "classe2": null,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.01,
+        "5": 0.151
+      },
+      "part_non_couverte": 0.839,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2016,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 18,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S018-S": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.107,
+        "4": 0.221,
+        "6": 0.018,
+        "5": 0.058
+      },
+      "part_non_couverte": 0.596,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1930,
+        "part_bati_avant_1914": 0.39,
+        "part_bati_depuis_2000": 0.29,
+        "n_emprises_datees": 109,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S019-N": {
+      "classe": 5,
+      "classe2": null,
+      "confiance": "incertain",
+      "parts": {
+        "4": 0.047,
+        "5": 0.191
+      },
+      "part_non_couverte": 0.762,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2016,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 11,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S019-S": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.123,
+        "4": 0.259,
+        "5": 0.058
+      },
+      "part_non_couverte": 0.56,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2008,
+        "part_bati_avant_1914": 0.2,
+        "part_bati_depuis_2000": 0.74,
+        "n_emprises_datees": 56,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S020-N": {
+      "classe": 5,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.038,
+        "5": 0.261
+      },
+      "part_non_couverte": 0.701,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1930,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 2,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S020-S": {
+      "classe": 4,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.043,
+        "4": 0.273,
+        "5": 0.061
+      },
+      "part_non_couverte": 0.623,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2021,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 23,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S021-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.033,
+        "4": 0.287,
+        "5": 0.11
+      },
+      "part_non_couverte": 0.57,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1980,
+        "part_bati_avant_1914": 0.01,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 43,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S021-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.034,
+        "4": 0.392,
+        "5": 0.215
+      },
+      "part_non_couverte": 0.359,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2023,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.98,
+        "n_emprises_datees": 13,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S022-N": {
+      "classe": 3,
+      "classe2": null,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.187,
+        "4": 0.027,
+        "5": 0.017
+      },
+      "part_non_couverte": 0.769,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1930,
+        "part_bati_avant_1914": 0.13,
+        "part_bati_depuis_2000": 0.06,
+        "n_emprises_datees": 272,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S022-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.314,
+        "2": 0.009,
+        "5": 0.27
+      },
+      "part_non_couverte": 0.407,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2015,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 13,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S023-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.06,
+        "4": 0.184,
+        "6": 0.081,
+        "5": 0.127
+      },
+      "part_non_couverte": 0.548,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1959,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.01,
+        "n_emprises_datees": 41,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S023-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.027,
+        "4": 0.235,
+        "5": 0.179
+      },
+      "part_non_couverte": 0.559,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1925,
+        "part_bati_avant_1914": 0.42,
+        "part_bati_depuis_2000": 0.4,
+        "n_emprises_datees": 56,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S024-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.056,
+        "4": 0.553,
+        "6": 0.095,
+        "5": 0.175
+      },
+      "part_non_couverte": 0.121,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2010,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.74,
+        "n_emprises_datees": 17,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S024-S": {
+      "classe": 5,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "4": 0.09,
+        "5": 0.191
+      },
+      "part_non_couverte": 0.719,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2018,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.98,
+        "n_emprises_datees": 6,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S025-N": {
+      "classe": 4,
+      "classe2": 6,
+      "confiance": "incertain",
+      "parts": {
+        "4": 0.439,
+        "6": 0.389,
+        "5": 0.122
+      },
+      "part_non_couverte": 0.05,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2024,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.99,
+        "n_emprises_datees": 4,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S025-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "4": 0.185,
+        "5": 0.113
+      },
+      "part_non_couverte": 0.702,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1920,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 11,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S026-N": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.046,
+        "6": 0.582,
+        "5": 0.056
+      },
+      "part_non_couverte": 0.316,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {}
+    },
+    "S026-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.017,
+        "4": 0.226,
+        "5": 0.092
+      },
+      "part_non_couverte": 0.665,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2019,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.63,
+        "n_emprises_datees": 12,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S027-N": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "6": 0.705,
+        "5": 0.048
+      },
+      "part_non_couverte": 0.247,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {}
+    },
+    "S027-S": {
+      "classe": 5,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.077,
+        "4": 0.082,
+        "6": 0.044,
+        "5": 0.19
+      },
+      "part_non_couverte": 0.607,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2020,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 12,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S028-N": {
+      "classe": 6,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.031,
+        "6": 0.379,
+        "5": 0.037
+      },
+      "part_non_couverte": 0.553,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1990,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 2,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S028-S": {
+      "classe": 4,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.061,
+        "4": 0.366,
+        "5": 0.067
+      },
+      "part_non_couverte": 0.506,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2013,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 1.0,
+        "n_emprises_datees": 23,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S029-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "4": 0.259,
+        "6": 0.008,
+        "5": 0.174
+      },
+      "part_non_couverte": 0.559,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1966,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.47,
+        "n_emprises_datees": 10,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S029-S": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.153,
+        "4": 0.077,
+        "6": 0.022,
+        "5": 0.053
+      },
+      "part_non_couverte": 0.695,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2019,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.94,
+        "n_emprises_datees": 27,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S030-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.06,
+        "4": 0.336,
+        "6": 0.056,
+        "5": 0.198
+      },
+      "part_non_couverte": 0.35,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2012,
+        "part_bati_avant_1914": 0.02,
+        "part_bati_depuis_2000": 0.54,
+        "n_emprises_datees": 86,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S030-S": {
+      "classe": 5,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.09,
+        "4": 0.072,
+        "6": 0.036,
+        "5": 0.183
+      },
+      "part_non_couverte": 0.619,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2019,
+        "part_bati_avant_1914": 0.01,
+        "part_bati_depuis_2000": 0.69,
+        "n_emprises_datees": 59,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S031-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.083,
+        "4": 0.15,
+        "6": 0.043,
+        "5": 0.108
+      },
+      "part_non_couverte": 0.616,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1968,
+        "part_bati_avant_1914": 0.06,
+        "part_bati_depuis_2000": 0.13,
+        "n_emprises_datees": 151,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S031-S": {
+      "classe": 5,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.07,
+        "4": 0.045,
+        "5": 0.196
+      },
+      "part_non_couverte": 0.689,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1952,
+        "part_bati_avant_1914": 0.09,
+        "part_bati_depuis_2000": 0.19,
+        "n_emprises_datees": 114,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S032-N": {
+      "classe": 5,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.099,
+        "4": 0.008,
+        "5": 0.145
+      },
+      "part_non_couverte": 0.748,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1945,
+        "part_bati_avant_1914": 0.04,
+        "part_bati_depuis_2000": 0.01,
+        "n_emprises_datees": 137,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S032-S": {
+      "classe": 5,
+      "classe2": null,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.029,
+        "4": 0.042,
+        "5": 0.203
+      },
+      "part_non_couverte": 0.726,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1969,
+        "part_bati_avant_1914": 0.03,
+        "part_bati_depuis_2000": 0.0,
+        "n_emprises_datees": 10,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S033-N": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.026,
+        "4": 0.167,
+        "5": 0.086
+      },
+      "part_non_couverte": 0.721,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1974,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.13,
+        "n_emprises_datees": 20,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S033-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.013,
+        "4": 0.316,
+        "6": 0.015,
+        "5": 0.1
+      },
+      "part_non_couverte": 0.556,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1968,
+        "part_bati_avant_1914": 0.05,
+        "part_bati_depuis_2000": 0.04,
+        "n_emprises_datees": 25,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S034-N": {
+      "classe": 3,
+      "classe2": null,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.27
+      },
+      "part_non_couverte": 0.73,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2023,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.85,
+        "n_emprises_datees": 33,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S034-S": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "probable",
+      "parts": {
+        "3": 0.121,
+        "4": 0.383,
+        "5": 0.104
+      },
+      "part_non_couverte": 0.392,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1993,
+        "part_bati_avant_1914": 0.03,
+        "part_bati_depuis_2000": 0.18,
+        "n_emprises_datees": 85,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S035-N": {
+      "classe": 3,
+      "classe2": 4,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.21,
+        "4": 0.073
+      },
+      "part_non_couverte": 0.717,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1987,
+        "part_bati_avant_1914": 0.01,
+        "part_bati_depuis_2000": 0.25,
+        "n_emprises_datees": 151,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S035-S": {
+      "classe": 4,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.064,
+        "4": 0.17,
+        "6": 0.008,
+        "5": 0.104
+      },
+      "part_non_couverte": 0.654,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2002,
+        "part_bati_avant_1914": 0.0,
+        "part_bati_depuis_2000": 0.71,
+        "n_emprises_datees": 25,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S036-N": {
+      "classe": 6,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.101,
+        "4": 0.069,
+        "6": 0.145
+      },
+      "part_non_couverte": 0.685,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1967,
+        "part_bati_avant_1914": 0.01,
+        "part_bati_depuis_2000": 0.28,
+        "n_emprises_datees": 138,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S036-S": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.087,
+        "4": 0.168,
+        "6": 0.005,
+        "5": 0.064
+      },
+      "part_non_couverte": 0.676,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2002,
+        "part_bati_avant_1914": 0.09,
+        "part_bati_depuis_2000": 0.54,
+        "n_emprises_datees": 120,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S037-N": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.078,
+        "4": 0.159,
+        "5": 0.023
+      },
+      "part_non_couverte": 0.74,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 2000,
+        "part_bati_avant_1914": 0.05,
+        "part_bati_depuis_2000": 0.62,
+        "n_emprises_datees": 139,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S037-S": {
+      "classe": 4,
+      "classe2": 6,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.05,
+        "4": 0.126,
+        "6": 0.114,
+        "5": 0.062
+      },
+      "part_non_couverte": 0.648,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1961,
+        "part_bati_avant_1914": 0.1,
+        "part_bati_depuis_2000": 0.08,
+        "n_emprises_datees": 89,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S038-N": {
+      "classe": 4,
+      "classe2": 3,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.122,
+        "4": 0.203,
+        "5": 0.036
+      },
+      "part_non_couverte": 0.639,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1956,
+        "part_bati_avant_1914": 0.15,
+        "part_bati_depuis_2000": 0.09,
+        "n_emprises_datees": 161,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    },
+    "S038-S": {
+      "classe": 3,
+      "classe2": 5,
+      "confiance": "incertain",
+      "parts": {
+        "3": 0.104,
+        "4": 0.062,
+        "6": 0.018,
+        "5": 0.069
+      },
+      "part_non_couverte": 0.747,
+      "statut": "EXTRAPOLATION — suggestion automatique",
+      "indices": {
+        "bati_annee_mediane": 1966,
+        "part_bati_avant_1914": 0.1,
+        "part_bati_depuis_2000": 0.22,
+        "n_emprises_datees": 105,
+        "source": "APUR emprise bâtie (an_const), pondéré par la surface au sol"
+      }
+    }
+  }
+}

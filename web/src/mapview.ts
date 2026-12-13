@@ -108,6 +108,7 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
       }
     },
     surbrillance(id: number | null) {
+      if (!map.getSource('grille')) { hover = null; return; }
       if (hover !== null) map.setFeatureState({ source: 'grille', id: hover }, { hover: false });
       hover = id;
       if (id !== null) map.setFeatureState({ source: 'grille', id }, { hover: true });
