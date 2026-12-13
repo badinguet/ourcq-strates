@@ -35,3 +35,15 @@
 016 S 3 - probable îlots denses
 017 N 5 4 probable faisceau de voies, bâtiment au bord de l'eau
 017 S 3 - probable immeubles
+018 N 5 - probable faisceau de voies
+018 S 3 4 incertain maisons et immeubles, entrepôt à l'est
+019 N 5 4 probable faisceau de voies, grand dépôt
+019 S 3 4 incertain immeubles récents et entrepôts
+020 N 5 4 probable voies ferrées, dépôt, cimetière au nord-est
+020 S 4 3 incertain bâtiments d'activité, immeubles récents, terrain nu
+021 N 3 5 incertain pavillons, cimetière à l'ouest, courbe ferroviaire
+021 S 5 4 probable autoroute, voies ferrées, bâtiments d'activité
+022 N 3 - probable pavillons
+022 S 5 7 incertain autoroute, voies ferrées, terrain dégagé
+023 N 3 5 incertain immeubles, voies ferrées à l'est
+023 S 4 5 incertain bâtiments d'activité, voies au sud
