@@ -6,3 +6,4 @@ web/dist/
 data/raw/*.gpkg
 test-results/
 *.log
+ourcq-strates.bundle
