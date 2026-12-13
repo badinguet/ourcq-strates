@@ -1,4 +1,5 @@
 // Vue d'exploration : sélecteur d'époques, comparaison par volet glissant, encart « Source de cette époque ».
+import { ouvrirPassages } from './passages';
 import type { MapLayerMouseEvent } from 'maplibre-gl';
 import { annotationValidee, fmtKm, LIBELLE_IA, lectureAffichee, lectureIA, sansDonnee, type CellProps, type Donnees, type Epoque, type Poi } from './data';
 import { creerDiagramme, legendeDiagramme, panneauIndicateurs } from './diagram';
@@ -23,6 +24,7 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
       <label class="ctl bascule"><input type="checkbox" id="chkComparer" ${comparer ? 'checked' : ''}/> <span>Comparer</span></label>
       <label class="ctl bascule"><input type="checkbox" id="chkGrille" checked/> <span>Grille</span></label>
       <button id="btnPanneau" class="btn" aria-expanded="true">Panneau</button>
+      <button id="btnPassages" class="btn">Passages ▶</button>
       <button id="btnSources" class="btn">Sources et méthode</button>
     </div>
   </header>`);
@@ -161,6 +163,18 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
   btnP.addEventListener('click', () => basculerPanneau());
   if (window.matchMedia('(max-width: 700px)').matches) basculerPanneau(false);
   entete.querySelector('#btnSources')!.addEventListener('click', () => panneauSources(d));
+  entete.querySelector('#btnPassages')!.addEventListener('click', () => ouvrirPassages(d, {
+    voirSurCarte(a: string, b: string) {
+      // place l'époque de départ à gauche et celle d'arrivée à droite, volet de comparaison actif
+      const eA = dispo.find((x) => x.id === a); const eB = dispo.find((x) => x.id === b);
+      if (!eA || !eB) return;
+      epA = eA; epB = eB; comparer = true;
+      entete.querySelector<HTMLSelectElement>('#selA')!.value = a;
+      entete.querySelector<HTMLSelectElement>('#selB')!.value = b;
+      entete.querySelector<HTMLInputElement>('#chkComparer')!.checked = true;
+      majEtiquettes();
+    },
+  }));
 
   // --- survol / clic sur la grille (sur la carte du dessus)
   const bulle = zone.querySelector<HTMLElement>('#infobulle')!;

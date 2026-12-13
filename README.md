@@ -50,7 +50,17 @@ npm run build     # build statique dans web/dist (données copiées dans dist/da
 Le jeu fictif (`tests/fixtures/annotations_fictives.json`, motif arbitraire) sert uniquement à tester le diagramme et les indicateurs : il n'est jamais copié dans `data/` ni dans la build, et le mode annotation le refuse.
 
 Contrôle qualité (Playwright, sur la build servie par `npm run preview` sur le port 4173) :
-`node tests/e2e/qa.cjs http://127.0.0.1:4173/ docs/captures` — captures de la carte, du volet de comparaison, du diagramme et d'une fiche, sur ordinateur (1440 px) et mobile (390 px), et relevé des erreurs console. Captures du 2026-12-13 dans `docs/captures/`.
+`node tests/e2e/qa.cjs http://127.0.0.1:4173/ docs/captures` — captures de la carte, du volet de comparaison, du diagramme, d'une fiche et de la fenêtre « Passages », sur ordinateur (1440 px) et mobile (390 px), et relevé des erreurs console. Captures du 2026-12-13 dans `docs/captures/`.
+
+## Passages entre époques
+
+Le bouton **Passages ▶** ouvre une fenêtre qui compare deux époques, cellule par cellule (statut EXTRAPOLATION) :
+- un **graphique de flux** : à gauche, la classe dominante à la première date ; à droite, à la seconde ; chaque ruban est proportionnel à la surface des cellules qui passent d'une classe à l'autre ;
+- **▶ Lecture** enchaîne E1→E2, E2→E3, E3→E4 puis E4→E5. Chaque saut est annoncé avec les dates réelles des deux sources. L'animation ne montre aucun état intermédiaire : rien n'est connu entre deux instantanés ;
+- une **bande le long du canal** montre où sont les cellules qui changent (gris : inchangée ; couleur : nouvelle classe ; hachures : pas de donnée). Le survol d'un ruban met ses cellules en évidence ;
+- un tableau des flux, la liste des précautions de lecture et un bouton qui ouvre les deux époques dans le volet de la carte.
+
+Les données viennent de `data/indicateurs.json`, clé `transitions`, calculée par `pipeline/indicators.py` pour tous les couples d'époques.
 
 ## Époques
 
@@ -87,4 +97,5 @@ La liste complète (URL, licence, date de consultation) est dans `data/sources.j
 - Les cartes anciennes sont calées approximativement (≈ 80 m observés sur E1, ≈ 200 m sur E2, estimations visuelles ponctuelles).
 - Les usages affichés sont une lecture IA non relue. Seul contrôle disponible : sur l'époque actuelle, la lecture IA et la suggestion BD TOPO/APUR ont la même classe dominante dans 60 % des 78 cellules (92 % en accord « souple »). La justesse réelle n'est pas mesurée ; elle est probablement plus faible sur les photos noir et blanc et les cartes anciennes.
 - Les indicateurs (parts, fronts) héritent de cette incertitude : ordre de grandeur seulement.
+- Les passages entre époques cumulent l'incertitude de deux lectures. Ils comptent la surface entière des cellules dont la classe *dominante* change, pas la surface réellement transformée. Passer d'une carte dessinée (E1, E2) à une photographie aérienne (E3 à E5) peut créer de faux changements.
 - Les grands équipements (Cité des sciences, salles de spectacle, cimetières) n'ont pas de classe dédiée.

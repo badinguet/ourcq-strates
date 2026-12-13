@@ -81,7 +81,14 @@ export interface IndicateursEpoque {
   corridor: GroupeIndicateur; par_rive: Record<string, GroupeIndicateur>; par_commune: Record<string, GroupeIndicateur>;
   fronts: { industrie: Front | null; agricole: Front | null }; partiel: boolean; statut: Statut; etat?: string; base?: string;
 }
-export interface Indicateurs { genere_le?: string; statut?: Statut; methode?: string; epoques: IndicateursEpoque[] }
+/** Un flux d'un passage : cellules dont la classe dominante passe de `de` à `a`. */
+export interface Flux { de: number; a: number; surface_m2: number; cellules: string[]; part: number }
+/** Comparaison directe de deux instantanés (aucun état intermédiaire). Statut : EXTRAPOLATION. */
+export interface Transition {
+  de: string; a: string; consecutives: boolean; cellules_comparees: number; cellules_avec_lecture_ia: number;
+  surface_comparee_m2: number; part_inchangee: number | null; flux: Flux[]; statut: Statut;
+}
+export interface Indicateurs { genere_le?: string; statut?: Statut; methode?: string; epoques: IndicateursEpoque[]; transitions?: Transition[] }
 
 export interface Donnees {
   epoques: Epoque[];

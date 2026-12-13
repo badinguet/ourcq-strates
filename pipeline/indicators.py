@@ -19,6 +19,12 @@ Définitions :
   ou secondaire (« subsiste »).
 Tant que la couverture d'une époque n'est pas complète, ses indicateurs sont marqués `partiel`.
 
+Passages entre époques (`transitions`) : pour chaque couple d'époques (Ei, Ej), i < j, surface et
+nombre de cellules passant de la classe dominante a (en Ei) à la classe b (en Ej), sur les seules
+cellules lues aux deux époques. C'est une comparaison de deux instantanés : rien n'est supposé
+entre les deux dates (pas d'interpolation). Statut EXTRAPOLATION ; une transition cumule
+l'incertitude des deux lectures.
+
 Usage : uv run python -m pipeline.indicators [--annotations CHEMIN] [--sortie CHEMIN] [--sans-lecture-ia]
 """
 from __future__ import annotations
@@ -71,12 +77,49 @@ def _front(cellules: list[dict], ann: dict[str, dict], code: int, secondaire: bo
     return {"pk_m": c["pk_fin"], "cellule": c["id"], "commune": c["commune"], "rive": c["rive"]}
 
 
+def _transitions(cellules: list[dict], ordre: list[str], lectures: dict[str, dict[str, dict]]) -> list[dict]:
+    """Matrices de passage entre toutes les paires d'époques (i < j), pondérées par la surface."""
+    surf = {c["id"]: c["surface_m2"] for c in cellules}
+    sortie = []
+    for i, a in enumerate(ordre):
+        for j in range(i + 1, len(ordre)):
+            b = ordre[j]
+            la, lb = lectures.get(a) or {}, lectures.get(b) or {}
+            communes = sorted(set(la) & set(lb))
+            if not communes:
+                continue
+            flux: dict[tuple[int, int], dict] = {}
+            for cid in communes:
+                k = (la[cid]["classe"], lb[cid]["classe"])
+                f = flux.setdefault(k, {"de": k[0], "a": k[1], "surface_m2": 0.0, "cellules": []})
+                f["surface_m2"] += surf[cid]
+                f["cellules"].append(cid)
+            total = sum(surf[c] for c in communes)
+            liste = sorted(flux.values(), key=lambda f: (-f["surface_m2"], f["de"], f["a"]))
+            for f in liste:
+                f["part"] = round(f["surface_m2"] / total, 4)
+                f["surface_m2"] = round(f["surface_m2"])
+            stable = sum(f["part"] for f in liste if f["de"] == f["a"])
+            ia = sum(1 for c in communes if la[c].get("origine") == "lecture_ia" or lb[c].get("origine") == "lecture_ia")
+            sortie.append({
+                "de": a, "a": b, "consecutives": j == i + 1,
+                "cellules_comparees": len(communes),
+                "cellules_avec_lecture_ia": ia,
+                "surface_comparee_m2": round(total),
+                "part_inchangee": round(stable, 4),
+                "flux": liste,
+                "statut": STATUT,
+            })
+    return sortie
+
+
 def calculer(cellules: list[dict], epoques: list[dict], annotations: dict, lectures_ia: dict | None = None) -> dict:
     """Calcule les indicateurs. `cellules` : propriétés de la grille ; `annotations` : contenu du fichier ;
     `lectures_ia` : contenu de suggestions_ia.json (facultatif) pour compléter les cellules non validées."""
     par_epoque = annotations.get("annotations", {}) or {}
     ia_par_epoque = ((lectures_ia or {}).get("epoques") or {})
     sortie = []
+    lectures_par_epoque: dict[str, dict[str, dict]] = {}
     for ep in epoques:
         eid = ep["id"]
         exclus = set((ep.get("couverture") or {}).get("segments_sans_donnee") or [])
@@ -93,6 +136,7 @@ def calculer(cellules: list[dict], epoques: list[dict], annotations: dict, lectu
                 retenues[cid] = {**l, "origine": "lecture_ia"}
         n_ia = len(retenues) - len(valides)
         valides = retenues
+        lectures_par_epoque[eid] = valides
         corridor = _groupe(annotables, valides)
         communes = sorted({c["commune"] for c in annotables})
         entree = {
@@ -128,6 +172,7 @@ def calculer(cellules: list[dict], epoques: list[dict], annotations: dict, lectu
         ),
         "classes": CLASSES,
         "epoques": sortie,
+        "transitions": _transitions(cellules, [e["id"] for e in epoques], lectures_par_epoque),
     }
 
 

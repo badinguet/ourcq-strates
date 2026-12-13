@@ -80,3 +80,39 @@ def test_lecture_ia_complete_les_non_validees():
     assert e["corridor"]["parts"]["4"] == 0.5 and e["corridor"]["parts"]["2"] == 0.5
     assert e["base"].startswith("mixte")
     assert calculer(cellules, epoques, ann)["epoques"][0]["base"] == "annotations validées"
+
+
+def test_transitions_matrice():
+    """Les flux d'un couple d'époques couvrent toute la surface comparée, sans cellule en double."""
+    from pipeline.indicators import calculer
+    cellules = [
+        {"id": c, "segment": s, "rive": "nord", "commune": "X", "pk_debut": 0, "pk_fin": 250, "surface_m2": m}
+        for c, s, m in (("A", 0, 100), ("B", 1, 300), ("C", 2, 100))
+    ]
+    epoques = [{"id": "E1", "couverture": {"segments_sans_donnee": []}},
+               {"id": "E2", "couverture": {"segments_sans_donnee": [2]}}]
+    ann = {"annotations": {
+        "E1": {"A": {"classe": 2, "valide": True}, "B": {"classe": 2, "valide": True}, "C": {"classe": 2, "valide": True}},
+        "E2": {"A": {"classe": 2, "valide": True}, "B": {"classe": 4, "valide": True}, "C": {"classe": 4, "valide": True}},
+    }}
+    t = calculer(cellules, epoques, ann)["transitions"]
+    assert len(t) == 1
+    t = t[0]
+    assert (t["de"], t["a"], t["consecutives"]) == ("E1", "E2", True)
+    assert t["cellules_comparees"] == 2          # C exclue : pas de donnée en E2
+    assert t["part_inchangee"] == pytest.approx(0.25)
+    assert sum(f["part"] for f in t["flux"]) == pytest.approx(1)
+    assert t["flux"][0] == {"de": 2, "a": 4, "surface_m2": 300, "cellules": ["B"], "part": 0.75}
+    ids = [c for f in t["flux"] for c in f["cellules"]]
+    assert len(ids) == len(set(ids))
+
+
+def test_transitions_donnees_reelles():
+    """Sur les données du dépôt : 10 couples, chacun cohérent avec les époques."""
+    import json as _json
+    d = _json.loads((ROOT / "data/indicateurs.json").read_text())
+    t = d["transitions"]
+    assert len(t) == 10 and sum(x["consecutives"] for x in t) == 4
+    for x in t:
+        assert x["statut"] == "EXTRAPOLATION"
+        assert sum(f["part"] for f in x["flux"]) == pytest.approx(1, abs=1e-3)

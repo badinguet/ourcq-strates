@@ -1,4 +1,4 @@
-// Contrôle qualité de la build : captures (carte, volet de comparaison, diagramme, fiche de lieu)
+// Contrôle qualité de la build : captures (carte, volet de comparaison, diagramme, fiche de lieu, passages)
 // sur ordinateur (1440 px) et mobile (390 px), et relevé des erreurs console.
 // Usage : node tests/e2e/qa.cjs <url> <dossier_sortie>
 const { chromium } = require('playwright');
@@ -50,6 +50,18 @@ const fs = require('fs');
     await page.waitForTimeout(12000);
     await page.screenshot({ path: `${dossier}/fiche_${nom}.jpg`, quality: 80 });
     bilan.push(`${nom} fiche : ${(await page.locator('#lieu').innerText()).split('\n')[0]}`);
+
+    // 5. Passages entre époques (graphique de flux, après la fin de l'animation)
+    if (mobile && !(await page.locator('#panneau.replie').count())) await page.click('#btnPanneau');
+    await page.click('#btnPassages');
+    await page.waitForTimeout(1800);
+    await page.screenshot({ path: `${dossier}/passages_${nom}.jpg`, quality: 80 });
+    await page.click('.pas-etape >> nth=3');
+    await page.waitForTimeout(1800);
+    bilan.push(`${nom} passages : ${await page.locator('.pas-ruban').count()} rubans (E4→E5), ${await page.locator('.pas-case').count()} cases`);
+    await page.click('.pas-carte');
+    await page.waitForTimeout(500);
+    bilan.push(`${nom} passages → carte : comparer=${await page.isChecked('#chkComparer')} ${await page.inputValue('#selA')}/${await page.inputValue('#selB')}`);
     await page.close();
   }
   await browser.close();

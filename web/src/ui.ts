@@ -78,6 +78,14 @@ export function panneauSources(d: Donnees) {
     qu'ordre de grandeur. Une époque non entièrement couverte est marquée d'un astérisque.</p>
     <p>Le diagramme du canal déroulé place une bande par époque, sans transition entre elles ; l'opacité suit la confiance
     (sûr › probable › incertain) et les hachures signalent « incertain », « illisible » et « pas de donnée ».</p>
+    <h3>Passages entre époques</h3>
+    <p>La fenêtre « Passages » (${badge('EXTRAPOLATION')}) compare deux époques cellule par cellule : pour chaque couple
+    de classes dominantes (avant → après), elle additionne la surface des cellules concernées. Seules les cellules lues aux deux
+    dates sont comparées. Un ruban compte la surface <em>entière</em> des cellules dont la classe dominante change, pas la surface
+    réellement transformée. La lecture animée enchaîne les passages entre époques successives par sauts, avec les dates réelles de
+    chaque source : elle ne montre aucun état intermédiaire, car rien n'est connu entre deux instantanés. Chaque passage cumule
+    l'incertitude de deux lectures, et le passage d'une carte dessinée (E1, E2) à une photographie aérienne (E3 à E5) peut créer
+    de faux changements.</p>
     <h3>Lieux clés</h3>
     <p>Les fiches sont rédigées uniquement à partir des passages lus dans les sources citées (de préférence primaires : base Mérimée,
     Inventaire général, Ville de Paris, avis de l'autorité environnementale, aménageurs). Les « époques concernées » sont déduites

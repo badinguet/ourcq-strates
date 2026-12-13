@@ -177,6 +177,33 @@ Demande de l'utilisateur : une application autonome. Option retenue avec lui : *
   - ouverture en `file://` dans Chromium, sur ordinateur et sur mobile : 388 cellules, 8 lieux, images E2 et E5 affichées, aucune erreur console.
 - Non vérifié : Safari et Firefox (seul Chromium est disponible dans l'environnement de test).
 
+## Passages entre époques (2026-12-13)
+
+Demande de l'utilisateur : « ajoute une analyse dynamique de passage entre les époques, graphique et animé ».
+- **Calcul** : `pipeline/indicators.py` (`_transitions`) produit, pour chaque couple d'époques (10 couples, dont 4 successifs), la surface des cellules qui passent de chaque classe dominante à chaque autre. Seules les cellules lues aux deux dates sont comparées. Le résultat est écrit dans `data/indicateurs.json` (`transitions`), avec le statut EXTRAPOLATION. Deux tests ont été ajoutés (45 tests passent).
+- **Interface** : `web/src/passages.ts`, ouvert par le bouton « Passages ▶ ».
+  - Graphique de flux D3.
+  - Lecture animée par sauts : les rubans se dévoilent de gauche à droite, puis la colonne d'arrivée apparaît, avec une pause d'environ 3,6 s par passage. Pas d'animation si le système demande moins de mouvement.
+  - Bande le long du canal liée au survol des rubans.
+  - Tableau, précautions de lecture, lien vers le volet de la carte.
+- **Respect de la règle « pas d'interpolation »** : aucun état intermédiaire n'est dessiné. Les dates réelles des deux sources sont affichées à chaque saut, avec la mention « comparaison directe, aucun état intermédiaire ».
+- **Résultats** (EXTRAPOLATION, lecture IA non relue) :
+
+  | Passage | Cellules comparées | Surface inchangée | Principaux changements |
+  |---|---|---|---|
+  | E1 → E2 | 76 | 58 % | agricole → résidentiel 17 % ; agricole → infrastructure 10 % |
+  | E2 → E3 | 76 | 38 % | agricole → résidentiel 17 % ; agricole → infrastructure 12 % |
+  | E3 → E4 | 78 | 74 % | résidentiel → industrie 6 % ; agricole → résidentiel 5 % |
+  | E4 → E5 | 78 | 53 % | industrie → résidentiel 14 % ; friche → parc 5 % |
+  | E1 → E5 (non successives) | 78 | 4 % | agricole → résidentiel 51 % ; agricole → parc 14 % |
+
+- **Point d'attention** : certains flux viennent probablement d'écarts de lecture plutôt que du terrain. C'est le cas de « résidentiel → industrie » entre 1949 et 1965 : les photos noir et blanc ne permettent pas de distinguer de façon fiable un immeuble d'un bâtiment d'activité. À relire en mode annotation avant toute conclusion.
+- **Vérifications** :
+  - Playwright sur ordinateur (1440 px) et mobile (390 px) : graphique, lecture complète jusqu'à E4→E5, survol, choix libre E1→E5, renvoi vers la carte. Aucune erreur console.
+  - Captures `docs/captures/passages_*.jpg`.
+  - Version autonome régénérée et testée en `file://`.
+- **Correctif** : la build ne contenait pas le module de transitions de d3, retiré à l'optimisation. L'animation passe donc par `requestAnimationFrame`.
+
 ## Non vérifié
 - **Licence de l'Atlas 1895 (E2)** : le service indique seulement « Apur, IGN » ; la fiche du géocatalogue APUR mentionnerait l'ODbL (vu dans un résultat de moteur de recherche, page non lue directement car hôte injoignable). Affichée « à confirmer » dans l'interface.
 - Les décalages E1 (~80 m) et E2 (~200–250 m) sont des estimations visuelles ponctuelles, pas des mesures systématiques.
@@ -188,3 +215,4 @@ Demande de l'utilisateur : une application autonome. Option retenue avec lui : *
 - **Licences des sources des lieux clés** autres que POP (paris.fr, Pantin, MRAe, Séquano) : non vérifiées. Ces sources sont seulement citées et reformulées.
 - **Justesse des lectures IA** (388 cellules) : non mesurée. Seul l'accord avec la BD TOPO en E5 est connu (60 % pour la classe dominante).
 - **Version autonome dans Safari et Firefox** : non testée (seul Chromium est disponible ici).
+- **Flux des passages entre époques** : non vérifiés cellule par cellule. Ils héritent de la justesse non mesurée des lectures IA, et une erreur à l'une des deux dates crée un faux changement.

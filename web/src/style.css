@@ -162,3 +162,47 @@ button:disabled { opacity: .45; cursor: not-allowed; }
   .maplibregl-ctrl-bottom-left > .maplibregl-ctrl-attrib.maplibregl-compact-show:not([data-ouvert]) { padding: 2px 0 2px 24px; }
   .maplibregl-ctrl-attrib.maplibregl-compact-show:not([data-ouvert]) .maplibregl-ctrl-attrib-inner { display: none; }
 }
+
+/* --- Fenêtre « Passages entre époques » */
+.passages { width: min(1040px, 96vw); position: relative; }
+.passages h2 { margin: .2rem 0 .3rem; }
+.pas-h3 { font-size: 1rem; margin: 1.1rem 0 .3rem; }
+.pas-intro, .pas-aide { font-size: .85rem; color: #4a4a45; margin: .3rem 0; max-width: 75ch; }
+.pas-controles { display: flex; flex-wrap: wrap; gap: .5rem .8rem; align-items: center; margin: .6rem 0; }
+.pas-etapes { display: flex; flex-wrap: wrap; gap: .3rem; }
+.pas-etape { background: #f1efe9; color: #222; font-variant-numeric: tabular-nums; }
+.pas-etape[aria-pressed="true"] { background: #1d1d1b; color: #fff; }
+.pas-lecture { min-width: 6.5rem; }
+.pas-libre { display: flex; gap: .5rem; font-size: .85rem; align-items: center; }
+.pas-dates { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; font-size: .85rem; padding: .4rem .6rem; background: #f6f4ef; border-radius: 6px; }
+.pas-saut { color: #888; }
+.pas-chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .5rem; margin: .7rem 0; }
+.pas-tuile { border: 1px solid var(--ligne); border-radius: 6px; padding: .45rem .6rem; display: flex; flex-direction: column; gap: .15rem; }
+.pas-val { font-size: 1.35rem; font-weight: 600; font-variant-numeric: tabular-nums; color: #1d1d1b; }
+.pas-val-txt { font-size: 1rem; }
+.pas-leg { font-size: .78rem; color: #55554f; }
+.pas-flux svg, .pas-bande svg { display: block; }
+.pas-bande { overflow-x: auto; }
+.pas-col { font-size: 12px; font-weight: 600; fill: #1d1d1b; }
+.pas-milieu { font-size: 11px; fill: #77736a; font-style: italic; }
+.pas-lib { font-size: 11.5px; fill: #1d1d1b; }
+.pas-lib-val { fill: #55554f; font-variant-numeric: tabular-nums; }
+.pas-ruban { opacity: .62; stroke: #fff; stroke-width: .6; transition: opacity .15s; cursor: default; }
+.pas-ruban.inchange { opacity: .22; }
+.pas-ruban.actif { opacity: .9; }
+.pas-ruban.attenue { opacity: .07; }
+.pas-case { stroke: none; transition: opacity .15s; }
+.pas-case.attenue { opacity: .15; }
+.pas-commune, .pas-pk, .pas-rive { font-size: 10.5px; fill: #55554f; }
+.pas-limite { stroke: #1d1d1b; stroke-dasharray: 3 3; stroke-width: 1; }
+.pas-avert { font-size: .83rem; padding-left: 1.1rem; max-width: 85ch; }
+.pas-avert li { margin: .3rem 0; }
+.pas-tab tr.inchange td { color: #77736a; }
+.pas-bulle { position: absolute; }
+@media (max-width: 700px) {
+  .passages { padding: .8rem; }
+  .pas-chiffres { grid-template-columns: 1fr 1fr; }
+  .pas-val { font-size: 1.1rem; }
+}
+@media (prefers-reduced-motion: reduce) { .pas-ruban, .pas-case { transition: none; } }
+@media (max-width: 560px) { .pas-lib { font-size: 10.5px; } .pas-col { font-size: 11px; } }

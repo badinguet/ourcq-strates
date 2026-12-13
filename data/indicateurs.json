@@ -990,5 +990,2027 @@
       "statut": "EXTRAPOLATION",
       "base": "lecture IA non validée"
     }
+  ],
+  "transitions": [
+    {
+      "de": "E1",
+      "a": "E2",
+      "consecutives": true,
+      "cellules_comparees": 76,
+      "cellules_avec_lecture_ia": 76,
+      "surface_comparee_m2": 5394238,
+      "part_inchangee": 0.5822,
+      "flux": [
+        {
+          "de": 2,
+          "a": 2,
+          "surface_m2": 2921096,
+          "cellules": [
+            "S008-S",
+            "S012-S",
+            "S013-N",
+            "S014-N",
+            "S015-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S019-S",
+            "S020-S",
+            "S021-N",
+            "S021-S",
+            "S022-N",
+            "S023-N",
+            "S023-S",
+            "S024-N",
+            "S024-S",
+            "S025-N",
+            "S025-S",
+            "S026-N",
+            "S026-S",
+            "S027-N",
+            "S027-S",
+            "S028-N",
+            "S028-S",
+            "S029-N",
+            "S029-S",
+            "S030-N",
+            "S031-N",
+            "S032-N",
+            "S033-N",
+            "S034-N",
+            "S034-S",
+            "S035-N",
+            "S035-S",
+            "S036-N",
+            "S036-S",
+            "S037-N",
+            "S037-S",
+            "S038-N"
+          ],
+          "part": 0.5415
+        },
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 904377,
+          "cellules": [
+            "S001-N",
+            "S002-S",
+            "S003-S",
+            "S004-N",
+            "S004-S",
+            "S010-S",
+            "S011-S",
+            "S013-S",
+            "S015-S",
+            "S016-S",
+            "S018-S",
+            "S022-S",
+            "S031-S"
+          ],
+          "part": 0.1677
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 540376,
+          "cellules": [
+            "S007-S",
+            "S008-N",
+            "S009-N",
+            "S010-N",
+            "S011-N",
+            "S012-N",
+            "S020-N"
+          ],
+          "part": 0.1002
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 473309,
+          "cellules": [
+            "S005-N",
+            "S005-S",
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S009-S",
+            "S017-S"
+          ],
+          "part": 0.0877
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 219376,
+          "cellules": [
+            "S002-N",
+            "S003-N",
+            "S014-S"
+          ],
+          "part": 0.0407
+        },
+        {
+          "de": 6,
+          "a": 2,
+          "surface_m2": 70575,
+          "cellules": [
+            "S032-S"
+          ],
+          "part": 0.0131
+        },
+        {
+          "de": 3,
+          "a": 2,
+          "surface_m2": 69831,
+          "cellules": [
+            "S033-S"
+          ],
+          "part": 0.0129
+        },
+        {
+          "de": 2,
+          "a": 1,
+          "surface_m2": 68957,
+          "cellules": [
+            "S030-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 2,
+          "a": 0,
+          "surface_m2": 66960,
+          "cellules": [
+            "S001-S"
+          ],
+          "part": 0.0124
+        },
+        {
+          "de": 2,
+          "a": 6,
+          "surface_m2": 59381,
+          "cellules": [
+            "S038-S"
+          ],
+          "part": 0.011
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E1",
+      "a": "E3",
+      "consecutives": false,
+      "cellules_comparees": 78,
+      "cellules_avec_lecture_ia": 78,
+      "surface_comparee_m2": 5533079,
+      "part_inchangee": 0.1835,
+      "flux": [
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 1960031,
+          "cellules": [
+            "S000-N",
+            "S000-S",
+            "S001-N",
+            "S001-S",
+            "S002-S",
+            "S003-S",
+            "S004-N",
+            "S005-N",
+            "S010-N",
+            "S010-S",
+            "S011-N",
+            "S012-S",
+            "S013-S",
+            "S015-S",
+            "S016-S",
+            "S019-S",
+            "S022-N",
+            "S030-N",
+            "S030-S",
+            "S031-S",
+            "S032-N",
+            "S034-S",
+            "S035-N",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N",
+            "S038-S"
+          ],
+          "part": 0.3542
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 1135744,
+          "cellules": [
+            "S004-S",
+            "S005-S",
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S007-S",
+            "S011-S",
+            "S012-N",
+            "S014-N",
+            "S017-S",
+            "S018-S",
+            "S023-S",
+            "S025-S",
+            "S027-S",
+            "S028-S",
+            "S029-S"
+          ],
+          "part": 0.2053
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 854134,
+          "cellules": [
+            "S008-N",
+            "S008-S",
+            "S015-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S020-N",
+            "S021-S",
+            "S022-S",
+            "S024-S",
+            "S026-S"
+          ],
+          "part": 0.1544
+        },
+        {
+          "de": 2,
+          "a": 2,
+          "surface_m2": 726037,
+          "cellules": [
+            "S020-S",
+            "S021-N",
+            "S023-N",
+            "S024-N",
+            "S025-N",
+            "S026-N",
+            "S031-N",
+            "S033-N",
+            "S034-N",
+            "S035-S"
+          ],
+          "part": 0.1312
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 497351,
+          "cellules": [
+            "S009-N",
+            "S009-S",
+            "S013-N",
+            "S027-N",
+            "S028-N",
+            "S029-N",
+            "S037-N"
+          ],
+          "part": 0.0899
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 289207,
+          "cellules": [
+            "S002-N",
+            "S003-N",
+            "S014-S",
+            "S033-S"
+          ],
+          "part": 0.0523
+        },
+        {
+          "de": 6,
+          "a": 3,
+          "surface_m2": 70575,
+          "cellules": [
+            "S032-S"
+          ],
+          "part": 0.0128
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E1",
+      "a": "E4",
+      "consecutives": false,
+      "cellules_comparees": 78,
+      "cellules_avec_lecture_ia": 78,
+      "surface_comparee_m2": 5533079,
+      "part_inchangee": 0.0655,
+      "flux": [
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 2041461,
+          "cellules": [
+            "S000-N",
+            "S000-S",
+            "S001-N",
+            "S001-S",
+            "S003-S",
+            "S004-N",
+            "S005-N",
+            "S010-N",
+            "S010-S",
+            "S011-N",
+            "S011-S",
+            "S012-S",
+            "S013-S",
+            "S016-S",
+            "S022-N",
+            "S023-N",
+            "S030-N",
+            "S031-N",
+            "S031-S",
+            "S032-N",
+            "S034-N",
+            "S034-S",
+            "S035-N",
+            "S035-S",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N",
+            "S038-S"
+          ],
+          "part": 0.369
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 1793909,
+          "cellules": [
+            "S002-S",
+            "S004-S",
+            "S005-S",
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S007-S",
+            "S009-N",
+            "S012-N",
+            "S013-N",
+            "S014-N",
+            "S015-S",
+            "S017-S",
+            "S018-S",
+            "S019-S",
+            "S020-S",
+            "S022-S",
+            "S023-S",
+            "S024-S",
+            "S025-S",
+            "S027-S",
+            "S028-S",
+            "S029-S",
+            "S030-S",
+            "S033-N"
+          ],
+          "part": 0.3242
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 703927,
+          "cellules": [
+            "S008-S",
+            "S015-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S020-N",
+            "S021-N",
+            "S021-S",
+            "S026-S"
+          ],
+          "part": 0.1272
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 435597,
+          "cellules": [
+            "S008-N",
+            "S026-N",
+            "S027-N",
+            "S028-N",
+            "S029-N",
+            "S037-N"
+          ],
+          "part": 0.0787
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 219376,
+          "cellules": [
+            "S002-N",
+            "S003-N",
+            "S014-S"
+          ],
+          "part": 0.0396
+        },
+        {
+          "de": 2,
+          "a": 2,
+          "surface_m2": 143470,
+          "cellules": [
+            "S024-N",
+            "S025-N"
+          ],
+          "part": 0.0259
+        },
+        {
+          "de": 6,
+          "a": 3,
+          "surface_m2": 70575,
+          "cellules": [
+            "S032-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 69831,
+          "cellules": [
+            "S033-S"
+          ],
+          "part": 0.0126
+        },
+        {
+          "de": 2,
+          "a": 6,
+          "surface_m2": 54933,
+          "cellules": [
+            "S009-S"
+          ],
+          "part": 0.0099
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E1",
+      "a": "E5",
+      "consecutives": false,
+      "cellules_comparees": 78,
+      "cellules_avec_lecture_ia": 78,
+      "surface_comparee_m2": 5533079,
+      "part_inchangee": 0.0396,
+      "flux": [
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 2836239,
+          "cellules": [
+            "S000-N",
+            "S000-S",
+            "S001-N",
+            "S001-S",
+            "S002-S",
+            "S003-S",
+            "S004-N",
+            "S004-S",
+            "S005-N",
+            "S005-S",
+            "S010-N",
+            "S010-S",
+            "S011-N",
+            "S011-S",
+            "S012-N",
+            "S012-S",
+            "S013-S",
+            "S015-S",
+            "S016-S",
+            "S017-S",
+            "S018-S",
+            "S019-S",
+            "S021-N",
+            "S022-N",
+            "S023-N",
+            "S027-S",
+            "S029-S",
+            "S030-N",
+            "S030-S",
+            "S031-N",
+            "S032-N",
+            "S034-N",
+            "S035-N",
+            "S035-S",
+            "S036-N",
+            "S036-S",
+            "S037-N",
+            "S037-S",
+            "S038-N",
+            "S038-S"
+          ],
+          "part": 0.5126
+        },
+        {
+          "de": 2,
+          "a": 6,
+          "surface_m2": 766543,
+          "cellules": [
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S007-S",
+            "S008-N",
+            "S008-S",
+            "S009-S",
+            "S025-N",
+            "S026-N",
+            "S027-N",
+            "S028-N"
+          ],
+          "part": 0.1385
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 657815,
+          "cellules": [
+            "S009-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S020-N",
+            "S021-S",
+            "S022-S",
+            "S024-N"
+          ],
+          "part": 0.1189
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 563299,
+          "cellules": [
+            "S015-N",
+            "S020-S",
+            "S023-S",
+            "S025-S",
+            "S026-S",
+            "S028-S",
+            "S029-N",
+            "S034-S"
+          ],
+          "part": 0.1018
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 349401,
+          "cellules": [
+            "S013-N",
+            "S014-N",
+            "S024-S",
+            "S031-S",
+            "S033-N"
+          ],
+          "part": 0.0631
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 219376,
+          "cellules": [
+            "S002-N",
+            "S003-N",
+            "S014-S"
+          ],
+          "part": 0.0396
+        },
+        {
+          "de": 6,
+          "a": 5,
+          "surface_m2": 70575,
+          "cellules": [
+            "S032-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 69831,
+          "cellules": [
+            "S033-S"
+          ],
+          "part": 0.0126
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E2",
+      "a": "E3",
+      "consecutives": true,
+      "cellules_comparees": 76,
+      "cellules_avec_lecture_ia": 76,
+      "surface_comparee_m2": 5394238,
+      "part_inchangee": 0.3813,
+      "flux": [
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 926811,
+          "cellules": [
+            "S012-S",
+            "S019-S",
+            "S022-N",
+            "S030-N",
+            "S032-N",
+            "S032-S",
+            "S033-S",
+            "S034-S",
+            "S035-N",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N"
+          ],
+          "part": 0.1718
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 830720,
+          "cellules": [
+            "S001-N",
+            "S002-N",
+            "S002-S",
+            "S003-N",
+            "S003-S",
+            "S004-N",
+            "S010-S",
+            "S013-S",
+            "S014-S",
+            "S015-S",
+            "S016-S",
+            "S031-S"
+          ],
+          "part": 0.154
+        },
+        {
+          "de": 2,
+          "a": 2,
+          "surface_m2": 726037,
+          "cellules": [
+            "S020-S",
+            "S021-N",
+            "S023-N",
+            "S024-N",
+            "S025-N",
+            "S026-N",
+            "S031-N",
+            "S033-N",
+            "S034-N",
+            "S035-S"
+          ],
+          "part": 0.1346
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 630833,
+          "cellules": [
+            "S008-S",
+            "S015-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S021-S",
+            "S024-S",
+            "S026-S"
+          ],
+          "part": 0.1169
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 420997,
+          "cellules": [
+            "S014-N",
+            "S023-S",
+            "S025-S",
+            "S027-S",
+            "S028-S",
+            "S029-S"
+          ],
+          "part": 0.078
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 356824,
+          "cellules": [
+            "S013-N",
+            "S027-N",
+            "S028-N",
+            "S029-N",
+            "S037-N"
+          ],
+          "part": 0.0661
+        },
+        {
+          "de": 4,
+          "a": 4,
+          "surface_m2": 348799,
+          "cellules": [
+            "S005-S",
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S017-S"
+          ],
+          "part": 0.0647
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 220692,
+          "cellules": [
+            "S004-S",
+            "S011-S",
+            "S018-S"
+          ],
+          "part": 0.0409
+        },
+        {
+          "de": 5,
+          "a": 3,
+          "surface_m2": 158566,
+          "cellules": [
+            "S010-N",
+            "S011-N"
+          ],
+          "part": 0.0294
+        },
+        {
+          "de": 5,
+          "a": 5,
+          "surface_m2": 150960,
+          "cellules": [
+            "S008-N",
+            "S020-N"
+          ],
+          "part": 0.028
+        },
+        {
+          "de": 5,
+          "a": 4,
+          "surface_m2": 145256,
+          "cellules": [
+            "S007-S",
+            "S012-N"
+          ],
+          "part": 0.0269
+        },
+        {
+          "de": 5,
+          "a": 7,
+          "surface_m2": 85594,
+          "cellules": [
+            "S009-N"
+          ],
+          "part": 0.0159
+        },
+        {
+          "de": 3,
+          "a": 5,
+          "surface_m2": 72341,
+          "cellules": [
+            "S022-S"
+          ],
+          "part": 0.0134
+        },
+        {
+          "de": 4,
+          "a": 3,
+          "surface_m2": 69577,
+          "cellules": [
+            "S005-N"
+          ],
+          "part": 0.0129
+        },
+        {
+          "de": 1,
+          "a": 3,
+          "surface_m2": 68957,
+          "cellules": [
+            "S030-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 0,
+          "a": 3,
+          "surface_m2": 66960,
+          "cellules": [
+            "S001-S"
+          ],
+          "part": 0.0124
+        },
+        {
+          "de": 6,
+          "a": 3,
+          "surface_m2": 59381,
+          "cellules": [
+            "S038-S"
+          ],
+          "part": 0.011
+        },
+        {
+          "de": 4,
+          "a": 7,
+          "surface_m2": 54933,
+          "cellules": [
+            "S009-S"
+          ],
+          "part": 0.0102
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E2",
+      "a": "E4",
+      "consecutives": false,
+      "cellules_comparees": 76,
+      "cellules_avec_lecture_ia": 76,
+      "surface_comparee_m2": 5394238,
+      "part_inchangee": 0.2467,
+      "flux": [
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 1072706,
+          "cellules": [
+            "S012-S",
+            "S022-N",
+            "S023-N",
+            "S030-N",
+            "S031-N",
+            "S032-N",
+            "S032-S",
+            "S034-N",
+            "S034-S",
+            "S035-N",
+            "S035-S",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N"
+          ],
+          "part": 0.1989
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 856762,
+          "cellules": [
+            "S013-N",
+            "S014-N",
+            "S019-S",
+            "S020-S",
+            "S023-S",
+            "S024-S",
+            "S025-S",
+            "S027-S",
+            "S028-S",
+            "S029-S",
+            "S033-N",
+            "S033-S"
+          ],
+          "part": 0.1588
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 765381,
+          "cellules": [
+            "S001-N",
+            "S002-N",
+            "S003-N",
+            "S003-S",
+            "S004-N",
+            "S010-S",
+            "S011-S",
+            "S013-S",
+            "S014-S",
+            "S016-S",
+            "S031-S"
+          ],
+          "part": 0.1419
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 630873,
+          "cellules": [
+            "S008-S",
+            "S015-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S021-N",
+            "S021-S",
+            "S026-S"
+          ],
+          "part": 0.117
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 358372,
+          "cellules": [
+            "S002-S",
+            "S004-S",
+            "S015-S",
+            "S018-S",
+            "S022-S"
+          ],
+          "part": 0.0664
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 357691,
+          "cellules": [
+            "S026-N",
+            "S027-N",
+            "S028-N",
+            "S029-N",
+            "S037-N"
+          ],
+          "part": 0.0663
+        },
+        {
+          "de": 4,
+          "a": 4,
+          "surface_m2": 348799,
+          "cellules": [
+            "S005-S",
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S017-S"
+          ],
+          "part": 0.0647
+        },
+        {
+          "de": 5,
+          "a": 4,
+          "surface_m2": 230850,
+          "cellules": [
+            "S007-S",
+            "S009-N",
+            "S012-N"
+          ],
+          "part": 0.0428
+        },
+        {
+          "de": 5,
+          "a": 3,
+          "surface_m2": 158566,
+          "cellules": [
+            "S010-N",
+            "S011-N"
+          ],
+          "part": 0.0294
+        },
+        {
+          "de": 2,
+          "a": 2,
+          "surface_m2": 143470,
+          "cellules": [
+            "S024-N",
+            "S025-N"
+          ],
+          "part": 0.0266
+        },
+        {
+          "de": 5,
+          "a": 7,
+          "surface_m2": 77906,
+          "cellules": [
+            "S008-N"
+          ],
+          "part": 0.0144
+        },
+        {
+          "de": 5,
+          "a": 5,
+          "surface_m2": 73054,
+          "cellules": [
+            "S020-N"
+          ],
+          "part": 0.0135
+        },
+        {
+          "de": 4,
+          "a": 3,
+          "surface_m2": 69577,
+          "cellules": [
+            "S005-N"
+          ],
+          "part": 0.0129
+        },
+        {
+          "de": 1,
+          "a": 4,
+          "surface_m2": 68957,
+          "cellules": [
+            "S030-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 0,
+          "a": 3,
+          "surface_m2": 66960,
+          "cellules": [
+            "S001-S"
+          ],
+          "part": 0.0124
+        },
+        {
+          "de": 6,
+          "a": 3,
+          "surface_m2": 59381,
+          "cellules": [
+            "S038-S"
+          ],
+          "part": 0.011
+        },
+        {
+          "de": 4,
+          "a": 6,
+          "surface_m2": 54933,
+          "cellules": [
+            "S009-S"
+          ],
+          "part": 0.0102
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E2",
+      "a": "E5",
+      "consecutives": false,
+      "cellules_comparees": 76,
+      "cellules_avec_lecture_ia": 76,
+      "surface_comparee_m2": 5394238,
+      "part_inchangee": 0.2112,
+      "flux": [
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 1298805,
+          "cellules": [
+            "S012-S",
+            "S019-S",
+            "S021-N",
+            "S022-N",
+            "S023-N",
+            "S027-S",
+            "S029-S",
+            "S030-N",
+            "S031-N",
+            "S032-N",
+            "S034-N",
+            "S035-N",
+            "S035-S",
+            "S036-N",
+            "S036-S",
+            "S037-N",
+            "S037-S",
+            "S038-N"
+          ],
+          "part": 0.2408
+        },
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 980851,
+          "cellules": [
+            "S001-N",
+            "S002-N",
+            "S002-S",
+            "S003-N",
+            "S003-S",
+            "S004-N",
+            "S004-S",
+            "S010-S",
+            "S011-S",
+            "S013-S",
+            "S014-S",
+            "S015-S",
+            "S016-S",
+            "S018-S"
+          ],
+          "part": 0.1818
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 633130,
+          "cellules": [
+            "S015-N",
+            "S020-S",
+            "S023-S",
+            "S025-S",
+            "S026-S",
+            "S028-S",
+            "S029-N",
+            "S033-S",
+            "S034-S"
+          ],
+          "part": 0.1174
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 497401,
+          "cellules": [
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S021-S",
+            "S024-N",
+            "S032-S"
+          ],
+          "part": 0.0922
+        },
+        {
+          "de": 2,
+          "a": 6,
+          "surface_m2": 353326,
+          "cellules": [
+            "S008-S",
+            "S025-N",
+            "S026-N",
+            "S027-N",
+            "S028-N"
+          ],
+          "part": 0.0655
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 278840,
+          "cellules": [
+            "S013-N",
+            "S014-N",
+            "S024-S",
+            "S033-N"
+          ],
+          "part": 0.0517
+        },
+        {
+          "de": 4,
+          "a": 6,
+          "surface_m2": 263044,
+          "cellules": [
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S009-S"
+          ],
+          "part": 0.0488
+        },
+        {
+          "de": 5,
+          "a": 3,
+          "surface_m2": 231555,
+          "cellules": [
+            "S010-N",
+            "S011-N",
+            "S012-N"
+          ],
+          "part": 0.0429
+        },
+        {
+          "de": 4,
+          "a": 3,
+          "surface_m2": 210265,
+          "cellules": [
+            "S005-N",
+            "S005-S",
+            "S017-S"
+          ],
+          "part": 0.039
+        },
+        {
+          "de": 5,
+          "a": 5,
+          "surface_m2": 158648,
+          "cellules": [
+            "S009-N",
+            "S020-N"
+          ],
+          "part": 0.0294
+        },
+        {
+          "de": 5,
+          "a": 6,
+          "surface_m2": 150173,
+          "cellules": [
+            "S007-S",
+            "S008-N"
+          ],
+          "part": 0.0278
+        },
+        {
+          "de": 3,
+          "a": 5,
+          "surface_m2": 72341,
+          "cellules": [
+            "S022-S"
+          ],
+          "part": 0.0134
+        },
+        {
+          "de": 3,
+          "a": 7,
+          "surface_m2": 70561,
+          "cellules": [
+            "S031-S"
+          ],
+          "part": 0.0131
+        },
+        {
+          "de": 1,
+          "a": 3,
+          "surface_m2": 68957,
+          "cellules": [
+            "S030-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 0,
+          "a": 3,
+          "surface_m2": 66960,
+          "cellules": [
+            "S001-S"
+          ],
+          "part": 0.0124
+        },
+        {
+          "de": 6,
+          "a": 3,
+          "surface_m2": 59381,
+          "cellules": [
+            "S038-S"
+          ],
+          "part": 0.011
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E3",
+      "a": "E4",
+      "consecutives": true,
+      "cellules_comparees": 78,
+      "cellules_avec_lecture_ia": 78,
+      "surface_comparee_m2": 5533079,
+      "part_inchangee": 0.7395,
+      "flux": [
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 1968532,
+          "cellules": [
+            "S000-N",
+            "S000-S",
+            "S001-N",
+            "S001-S",
+            "S002-N",
+            "S003-N",
+            "S003-S",
+            "S004-N",
+            "S005-N",
+            "S010-N",
+            "S010-S",
+            "S011-N",
+            "S012-S",
+            "S013-S",
+            "S014-S",
+            "S016-S",
+            "S022-N",
+            "S030-N",
+            "S031-S",
+            "S032-N",
+            "S032-S",
+            "S034-S",
+            "S035-N",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N",
+            "S038-S"
+          ],
+          "part": 0.3558
+        },
+        {
+          "de": 4,
+          "a": 4,
+          "surface_m2": 1063195,
+          "cellules": [
+            "S004-S",
+            "S005-S",
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S007-S",
+            "S012-N",
+            "S014-N",
+            "S017-S",
+            "S018-S",
+            "S023-S",
+            "S025-S",
+            "S027-S",
+            "S028-S",
+            "S029-S"
+          ],
+          "part": 0.1922
+        },
+        {
+          "de": 5,
+          "a": 5,
+          "surface_m2": 630775,
+          "cellules": [
+            "S008-S",
+            "S015-N",
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S020-N",
+            "S021-S",
+            "S026-S"
+          ],
+          "part": 0.114
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 351281,
+          "cellules": [
+            "S002-S",
+            "S015-S",
+            "S019-S",
+            "S030-S",
+            "S033-S"
+          ],
+          "part": 0.0635
+        },
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 290331,
+          "cellules": [
+            "S023-N",
+            "S031-N",
+            "S034-N",
+            "S035-S"
+          ],
+          "part": 0.0525
+        },
+        {
+          "de": 7,
+          "a": 7,
+          "surface_m2": 285367,
+          "cellules": [
+            "S027-N",
+            "S028-N",
+            "S029-N",
+            "S037-N"
+          ],
+          "part": 0.0516
+        },
+        {
+          "de": 7,
+          "a": 4,
+          "surface_m2": 157051,
+          "cellules": [
+            "S009-N",
+            "S013-N"
+          ],
+          "part": 0.0284
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 146760,
+          "cellules": [
+            "S020-S",
+            "S033-N"
+          ],
+          "part": 0.0265
+        },
+        {
+          "de": 5,
+          "a": 4,
+          "surface_m2": 145453,
+          "cellules": [
+            "S022-S",
+            "S024-S"
+          ],
+          "part": 0.0263
+        },
+        {
+          "de": 2,
+          "a": 2,
+          "surface_m2": 143470,
+          "cellules": [
+            "S024-N",
+            "S025-N"
+          ],
+          "part": 0.0259
+        },
+        {
+          "de": 5,
+          "a": 7,
+          "surface_m2": 77906,
+          "cellules": [
+            "S008-N"
+          ],
+          "part": 0.0141
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 73152,
+          "cellules": [
+            "S021-N"
+          ],
+          "part": 0.0132
+        },
+        {
+          "de": 4,
+          "a": 3,
+          "surface_m2": 72549,
+          "cellules": [
+            "S011-S"
+          ],
+          "part": 0.0131
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 72324,
+          "cellules": [
+            "S026-N"
+          ],
+          "part": 0.0131
+        },
+        {
+          "de": 7,
+          "a": 6,
+          "surface_m2": 54933,
+          "cellules": [
+            "S009-S"
+          ],
+          "part": 0.0099
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E3",
+      "a": "E5",
+      "consecutives": false,
+      "cellules_comparees": 78,
+      "cellules_avec_lecture_ia": 78,
+      "surface_comparee_m2": 5533079,
+      "part_inchangee": 0.5099,
+      "flux": [
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 2037067,
+          "cellules": [
+            "S000-N",
+            "S000-S",
+            "S001-N",
+            "S001-S",
+            "S002-N",
+            "S002-S",
+            "S003-N",
+            "S003-S",
+            "S004-N",
+            "S005-N",
+            "S010-N",
+            "S010-S",
+            "S011-N",
+            "S012-S",
+            "S013-S",
+            "S014-S",
+            "S015-S",
+            "S016-S",
+            "S019-S",
+            "S022-N",
+            "S030-N",
+            "S030-S",
+            "S032-N",
+            "S035-N",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N",
+            "S038-S"
+          ],
+          "part": 0.3682
+        },
+        {
+          "de": 4,
+          "a": 3,
+          "surface_m2": 583358,
+          "cellules": [
+            "S004-S",
+            "S005-S",
+            "S011-S",
+            "S012-N",
+            "S017-S",
+            "S018-S",
+            "S027-S",
+            "S029-S"
+          ],
+          "part": 0.1054
+        },
+        {
+          "de": 5,
+          "a": 5,
+          "surface_m2": 500984,
+          "cellules": [
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S020-N",
+            "S021-S",
+            "S022-S"
+          ],
+          "part": 0.0905
+        },
+        {
+          "de": 2,
+          "a": 3,
+          "surface_m2": 363483,
+          "cellules": [
+            "S021-N",
+            "S023-N",
+            "S031-N",
+            "S034-N",
+            "S035-S"
+          ],
+          "part": 0.0657
+        },
+        {
+          "de": 4,
+          "a": 6,
+          "surface_m2": 280378,
+          "cellules": [
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S007-S"
+          ],
+          "part": 0.0507
+        },
+        {
+          "de": 4,
+          "a": 4,
+          "surface_m2": 211914,
+          "cellules": [
+            "S023-S",
+            "S025-S",
+            "S028-S"
+          ],
+          "part": 0.0383
+        },
+        {
+          "de": 7,
+          "a": 6,
+          "surface_m2": 199322,
+          "cellules": [
+            "S009-S",
+            "S027-N",
+            "S028-N"
+          ],
+          "part": 0.036
+        },
+        {
+          "de": 2,
+          "a": 6,
+          "surface_m2": 144557,
+          "cellules": [
+            "S025-N",
+            "S026-N"
+          ],
+          "part": 0.0261
+        },
+        {
+          "de": 5,
+          "a": 6,
+          "surface_m2": 142286,
+          "cellules": [
+            "S008-N",
+            "S008-S"
+          ],
+          "part": 0.0257
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 141610,
+          "cellules": [
+            "S033-S",
+            "S034-S"
+          ],
+          "part": 0.0256
+        },
+        {
+          "de": 5,
+          "a": 4,
+          "surface_m2": 137752,
+          "cellules": [
+            "S015-N",
+            "S026-S"
+          ],
+          "part": 0.0249
+        },
+        {
+          "de": 7,
+          "a": 5,
+          "surface_m2": 85594,
+          "cellules": [
+            "S009-N"
+          ],
+          "part": 0.0155
+        },
+        {
+          "de": 2,
+          "a": 7,
+          "surface_m2": 74177,
+          "cellules": [
+            "S033-N"
+          ],
+          "part": 0.0134
+        },
+        {
+          "de": 5,
+          "a": 7,
+          "surface_m2": 73112,
+          "cellules": [
+            "S024-S"
+          ],
+          "part": 0.0132
+        },
+        {
+          "de": 2,
+          "a": 4,
+          "surface_m2": 72583,
+          "cellules": [
+            "S020-S"
+          ],
+          "part": 0.0131
+        },
+        {
+          "de": 7,
+          "a": 3,
+          "surface_m2": 71707,
+          "cellules": [
+            "S037-N"
+          ],
+          "part": 0.013
+        },
+        {
+          "de": 7,
+          "a": 7,
+          "surface_m2": 71457,
+          "cellules": [
+            "S013-N"
+          ],
+          "part": 0.0129
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 71237,
+          "cellules": [
+            "S024-N"
+          ],
+          "part": 0.0129
+        },
+        {
+          "de": 3,
+          "a": 5,
+          "surface_m2": 70575,
+          "cellules": [
+            "S032-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 3,
+          "a": 7,
+          "surface_m2": 70561,
+          "cellules": [
+            "S031-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 7,
+          "a": 4,
+          "surface_m2": 69271,
+          "cellules": [
+            "S029-N"
+          ],
+          "part": 0.0125
+        },
+        {
+          "de": 4,
+          "a": 7,
+          "surface_m2": 60094,
+          "cellules": [
+            "S014-N"
+          ],
+          "part": 0.0109
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    },
+    {
+      "de": "E4",
+      "a": "E5",
+      "consecutives": true,
+      "cellules_comparees": 78,
+      "cellules_avec_lecture_ia": 78,
+      "surface_comparee_m2": 5533079,
+      "part_inchangee": 0.5343,
+      "flux": [
+        {
+          "de": 3,
+          "a": 3,
+          "surface_m2": 2118497,
+          "cellules": [
+            "S000-N",
+            "S000-S",
+            "S001-N",
+            "S001-S",
+            "S002-N",
+            "S003-N",
+            "S003-S",
+            "S004-N",
+            "S005-N",
+            "S010-N",
+            "S010-S",
+            "S011-N",
+            "S011-S",
+            "S012-S",
+            "S013-S",
+            "S014-S",
+            "S016-S",
+            "S022-N",
+            "S023-N",
+            "S030-N",
+            "S031-N",
+            "S032-N",
+            "S034-N",
+            "S035-N",
+            "S035-S",
+            "S036-N",
+            "S036-S",
+            "S037-S",
+            "S038-N",
+            "S038-S"
+          ],
+          "part": 0.3829
+        },
+        {
+          "de": 4,
+          "a": 3,
+          "surface_m2": 792259,
+          "cellules": [
+            "S002-S",
+            "S004-S",
+            "S005-S",
+            "S012-N",
+            "S015-S",
+            "S017-S",
+            "S018-S",
+            "S019-S",
+            "S027-S",
+            "S029-S",
+            "S030-S"
+          ],
+          "part": 0.1432
+        },
+        {
+          "de": 5,
+          "a": 5,
+          "surface_m2": 428643,
+          "cellules": [
+            "S016-N",
+            "S017-N",
+            "S018-N",
+            "S019-N",
+            "S020-N",
+            "S021-S"
+          ],
+          "part": 0.0775
+        },
+        {
+          "de": 4,
+          "a": 4,
+          "surface_m2": 354328,
+          "cellules": [
+            "S020-S",
+            "S023-S",
+            "S025-S",
+            "S028-S",
+            "S033-S"
+          ],
+          "part": 0.064
+        },
+        {
+          "de": 7,
+          "a": 6,
+          "surface_m2": 294619,
+          "cellules": [
+            "S008-N",
+            "S026-N",
+            "S027-N",
+            "S028-N"
+          ],
+          "part": 0.0532
+        },
+        {
+          "de": 4,
+          "a": 6,
+          "surface_m2": 280378,
+          "cellules": [
+            "S006-N",
+            "S006-S",
+            "S007-N",
+            "S007-S"
+          ],
+          "part": 0.0507
+        },
+        {
+          "de": 4,
+          "a": 7,
+          "surface_m2": 278840,
+          "cellules": [
+            "S013-N",
+            "S014-N",
+            "S024-S",
+            "S033-N"
+          ],
+          "part": 0.0504
+        },
+        {
+          "de": 4,
+          "a": 5,
+          "surface_m2": 157935,
+          "cellules": [
+            "S009-N",
+            "S022-S"
+          ],
+          "part": 0.0285
+        },
+        {
+          "de": 5,
+          "a": 4,
+          "surface_m2": 137752,
+          "cellules": [
+            "S015-N",
+            "S026-S"
+          ],
+          "part": 0.0249
+        },
+        {
+          "de": 5,
+          "a": 3,
+          "surface_m2": 73152,
+          "cellules": [
+            "S021-N"
+          ],
+          "part": 0.0132
+        },
+        {
+          "de": 2,
+          "a": 6,
+          "surface_m2": 72233,
+          "cellules": [
+            "S025-N"
+          ],
+          "part": 0.0131
+        },
+        {
+          "de": 3,
+          "a": 4,
+          "surface_m2": 71779,
+          "cellules": [
+            "S034-S"
+          ],
+          "part": 0.013
+        },
+        {
+          "de": 7,
+          "a": 3,
+          "surface_m2": 71707,
+          "cellules": [
+            "S037-N"
+          ],
+          "part": 0.013
+        },
+        {
+          "de": 2,
+          "a": 5,
+          "surface_m2": 71237,
+          "cellules": [
+            "S024-N"
+          ],
+          "part": 0.0129
+        },
+        {
+          "de": 3,
+          "a": 5,
+          "surface_m2": 70575,
+          "cellules": [
+            "S032-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 3,
+          "a": 7,
+          "surface_m2": 70561,
+          "cellules": [
+            "S031-S"
+          ],
+          "part": 0.0128
+        },
+        {
+          "de": 7,
+          "a": 4,
+          "surface_m2": 69271,
+          "cellules": [
+            "S029-N"
+          ],
+          "part": 0.0125
+        },
+        {
+          "de": 5,
+          "a": 6,
+          "surface_m2": 64380,
+          "cellules": [
+            "S008-S"
+          ],
+          "part": 0.0116
+        },
+        {
+          "de": 6,
+          "a": 6,
+          "surface_m2": 54933,
+          "cellules": [
+            "S009-S"
+          ],
+          "part": 0.0099
+        }
+      ],
+      "statut": "EXTRAPOLATION"
+    }
   ]
 }
