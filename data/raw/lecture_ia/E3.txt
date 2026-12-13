@@ -1,0 +1,79 @@
+# segment rive classe classe2 confiance note
+000 N 3 7 incertain grand terrain clair (dépôt ou terrain vague ?) entouré d'immeubles
+000 S 3 - probable îlots denses, boulevard planté
+001 N 3 4 probable immeubles et quelques toitures de hangars
+001 S 3 4 incertain immeubles et grandes toitures (entrepôts du quai ?)
+002 N 3 - probable îlots denses
+002 S 3 4 incertain îlots denses, quelques hangars
+003 N 3 - probable îlots denses
+003 S 3 4 incertain îlots, toitures en sheds
+004 N 3 - probable îlots denses
+004 S 4 5 incertain hangars et voie ferrée traversante
+005 N 3 5 probable îlots denses, voie ferrée
+005 S 4 3 probable longues toitures d'entrepôts
+006 N 4 1 probable rangées de longues halles, darse
+006 S 4 - probable grandes halles parallèles
+007 N 4 - probable rangées de longues halles
+007 S 4 5 probable grandes halles, faisceau de voies
+008 N 5 7 incertain courbe ferroviaire, terrain remué
+008 S 5 7 incertain voies ferrées, terrain dégagé
+009 N 7 5 incertain terrain inculte, voies ferrées au nord
+009 S 7 3 incertain terrain dégagé, quelques bâtiments
+010 N 3 5 incertain bâtiments, voies ferrées au nord
+010 S 3 4 probable petit bâti dense et ateliers
+011 N 3 4 incertain bâti mêlé, grand hangar, voies au nord
+011 S 4 3 incertain ateliers et bâti mêlé
+012 N 4 - probable grandes toitures industrielles
+012 S 3 4 incertain bâti mêlé
+013 N 7 4 incertain grande emprise claire, chantier ou démolition ?
+013 S 3 2 probable bâti et jardins
+014 N 4 5 probable grandes halles industrielles, voies au nord
+014 S 3 4 incertain bâti mêlé, arbres
+015 N 5 4 probable faisceau de voies (gare de triage), hangars
+015 S 3 4 incertain bâti et ateliers
+016 N 5 4 probable faisceau de voies, dépôts au bord de l'eau
+016 S 3 4 probable petit bâti dense
+017 N 5 - probable faisceau de voies
+017 S 4 3 probable grande usine en sheds, bâti
+018 N 5 - probable faisceau de voies
+018 S 4 3 incertain ateliers le long de la route, jardins en arrière
+019 N 5 4 probable faisceau de voies, grand dépôt
+019 S 3 2 incertain bâti le long de la route, parcelles cultivées en lanières
+020 N 5 4 probable voies et hangars de dépôt
+020 S 2 4 incertain parcelles en lanières, ateliers près du canal
+021 N 2 3 incertain jardins et parcelles, pavillons, courbe ferroviaire
+021 S 5 4 probable voies ferrées et ateliers
+022 N 3 2 probable lotissement pavillonnaire avec jardins
+022 S 5 4 probable voies ferrées et bâtiments
+023 N 2 - probable parcelles cultivées (maraîchage ?)
+023 S 4 5 incertain ateliers, voies ferrées au sud
+024 N 2 3 probable parcelles cultivées, quelques maisons
+024 S 5 4 probable faisceau de voies, bâtiments
+025 N 2 3 incertain parcelles et maisons
+025 S 4 5 probable hangars industriels, voies
+026 N 2 7 incertain parcelles et terrain inculte
+026 S 5 4 probable voies et hangars
+027 N 7 2 probable grand terrain inculte
+027 S 4 5 probable bâtiments d'activité, voies
+028 N 7 - probable grand terrain inculte
+028 S 4 5 probable grande usine, voies
+029 N 7 2 probable terrain inculte
+029 S 4 6 probable usine, piste de stade
+030 N 3 2 incertain maisons et jardins en lanières, courbe ferroviaire
+030 S 3 5 probable maisons arborées, voie ferrée
+031 N 2 3 incertain jardins en lanières, maisons
+031 S 3 - probable maisons
+032 N 3 2 probable maisons et jardins
+032 S 3 4 incertain hangar au bord du canal, maisons
+033 N 2 4 incertain parcelles, long hangar, terrain clair
+033 S 3 4 incertain ensemble de bâtiments, maisons, bosquet
+034 N 2 3 probable parcelles cultivées
+034 S 3 - probable maisons
+035 N 3 2 incertain maisons, jardins, bosquet
+035 S 2 3 incertain parcelles et maisons
+036 N 3 2 incertain maisons, jardins, zone sombre (bois ou friche)
+036 S 3 2 probable maisons et jardins
+037 N 7 3 incertain terrain dégagé, maisons au nord
+037 S 3 2 incertain ensemble de bâtiments, maisons, champ
+038 N 3 2 probable maisons et jardins
+038 S 3 2 incertain maisons, bande de champ

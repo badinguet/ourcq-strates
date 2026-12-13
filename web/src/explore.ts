@@ -1,6 +1,6 @@
 // Vue d'exploration : sélecteur d'époques, comparaison par volet glissant, encart « Source de cette époque ».
 import type { MapLayerMouseEvent } from 'maplibre-gl';
-import { annotationValidee, fmtKm, sansDonnee, type CellProps, type Donnees, type Epoque, type Poi } from './data';
+import { annotationValidee, fmtKm, lectureIA, sansDonnee, type CellProps, type Donnees, type Epoque, type Poi } from './data';
 import { creerDiagramme, legendeDiagramme, panneauIndicateurs } from './diagram';
 import { creerCarte, emprise, synchroniser, type CarteEpoque } from './mapview';
 import { classe } from './classes';
@@ -283,7 +283,11 @@ function ficheCellule(d: Donnees, p: Record<string, unknown>, epActive: Epoque):
     const a = annotationValidee(d, ep.id, String(p.id));
     if (!a) {
       const s = ep.id === 'E5' ? d.suggestions.cellules[String(p.id)] : undefined;
-      return `<tr><td>${ep.id}</td><td>${s ? `<em>${esc(classe(s.classe)?.court ?? '')}</em>` : '—'}</td><td>${s ? badge('EXTRAPOLATION', 'suggestion automatique') : 'non annotée'}</td></tr>`;
+      const l = lectureIA(d, ep.id, String(p.id));
+      const props: string[] = [];
+      if (s) props.push(`<em>${esc(classe(s.classe)?.court ?? '')}</em> ${badge('EXTRAPOLATION', 'suggestion automatique')}`);
+      if (l) props.push(`<em>${esc(classe(l.classe)?.court ?? '')}</em> ${badge('EXTRAPOLATION', 'lecture IA, faible confiance')}`);
+      return `<tr><td>${ep.id}</td><td colspan="2">${props.length ? `${props.join('<br>')}<br><span class="discret">non validée par un humain</span>` : 'non annotée'}</td></tr>`;
     }
     const c = classe(a.classe);
     const c2 = classe(a.classe2 ?? null);

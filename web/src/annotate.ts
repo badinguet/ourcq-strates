@@ -1,6 +1,6 @@
 // Mode annotation (?mode=annotation, serveur de dev uniquement).
 // Image de l'époque en grand, cellule courante surlignée, raccourcis clavier, sauvegarde fichier + localStorage.
-import { fmtKm, sansDonnee, type Annotation, type AnnotationsFile, type CellProps, type Confiance, type Donnees, type Epoque } from './data';
+import { fmtKm, lectureIA, sansDonnee, type Annotation, type AnnotationsFile, type CellProps, type Confiance, type Donnees, type Epoque } from './data';
 import { creerCarte } from './mapview';
 import { CLASSES, CONFIANCES, classe } from './classes';
 import { badge, el, esc } from './ui';
@@ -74,7 +74,7 @@ export function lancerAnnotation(racine: HTMLElement, d: Donnees) {
         <li><kbd>1</kbd>–<kbd>7</kbd>, <kbd>0</kbd> : classe dominante (touches du haut ou pavé numérique)</li>
         <li><kbd>S</kbd> puis chiffre : classe secondaire · <kbd>S</kbd> <kbd>S</kbd> : l'effacer</li>
         <li><kbd>Q</kbd> sûr · <kbd>W</kbd> probable · <kbd>E</kbd> incertain → valide et passe à la suivante</li>
-        <li><kbd>Entrée</kbd> : valider (ou accepter la suggestion E5) et passer à la suivante</li>
+        <li><kbd>Entrée</kbd> : valider (ou accepter la suggestion proposée : BD TOPO pour E5, lecture IA sinon) et passer à la suivante</li>
         <li><kbd>←</kbd> <kbd>→</kbd> : cellule précédente / suivante · <kbd>U</kbd> : prochaine non annotée</li>
         <li><kbd>N</kbd> : écrire une note (<kbd>Échap</kbd> pour sortir) · <kbd>Suppr</kbd> : effacer la cellule</li>
         <li><kbd>Pg↑</kbd> <kbd>Pg↓</kbd> : époque précédente / suivante · <kbd>Z</kbd> : vue proche / large · <kbd>H</kbd> : masquer grille, axe et limites</li>
@@ -147,6 +147,7 @@ export function lancerAnnotation(racine: HTMLElement, d: Donnees) {
   const cell = () => cellules[i];
   const annCourante = (): Annotation | undefined => ann.annotations[ep.id]?.[cell().properties.id];
   const suggestion = () => (ep.id === 'E5' ? d.suggestions.cellules[cell().properties.id] : undefined);
+  const lecture = () => (sansDonnee(ep, cell().properties.segment) ? undefined : lectureIA(d, ep.id, cell().properties.id));
 
   const chargerBrouillon = () => {
     const a = annCourante();
@@ -170,6 +171,7 @@ export function lancerAnnotation(racine: HTMLElement, d: Donnees) {
     const nd = sansDonnee(ep, p.segment);
     const a = annCourante();
     const s = suggestion();
+    const l = lecture();
     zone.querySelector('#etqAnn')!.textContent = `${ep.id} · ${ep.libelle} — ${ep.dates.texte}`;
     const avert = ep.avertissements.map((x) => `<li>${esc(x.texte)} ${badge(x.statut)}</li>`).join('');
     panneau.querySelector('#courante')!.innerHTML = `
@@ -183,7 +185,12 @@ export function lancerAnnotation(racine: HTMLElement, d: Donnees) {
         ${s.classe2 != null ? ` + ${esc(classe(s.classe2)?.court ?? '')}` : ''} · confiance proposée : ${esc(s.confiance)}</p>
         <p class="discret petit">Parts de surface : ${Object.entries(s.parts).sort((x, y) => y[1] - x[1]).map(([k, v]) => `${esc(classe(Number(k))?.court ?? k)} ${Math.round(v * 100)} %`).join(' · ') || '—'}
         ${s.indices && (s.indices as Record<string, unknown>).bati_annee_mediane ? `<br>Bâti (APUR) : année médiane ${(s.indices as Record<string, number>).bati_annee_mediane}, ${Math.round(100 * (s.indices as Record<string, number>).part_bati_depuis_2000)} % depuis 2000` : ''}</p>
-        <p class="petit"><kbd>Entrée</kbd> pour l'accepter (elle devient une INTERPRÉTATION validée).</p></div>` : ''}`;
+        <p class="petit"><kbd>Entrée</kbd> pour l'accepter (elle devient une INTERPRÉTATION validée).</p></div>` : ''}
+      ${l ? `<div class="suggestion ia"><p>${badge('EXTRAPOLATION', 'lecture IA, faible confiance')}${a?.valide ? ' <span class="discret">(remplacée par votre annotation)</span>' : ''}</p>
+        <p><span class="carre" style="background:${classe(l.classe)?.couleur}"></span><strong>${esc(classe(l.classe)?.court ?? '')}</strong>
+        ${l.classe2 != null ? ` + ${esc(classe(l.classe2)?.court ?? '')}` : ''} · confiance proposée : ${esc(l.confiance)}</p>
+        ${l.note ? `<p class="discret petit">« ${esc(l.note)} »</p>` : ''}
+        <p class="petit">${s ? 'Pour comparaison seulement (Entrée accepte la suggestion BD TOPO ci-dessus).' : "<kbd>Entrée</kbd> pour l'accepter telle quelle, ou tapez la bonne classe. Vérifiez sur l'image : cette lecture n'a été contrôlée par personne."}</p></div>` : ''}`;
     const boutons = CLASSES.map((k) => `<button class="cls ${brouillon.classe === k.code ? 'sel' : ''} ${brouillon.classe2 === k.code ? 'sel2' : ''}" data-code="${k.code}" ${nd ? 'disabled' : ''}>
       <span class="carre" style="background:${k.couleur}"></span><kbd>${k.code}</kbd> ${esc(k.libelle)}</button>`).join('');
     const confs = CONFIANCES.map((k) => `<button class="conf ${brouillon.confiance === k.valeur ? 'sel' : ''}" data-conf="${k.valeur}" ${nd ? 'disabled' : ''}><kbd>${k.cle.toUpperCase()}</kbd> ${k.valeur}</button>`).join('');
@@ -265,8 +272,16 @@ export function lancerAnnotation(racine: HTMLElement, d: Donnees) {
       aller(i + 1);
       return;
     }
+    const l = lecture();
+    if ((brouillon.classe === null || brouillon.classe === undefined) && l && !a?.valide) {
+      brouillon = { ...brouillon, classe: l.classe, classe2: l.classe2, confiance: brouillon.confiance ?? l.confiance };
+      enregistrer('suggestion_ia_acceptee');
+      aller(i + 1);
+      return;
+    }
     if (brouillon.classe === null || brouillon.classe === undefined) return;
-    enregistrer(a?.origine === 'suggestion_acceptee' && !brouillon.confiance ? 'suggestion_acceptee' : 'manuelle');
+    const garde = (a?.origine === 'suggestion_acceptee' || a?.origine === 'suggestion_ia_acceptee') && !brouillon.confiance;
+    enregistrer(garde ? a!.origine : 'manuelle');
     aller(i + 1);
   };
 

@@ -7,3 +7,5 @@ data/raw/*.gpkg
 test-results/
 *.log
 ourcq-strates.bundle
+data/raw/tuiles/
+data/raw/planches/

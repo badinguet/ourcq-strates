@@ -8,7 +8,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const PUBLISHED = [
   'data/canal.geojson', 'data/grille.geojson', 'data/communes.geojson', 'data/frontieres.json',
   'data/bande.geojson', 'data/eau.geojson', 'data/epoques.json', 'data/sources.json',
-  'data/annotations.json', 'data/suggestions_e5.json', 'data/pois.json', 'data/geometrie.json',
+  'data/annotations.json', 'data/suggestions_e5.json', 'data/suggestions_ia.json', 'data/pois.json', 'data/geometrie.json',
   'data/indicateurs.json',
 ];
 

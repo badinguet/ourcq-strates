@@ -63,6 +63,11 @@ export function panneauSources(d: Donnees) {
     <p>Chaque cellule est annotée à la main, époque par époque, en mode annotation (serveur de développement). Seules les annotations
     validées sont affichées (${badge('INTERPRÉTATION')}). Pour l'époque actuelle, une suggestion automatique tirée de la BD TOPO et de l'APUR
     est proposée (${badge('EXTRAPOLATION', 'suggestion automatique')}) ; elle ne compte qu'une fois validée.</p>
+    <p>Pour toutes les époques, une première lecture des images a été faite par un assistant IA, cellule par cellule, à partir de
+    vignettes tirées des mêmes services que la carte (${badge('EXTRAPOLATION', 'lecture IA, faible confiance')}). Sa confiance
+    ne dépasse jamais « probable ». Elle n'apparaît que dans les fiches de cellule et dans le mode annotation, jamais dans le diagramme
+    ni dans les indicateurs : elle n'y entre qu'après validation par une personne, et devient alors une ${badge('INTERPRÉTATION')}.
+    Les décalages de calage des cartes anciennes peuvent l'avoir trompée sur la cellule concernée.</p>
     <p>Les indicateurs (${badge('EXTRAPOLATION')}) agrègent les annotations validées, pondérées par la surface des cellules :
     part de chaque classe dominante, couverture, « front industriel » (PK de fin le plus à l'est d'une cellule à dominante industrie)
     et « front agricole » (PK de fin le plus à l'est d'une cellule où l'agricole est dominant ou secondaire). Une époque non entièrement

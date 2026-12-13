@@ -39,7 +39,7 @@ export interface Annotation {
   confiance?: Confiance | null;
   note?: string;
   valide: boolean;            // true = validé par l'utilisateur → INTERPRÉTATION
-  origine?: 'manuelle' | 'suggestion_acceptee';
+  origine?: 'manuelle' | 'suggestion_acceptee' | 'suggestion_ia_acceptee';
   maj?: string;
 }
 
@@ -52,6 +52,15 @@ export interface AnnotationsFile {
 export interface Suggestion {
   classe: number; classe2: number | null; confiance: Confiance; parts: Record<string, number>;
   statut: string; indices?: Record<string, unknown>;
+}
+
+/** Lecture IA d'une cellule (EXTRAPOLATION — lecture IA, faible confiance). */
+export interface LectureIA { classe: number; classe2: number | null; confiance: Confiance; note: string; statut: string }
+
+export interface SuggestionsIA {
+  genere_le?: string; statut?: string; methode?: string;
+  epoques: Record<string, { n: number; manquantes: string[]; cellules: Record<string, LectureIA> }>;
+  controle?: { E5_ia_vs_vecteurs?: { cellules_comparees: number; accord_classe_dominante: number | null; accord_souple: number | null; definition_souple: string } };
 }
 
 export interface Frontiere { pk_m: number; de: string; vers: string; lon: number; lat: number; statut: Statut; note: string }
@@ -83,6 +92,7 @@ export interface Donnees {
   frontieres: Frontiere[];
   bande: FeatureCollection<Geometry, { nom: string; largeur_m: number }>;
   annotations: AnnotationsFile;
+  suggestionsIA: SuggestionsIA;
   suggestions: { genere_le?: string; methode?: string; sources?: string[]; cellules: Record<string, Suggestion> };
   pois: Poi[];
   indicateurs: Indicateurs;
@@ -105,7 +115,7 @@ async function getJson<T>(path: string, fallback?: T): Promise<T> {
 export async function chargerDonnees(): Promise<Donnees> {
   const base = './data/';
   const fictif = import.meta.env.DEV && new URLSearchParams(location.search).get('fictif') === '1';
-  const [ep, src, canal, grille, communes, fr, bande, ann, sugg, pois, ind] = await Promise.all([
+  const [ep, src, canal, grille, communes, fr, bande, ann, sugg, pois, ind, ia] = await Promise.all([
     getJson<{ epoques: Epoque[] }>(base + 'epoques.json'),
     getJson<{ sources: Record<string, Source> }>(base + 'sources.json'),
     getJson<FeatureCollection<LineString>>(base + 'canal.geojson'),
@@ -117,13 +127,14 @@ export async function chargerDonnees(): Promise<Donnees> {
     getJson<Donnees['suggestions']>(base + 'suggestions_e5.json', { cellules: {} }),
     getJson<{ pois: Poi[] }>(base + 'pois.json', { pois: [] }),
     getJson<Indicateurs>(fictif ? './fixtures/indicateurs_fictifs.json' : base + 'indicateurs.json', { epoques: [] }),
+    getJson<SuggestionsIA>(base + 'suggestions_ia.json', { epoques: {} }),
   ]);
   // On numérote les entités pour pouvoir utiliser feature-state.
   grille.features.forEach((f, i) => { f.id = i; });
   const longueur = (canal.features[0]?.properties as { longueur_m?: number } | null)?.longueur_m ?? 0;
   return {
     epoques: ep.epoques, sources: src.sources, canal, grille, communes, frontieres: fr.frontieres, bande,
-    annotations: ann, suggestions: sugg, pois: pois.pois ?? [], indicateurs: ind, longueur_m: longueur, fictif,
+    annotations: ann, suggestions: sugg, suggestionsIA: ia, pois: pois.pois ?? [], indicateurs: ind, longueur_m: longueur, fictif,
   };
 }
 
@@ -131,6 +142,11 @@ export async function chargerDonnees(): Promise<Donnees> {
 export function annotationValidee(d: Donnees, ep: string, cell: string): Annotation | null {
   const a = d.annotations.annotations?.[ep]?.[cell];
   return a && a.valide && a.classe !== null && a.classe !== undefined ? a : null;
+}
+
+/** Lecture IA d'une cellule pour une époque (jamais affichée comme une donnée validée). */
+export function lectureIA(d: Donnees, ep: string, cell: string): LectureIA | undefined {
+  return d.suggestionsIA.epoques?.[ep]?.cellules?.[cell];
 }
 
 export function sansDonnee(ep: Epoque | undefined, segment: number): boolean {

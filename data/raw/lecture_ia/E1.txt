@@ -1,0 +1,79 @@
+# segment rive classe classe2 confiance note
+000 N 2 3 incertain terrain ouvert près de la barrière, quelques bâtiments au bord est
+000 S 2 1 incertain terrain ouvert et parcelles, coin du bassin (décalage de calage)
+001 N 2 3 probable parcelles de jardins, bâti le long de la rue
+001 S 2 1 incertain parcelles, bande du bassin
+002 N 3 2 probable bâti dense du village de la Villette et jardins
+002 S 2 1 probable champs ouverts, bord du bassin
+003 N 3 2 probable village de la Villette, jardins
+003 S 2 - probable champs ouverts
+004 N 2 3 incertain parcelles et quelques maisons
+004 S 2 - probable champs et parcelles
+005 N 2 - probable parcelles de jardins
+005 S 2 - probable champs
+006 N 2 1 probable champs ouverts, plan d'eau au bord ouest
+006 S 2 - probable champs ouverts
+007 N 2 - probable champs ouverts
+007 S 2 - probable champs ouverts
+008 N 2 5 probable champs, voie ferrée (chemin de fer de Strasbourg)
+008 S 2 - probable champs (le Rouvray)
+009 N 2 5 probable champs, voie ferrée
+009 S 2 - probable ferme et champs
+010 N 2 5 probable champs, voie ferrée et chemins
+010 S 2 - probable champs, ferme, quelques jardins
+011 N 2 5 probable champs, voie ferrée
+011 S 2 3 incertain plantations et jardins, maisons au sud
+012 N 2 5 probable champs, voies ferrées au nord-ouest
+012 S 2 1 incertain canal (décalé), jardins plantés
+013 N 2 - probable champs ouverts
+013 S 2 3 incertain canal, parcelles de jardins, quelques maisons au sud
+014 N 2 - probable champs ouverts
+014 S 3 2 incertain canal, jardins, bâti de Pantin au sud
+015 N 2 - probable champs ouverts
+015 S 2 3 incertain canal, route, quelques maisons de Pantin
+016 N 2 - probable champs ouverts
+016 S 2 1 incertain canal (port de Romainville), champs, rares bâtiments
+017 N 2 - probable champs ouverts
+017 S 2 1 incertain canal et champs
+018 N 2 5 probable champs, voie ferrée
+018 S 2 5 incertain canal, grande route, champs
+019 N 2 5 probable champs, voie ferrée
+019 S 2 5 incertain canal, grande route, champs
+020 N 2 5 probable champs, voie ferrée
+020 S 2 5 incertain canal, grande route, champs
+021 N 2 - probable champs ouverts
+021 S 2 5 incertain canal, voie ferrée qui croise, route, champs
+022 N 2 - probable champs, abords du moulin de la Folie
+022 S 2 5 incertain canal, route, voie ferrée, quelques bâtiments
+023 N 2 - probable champs, moulin de la Folie
+023 S 2 3 incertain hameau de la Folie, canal, champs
+024 N 2 - probable champs ouverts
+024 S 2 5 incertain canal, route de Meaux, champs
+025 N 2 - probable champs ouverts
+025 S 2 5 incertain canal, route de Meaux, champs
+026 N 2 - probable champs ouverts
+026 S 2 5 incertain canal, route de Meaux, champs
+027 N 2 - probable champs ouverts
+027 S 2 5 incertain canal, route de Meaux, champs
+028 N 2 - probable champs ouverts
+028 S 2 5 incertain canal, route, champs
+029 N 2 5 incertain champs, chemins bordés d'arbres
+029 S 2 5 incertain canal, route, champs
+030 N 2 - probable champs, chemin bordé d'arbres
+030 S 2 1 incertain canal et champs
+031 N 2 - probable champs ouverts
+031 S 2 1 incertain canal, bassin du pont de Bondy, champs
+032 N 2 6 incertain champs, parc boisé à l'est
+032 S 6 3 incertain parc boisé avec pièce d'eau, bâti de Bondy au sud
+033 N 2 6 incertain champs, parc boisé à l'ouest
+033 S 3 2 incertain bâti de Bondy, jardins, canal
+034 N 2 - probable champs ouverts
+034 S 2 3 incertain canal, maisons le long de la route, bois
+035 N 2 - probable champs ouverts
+035 S 2 1 incertain canal et champs
+036 N 2 - probable champs, chemins, mares
+036 S 2 5 incertain canal, route, champs
+037 N 2 - probable champs, chemins, mares
+037 S 2 5 incertain canal, route, champs
+038 N 2 - incertain champs, mare, lisière de la forêt de Bondy à l'est
+038 S 2 1 incertain canal, champs

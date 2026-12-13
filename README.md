@@ -24,6 +24,8 @@ uv run python -m pipeline.coverage   # vignettes de contrôle → docs/apercus/ 
 uv run python -m pipeline.dates      # dates réelles des prises de vue (graphes de mosaïquage IGN)
 uv run python -m pipeline.epochs     # description consolidée des époques → data/epoques.json
 uv run python -m pipeline.prefill    # suggestions automatiques pour E5 → data/suggestions_e5.json
+uv run python -m pipeline.vignettes E1 E3  # planches de vignettes par segment → data/raw/planches/ (non versionné)
+uv run python -m pipeline.lecture_ia # lectures IA notées dans data/raw/lecture_ia/*.txt → data/suggestions_ia.json
 uv run python -m pipeline.indicators # indicateurs agrégés des annotations validées → data/indicateurs.json
 uv run python -m pipeline.pois       # lieux clés (config/pois_sources.json + géocodage IGN) → data/pois.json
 uv run pytest                        # tests du pipeline
@@ -36,6 +38,8 @@ npm run dev       # http://127.0.0.1:5173/            exploration
                   # http://127.0.0.1:5173/?fictif=1          jeu d'annotations FICTIF de test (dev uniquement)
 npm run build     # build statique dans web/dist (données copiées dans dist/data)
 ```
+
+**Pré-annotation par lecture IA.** Un assistant IA a lu chaque cellule, époque par époque, sur les planches de vignettes, et a noté sa lecture dans `data/raw/lecture_ia/{E}.txt`. Ces lectures sont affichées « EXTRAPOLATION — lecture IA, faible confiance », jamais en « sûr ». Elles n'entrent ni dans le diagramme ni dans les indicateurs. En mode annotation, Entrée accepte la lecture affichée (sauf en E5, où Entrée accepte la suggestion BD TOPO) ; une fois validée, elle devient une INTERPRÉTATION.
 
 Le jeu fictif (`tests/fixtures/annotations_fictives.json`, motif arbitraire) sert uniquement à tester le diagramme et les indicateurs : il n'est jamais copié dans `data/` ni dans la build, et le mode annotation le refuse.
 
