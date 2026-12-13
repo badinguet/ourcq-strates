@@ -47,3 +47,15 @@
 022 S 5 7 incertain autoroute, voies ferrées, terrain dégagé
 023 N 3 5 incertain immeubles, voies ferrées à l'est
 023 S 4 5 incertain bâtiments d'activité, voies au sud
+024 N 5 4 probable faisceau de voies, dépôt, bâtiments
+024 S 7 5 probable grand terrain dégagé (chantier ?), voies au sud
+025 N 6 5 incertain boisement et parc, voies ferrées, bâtiments à l'ouest
+025 S 4 7 incertain bâtiments d'activité, terrain en chantier, voies
+026 N 6 - probable parc
+026 S 4 5 probable bâtiments d'activité, voies
+027 N 6 - probable parc
+027 S 3 5 incertain immeubles récents, voies au sud
+028 N 6 4 probable parc, bâtiments d'activité à l'est
+028 S 4 3 incertain grand hangar, immeubles récents, voies
+029 N 4 5 incertain bâtiments d'activité, stationnement, voies rapides au nord
+029 S 3 7 probable immeubles récents, chantier
