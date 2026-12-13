@@ -59,3 +59,15 @@
 028 S 4 5 probable grande usine, voies
 029 N 7 4 incertain terrain inculte, un grand bâtiment, terrassements
 029 S 4 6 probable usine, stade
+030 N 3 4 incertain maisons, bâtiments d'activité au bord du canal, courbe ferroviaire
+030 S 4 3 incertain bâtiments d'activité et maisons, voie ferrée
+031 N 3 2 incertain maisons, jardins en lanières
+031 S 3 - probable maisons
+032 N 3 7 incertain maisons et jardins, terrain dégagé au bord du canal
+032 S 3 4 incertain maisons, ateliers au bord du canal
+033 N 4 3 incertain hangars, terrassements au bord du canal, maisons
+033 S 4 3 incertain ateliers et maisons
+034 N 3 7 incertain maisons, aire dégagée de stockage au bord du canal
+034 S 3 4 probable maisons, un grand bâtiment
+035 N 3 4 incertain maisons, longs hangars, jardins
+035 S 3 - probable maisons et quelques immeubles
