@@ -89,7 +89,9 @@ dt { color: var(--discret); } dd { margin: 0; overflow-wrap: anywhere; }
 .diag-rive { fill: var(--discret); font-size: 9px; }
 .diag-vide { fill: var(--discret); font-size: 11px; font-style: italic; pointer-events: none; paint-order: stroke; stroke: #fff; stroke-width: 3px; }
 .diag-cel { cursor: pointer; }
+.diag-cel.valide { stroke: #1d1d1b; stroke-width: 1.2; }
 .diag-cel:hover, .diag-cel.sel { stroke: #ff2d55; stroke-width: 2; }
+.carre-valide { outline: 1.5px solid #1d1d1b; outline-offset: -1.5px; }
 .diag-axe text { fill: var(--discret); }
 .diag-axe path, .diag-axe line { stroke: #bbb; }
 .bande-diagramme .infobulle { position: absolute; }
@@ -153,3 +155,10 @@ button:disabled { opacity: .45; cursor: not-allowed; }
 .bloc { padding: .4rem; border-radius: 4px; }
 .raccourcis { padding-left: 1rem; margin: 0; }
 .raccourcis li { margin: .15rem 0; }
+
+/* Mobile : crédits de la carte repliés tant que l'utilisateur ne les ouvre pas (voir mapview.ts). */
+@media (max-width: 700px) {
+  .maplibregl-ctrl-attrib.maplibregl-compact-show:not([data-ouvert]) { padding: 2px 24px 2px 0; }
+  .maplibregl-ctrl-bottom-left > .maplibregl-ctrl-attrib.maplibregl-compact-show:not([data-ouvert]) { padding: 2px 0 2px 24px; }
+  .maplibregl-ctrl-attrib.maplibregl-compact-show:not([data-ouvert]) .maplibregl-ctrl-attrib-inner { display: none; }
+}

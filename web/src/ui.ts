@@ -40,6 +40,7 @@ export function panneauSources(d: Donnees) {
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([id, s]) => `<tr><td>${lienSource(s)}<br><code class="discret">${esc(id)}</code></td><td>${esc(s.producteur)}</td>
       <td>${esc(s.licence)}</td><td>${esc(s.usage)}</td><td>${esc(s.consulte_le)}</td></tr>`).join('');
+  const ctrl = d.suggestionsIA.controle?.E5_ia_vs_vecteurs;
   const legende = CLASSES.map((c) => `<li><span class="carre" style="background:${c.couleur}"></span>${c.code} — ${esc(c.libelle)}</li>`).join('');
   const dlg = el(`<dialog class="dialogue" aria-label="Sources et méthode">
     <form method="dialog"><button class="btn fermer" aria-label="Fermer">✕</button></form>
@@ -60,18 +61,21 @@ export function panneauSources(d: Donnees) {
     <h3>Époques</h3>
     <p>Les époques sont des instantanés distincts : aucune continuité n'est supposée entre elles. Une époque sans donnée sur une cellule est hachurée.</p>
     <h3>Annotation et indicateurs</h3>
-    <p>Chaque cellule est annotée à la main, époque par époque, en mode annotation (serveur de développement). Seules les annotations
-    validées sont affichées (${badge('INTERPRÉTATION')}). Pour l'époque actuelle, une suggestion automatique tirée de la BD TOPO et de l'APUR
-    est proposée (${badge('EXTRAPOLATION', 'suggestion automatique')}) ; elle ne compte qu'une fois validée.</p>
-    <p>Pour toutes les époques, une première lecture des images a été faite par un assistant IA, cellule par cellule, à partir de
-    vignettes tirées des mêmes services que la carte (${badge('EXTRAPOLATION', 'lecture IA, faible confiance')}). Sa confiance
-    ne dépasse jamais « probable ». Elle n'apparaît que dans les fiches de cellule et dans le mode annotation, jamais dans le diagramme
-    ni dans les indicateurs : elle n'y entre qu'après validation par une personne, et devient alors une ${badge('INTERPRÉTATION')}.
-    Les décalages de calage des cartes anciennes peuvent l'avoir trompée sur la cellule concernée.</p>
-    <p>Les indicateurs (${badge('EXTRAPOLATION')}) agrègent les annotations validées, pondérées par la surface des cellules :
+    <p>Les cellules ont d'abord été lues par un assistant IA, époque par époque, sur des vignettes tirées des mêmes services
+    que la carte (${badge('EXTRAPOLATION', 'lecture IA, faible confiance')}). Sa confiance ne dépasse jamais « probable ».
+    <strong>Ces lectures n'ont pas été relues par une personne</strong> : ce sont elles qui colorent la carte et le diagramme,
+    et qui alimentent les indicateurs. Les décalages de calage des cartes anciennes (≈ 80 m pour l'état-major, ≈ 200–250 m pour
+    l'atlas de 1895, estimations visuelles) et les photos en noir et blanc limitent leur justesse.</p>
+    ${ctrl ? `<p>Seul contrôle disponible ${badge('EXTRAPOLATION')} : pour l'époque actuelle, la lecture IA et la suggestion tirée de la
+    BD TOPO et de l'APUR donnent la même classe dominante dans ${Math.round((ctrl.accord_classe_dominante ?? 0) * 100)} % des
+    ${ctrl.cellules_comparees} cellules (${Math.round((ctrl.accord_souple ?? 0) * 100)} % si l'on admet que la dominante de l'une soit
+    la secondaire de l'autre). Ce n'est pas une mesure de justesse : aucune des deux n'est une vérité terrain.</p>` : ''}
+    <p>Toute cellule validée en mode annotation (serveur de développement) remplace la lecture IA ; elle s'affiche alors comme
+    ${badge('INTERPRÉTATION')} et porte un contour foncé dans le diagramme.</p>
+    <p>Les indicateurs (${badge('EXTRAPOLATION')}) agrègent ces lectures, pondérées par la surface des cellules :
     part de chaque classe dominante, couverture, « front industriel » (PK de fin le plus à l'est d'une cellule à dominante industrie)
-    et « front agricole » (PK de fin le plus à l'est d'une cellule où l'agricole est dominant ou secondaire). Une époque non entièrement
-    annotée est marquée d'un astérisque.</p>
+    et « front agricole » (PK de fin le plus à l'est d'une cellule où l'agricole est dominant ou secondaire). Ils ne valent
+    qu'ordre de grandeur. Une époque non entièrement couverte est marquée d'un astérisque.</p>
     <p>Le diagramme du canal déroulé place une bande par époque, sans transition entre elles ; l'opacité suit la confiance
     (sûr › probable › incertain) et les hachures signalent « incertain », « illisible » et « pas de donnée ».</p>
     <h3>Lieux clés</h3>

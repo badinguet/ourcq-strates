@@ -1,6 +1,6 @@
 // Vue d'exploration : sélecteur d'époques, comparaison par volet glissant, encart « Source de cette époque ».
 import type { MapLayerMouseEvent } from 'maplibre-gl';
-import { annotationValidee, fmtKm, lectureIA, sansDonnee, type CellProps, type Donnees, type Epoque, type Poi } from './data';
+import { annotationValidee, fmtKm, LIBELLE_IA, lectureAffichee, lectureIA, sansDonnee, type CellProps, type Donnees, type Epoque, type Poi } from './data';
 import { creerDiagramme, legendeDiagramme, panneauIndicateurs } from './diagram';
 import { creerCarte, emprise, synchroniser, type CarteEpoque } from './mapview';
 import { classe } from './classes';
@@ -47,10 +47,19 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
       <p>Époques = instantanés distincts : aucune interpolation entre elles.</p>
     </section>
   </aside>`);
+  // Statut affiché selon la provenance réelle des cellules colorées
+  let nHumain = 0; let nIA = 0;
+  for (const ep of d.epoques) for (const f of d.grille.features) {
+    if (sansDonnee(ep, f.properties.segment)) continue;
+    const l = lectureAffichee(d, ep.id, f.properties.id);
+    if (l) { if (l.ia) nIA++; else nHumain++; }
+  }
+  const statutDiag = [nHumain ? `${badge('INTERPRÉTATION')} <span class="discret petit">${nHumain} validée(s)</span>` : '',
+    nIA ? `${badge('EXTRAPOLATION', LIBELLE_IA)} <span class="discret petit">${nIA} non validée(s)</span>` : ''].filter(Boolean).join(' ') || badge('INTERPRÉTATION');
   const bandeDiag = el(`<section class="bande-diagramme" id="diagramme" aria-label="Diagramme du canal déroulé">
     <div class="diag-entete">
       <strong>Canal déroulé</strong>
-      <span class="discret petit">usage annoté par cellule, époque et rive</span> ${badge('INTERPRÉTATION')}
+      <span class="discret petit">usage par cellule, époque et rive</span> ${statutDiag}
       <span class="discret petit">· PK = notre mesure depuis la Rotonde · limites communales ${badge('FAIT')}</span>
       <button class="btn btn-clair" id="btnDiag" aria-expanded="true">Masquer</button>
     </div>
@@ -63,8 +72,8 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
   }
   panneau.querySelector('#indicateurs')!.replaceChildren(panneauIndicateurs(d));
 
-  const cA = creerCarte(zone.querySelector('#carteA')!, d, { attribution: 'bottom-left' });
-  const cB = creerCarte(zone.querySelector('#carteB')!, d);
+  const cA = creerCarte(zone.querySelector('#carteA')!, d, { attribution: 'bottom-left', avecLectureIA: true });
+  const cB = creerCarte(zone.querySelector('#carteB')!, d, { avecLectureIA: true });
   synchroniser([cA.map, cB.map]);
   // Le conteneur n'a sa taille définitive qu'après la mise en page : on recadre au chargement.
   cB.map.once('load', () => { cA.map.resize(); cB.map.resize(); cB.map.fitBounds(emprise(d), { padding: 30, duration: 0 }); });
@@ -162,12 +171,12 @@ export function lancerExploration(racine: HTMLElement, d: Donnees) {
     cA.surbrillance(f.id as number); cB.surbrillance(f.id as number);
     const p = f.properties as Record<string, unknown>;
     const ep = carteSous(e.point.x).epoque!;
-    const a = annotationValidee(d, ep.id, String(p.id));
+    const a = lectureAffichee(d, ep.id, String(p.id));
     bulle.hidden = false;
     bulle.style.left = `${e.point.x + 14}px`;
     bulle.style.top = `${e.point.y + 14}px`;
     bulle.innerHTML = `<strong>${p.id}</strong> · PK ${fmtKm(Number(p.pk_debut))}–${fmtKm(Number(p.pk_fin))} km · rive ${p.rive}<br>${p.commune}`
-      + `<br>${ep.id} : ${sansDonnee(ep, Number(p.segment)) ? 'pas de donnée' : a ? `${esc(classe(a.classe)?.court ?? '')} ${badge('INTERPRÉTATION')}` : 'non annotée'}`;
+      + `<br>${ep.id} : ${sansDonnee(ep, Number(p.segment)) ? 'pas de donnée' : a ? `${esc(classe(a.classe)?.court ?? '')} ${a.ia ? badge('EXTRAPOLATION', LIBELLE_IA) : badge('INTERPRÉTATION')}` : 'non annotée'}`;
     window.dispatchEvent(new CustomEvent('ourcq:survol', { detail: { id: p.id } }));
   };
   // la carte B est au-dessus : elle reçoit les événements

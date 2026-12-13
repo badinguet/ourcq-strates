@@ -2,10 +2,11 @@
 // Abscisse : PK (notre mesure, km depuis la Rotonde). Une bande distincte par époque, chacune
 // coupée en deux demi-bandes (rive nord en haut, rive sud en bas). Aucune interpolation ni
 // dégradé entre époques : les bandes sont séparées par un vide. Couleur = classe dominante
-// (annotation validée = INTERPRÉTATION), opacité = confiance, hachures = « incertain »,
+// (annotation validée = INTERPRÉTATION, sinon lecture IA = EXTRAPOLATION ; les cellules validées
+// par une personne portent un contour foncé), opacité = confiance, hachures = « incertain »,
 // « illisible » et « pas de donnée ».
 import { axisBottom, scaleLinear, select, type Selection } from 'd3';
-import { annotationValidee, fmtKm, sansDonnee, type CellProps, type Donnees, type Epoque } from './data';
+import { fmtKm, LIBELLE_IA, lectureAffichee, sansDonnee, type CellProps, type Donnees, type Epoque } from './data';
 import { CLASSES, CONFIANCES, classe } from './classes';
 import { badge, el, esc } from './ui';
 
@@ -92,12 +93,14 @@ export function creerDiagramme(
         if (sansDonnee(ep, c.segment)) {
           r.attr('fill', 'url(#diag-nodata)').attr('data-etat', 'nodata');
         } else {
-          const a = annotationValidee(d, ep.id, c.id);
+          const a = lectureAffichee(d, ep.id, c.id);
           if (!a) {
             r.attr('fill', '#ebe8e1');
           } else {
             annotees++;
-            r.attr('fill', classe(a.classe)?.couleur ?? '#ebe8e1').attr('fill-opacity', OPACITE[a.confiance ?? ''] ?? 0.6);
+            r.attr('fill', classe(a.classe)?.couleur ?? '#ebe8e1').attr('fill-opacity', OPACITE[a.confiance ?? ''] ?? 0.6)
+              .attr('data-statut', a.statut);
+            if (!a.ia) r.classed('valide', true);
             if (a.confiance === 'incertain' || a.classe === 0) {
               g.append('rect').attr('class', 'diag-hachure').attr('x', xc).attr('y', yc).attr('width', wc).attr('height', H_DEMI)
                 .attr('fill', 'url(#diag-incertain)').attr('pointer-events', 'none');
@@ -133,10 +136,10 @@ export function creerDiagramme(
     let etat: string;
     if (sansDonnee(ep, c.segment)) etat = 'pas de donnée';
     else {
-      const a = annotationValidee(d, ep.id, c.id);
+      const a = lectureAffichee(d, ep.id, c.id);
       const c2 = a ? classe(a.classe2 ?? null) : undefined;
       etat = a
-        ? `${esc(classe(a.classe)?.court ?? '')}${c2 ? ` + ${esc(c2.court)}` : ''} · ${esc(a.confiance ?? 'confiance non indiquée')} ${badge('INTERPRÉTATION')}`
+        ? `${esc(classe(a.classe)?.court ?? '')}${c2 ? ` + ${esc(c2.court)}` : ''} · ${esc(a.confiance ?? 'confiance non indiquée')} ${a.ia ? badge('EXTRAPOLATION', LIBELLE_IA) : badge('INTERPRÉTATION')}`
         : 'non annotée';
     }
     bulle.innerHTML = `<strong>${ep.id}</strong> · ${esc(ep.libelle)}<br><strong>${c.id}</strong> · PK ${fmtKm(c.pk_debut)}–${fmtKm(c.pk_fin)} km · rive ${c.rive} · ${esc(c.commune)}<br>${etat}`;
@@ -162,6 +165,7 @@ export function legendeDiagramme(): HTMLElement {
     <li><span class="carre carre-hachure" style="background-color:#888"></span>incertain</li>
     <li><span class="carre carre-nodata"></span>pas de donnée</li>
     <li><span class="carre" style="background:#ebe8e1"></span>non annotée</li>
+    <li><span class="carre carre-valide" style="background:#ccc"></span>contour = validée par une personne</li>
     <li class="discret">opacité = confiance (sûr › probable › incertain)</li></ul>`);
 }
 
@@ -182,7 +186,7 @@ export function panneauIndicateurs(d: Donnees): HTMLElement {
       return `<div class="ind-seg${c.code === 0 ? ' carre-hachure' : ''}" style="flex-grow:${p};background-color:${c.couleur}" title="${esc(c.court)} : ${Math.round(p * 100)} %"></div>`;
     }).join('');
     return `<div class="ind-ligne"><span class="ind-ep" title="${esc(ep.libelle)}">${ep.id}</span><div class="ind-barre">${segs}</div>`
-      + `<span class="ind-couv" title="part de la surface annotable déjà annotée">${Math.round(ind.corridor.couverture * 100)} %${ind.partiel ? '*' : ''}</span></div>`;
+      + `<span class="ind-couv" title="part de la surface annotable couverte (lecture IA comprise)">${Math.round(ind.corridor.couverture * 100)} %${ind.partiel ? '*' : ''}</span></div>`;
   }).join('');
 
   const pct = (v: number | undefined) => (v === undefined ? '—' : `${Math.round(v * 100)} %`);
@@ -197,7 +201,8 @@ export function panneauIndicateurs(d: Donnees): HTMLElement {
   const aucune = d.indicateurs.epoques.every((e) => !e.corridor.parts);
 
   return el(`<div class="encart">
-    <h3>Indicateurs ${badge('EXTRAPOLATION', 'agrégats d\'interprétations')}</h3>
+    <h3>Indicateurs ${badge('EXTRAPOLATION', 'agrégats')}</h3>
+    ${d.indicateurs.epoques.some((e) => (e.corridor.cellules_lecture_ia ?? 0) > 0) ? `<p class="petit alerte">Calculés en tout ou partie sur la lecture IA non validée (${esc(LIBELLE_IA)}) : ordre de grandeur seulement.</p>` : ''}
     ${aucune ? '<p class="discret petit">Pas encore de donnée : les indicateurs se calculent à partir des annotations validées (pipeline/indicators.py).</p>' : ''}
     <p class="discret petit">Part de la surface annotée, par classe dominante, sur tout le corridor. * = époque pas entièrement annotée. Pas d'interpolation entre époques.</p>
     <div class="ind-barres">${lignes}</div>

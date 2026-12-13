@@ -63,3 +63,20 @@ def test_cli_ecrit_hors_data(tmp_path):
     sortie = tmp_path / "ind.json"
     main(["--annotations", str(ROOT / "tests/fixtures/annotations_fictives.json"), "--sortie", str(sortie)])
     assert json.loads(sortie.read_text())["epoques"]
+
+
+def test_lecture_ia_complete_les_non_validees():
+    """Une cellule validée garde l'annotation humaine ; les autres prennent la lecture IA, comptée à part."""
+    from pipeline.indicators import calculer
+    cellules = [
+        {"id": "A", "segment": 0, "rive": "nord", "commune": "X", "pk_debut": 0, "pk_fin": 250, "surface_m2": 100},
+        {"id": "B", "segment": 0, "rive": "sud", "commune": "X", "pk_debut": 0, "pk_fin": 250, "surface_m2": 100},
+    ]
+    epoques = [{"id": "E1", "couverture": {"segments_sans_donnee": []}}]
+    ann = {"annotations": {"E1": {"A": {"classe": 4, "valide": True}}}}
+    ia = {"epoques": {"E1": {"cellules": {"A": {"classe": 2, "classe2": None}, "B": {"classe": 2, "classe2": None}}}}}
+    e = calculer(cellules, epoques, ann, ia)["epoques"][0]
+    assert e["corridor"]["cellules_lecture_ia"] == 1
+    assert e["corridor"]["parts"]["4"] == 0.5 and e["corridor"]["parts"]["2"] == 0.5
+    assert e["base"].startswith("mixte")
+    assert calculer(cellules, epoques, ann)["epoques"][0]["base"] == "annotations validées"

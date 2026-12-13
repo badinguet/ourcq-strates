@@ -2,7 +2,7 @@
 import { Map as MlMap, AttributionControl, type StyleSpecification, type LngLatBoundsLike, setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { annotationValidee, sansDonnee, type Donnees, type Epoque } from './data';
+import { annotationValidee, lectureAffichee, sansDonnee, type Donnees, type Epoque } from './data';
 import { CONFIANCES, expressionCouleur } from './classes';
 
 setWorkerUrl(workerUrl);
@@ -46,7 +46,7 @@ export interface CarteEpoque {
   surbrillance(id: number | null): void;
 }
 
-export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attribution?: 'bottom-left' | 'bottom-right' | false } = {}): CarteEpoque {
+export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attribution?: 'bottom-left' | 'bottom-right' | false; avecLectureIA?: boolean } = {}): CarteEpoque {
   const map = new MlMap({
     container: conteneur,
     style: styleVide(),
@@ -62,6 +62,21 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
   const attrib = new AttributionControl({ compact: true });
   if (opts.attribution !== false) map.addControl(attrib, opts.attribution ?? 'bottom-right');
 
+  // Sur petit écran, MapLibre rouvre les crédits à chaque changement de source : le CSS les garde
+  // repliés tant que l'utilisateur n'a pas lui-même appuyé sur ⓘ (attribut data-ouvert).
+  // Les crédits restent toujours lisibles dans le bandeau du bas et la page « Sources et méthode ».
+  conteneur.addEventListener('click', (e) => {
+    const bouton = (e.target as HTMLElement).closest('.maplibregl-ctrl-attrib-button');
+    if (!bouton) return;
+    const bloc = bouton.closest<HTMLElement>('.maplibregl-ctrl-attrib');
+    if (!bloc) return;
+    const ouvrir = !bloc.hasAttribute('data-ouvert');
+    setTimeout(() => { // après la bascule de MapLibre, on impose l'état voulu par l'utilisateur
+      bloc.toggleAttribute('data-ouvert', ouvrir);
+      bloc.classList.toggle('maplibregl-compact-show', ouvrir);
+      bloc.toggleAttribute('open', ouvrir);
+    }, 0);
+  });
   let hover: number | null = null;
   let grilleVisible = true;
   let chargee = false; // l'événement « load » ne se produit qu'une fois : on le mémorise
@@ -84,7 +99,7 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
         });
         map.addLayer({ id: 'fond', type: 'raster', source: 'fond', paint: { 'raster-fade-duration': 0 } }, 'bande');
         carte.rafraichirGrille();
-      };
+          };
       if (!chargee) return; // appliqué à la fin du « load » (voir plus bas)
       try { apply(); } catch { map.once('idle', () => { if (carte.epoque === ep) apply(); }); }
     },
@@ -93,7 +108,7 @@ export function creerCarte(conteneur: HTMLElement, d: Donnees, opts: { attributi
       if (!ep || !map.getSource('grille')) return;
       for (const f of d.grille.features) {
         const p = f.properties;
-        const a = annotationValidee(d, ep.id, p.id);
+        const a = opts.avecLectureIA ? lectureAffichee(d, ep.id, p.id) : annotationValidee(d, ep.id, p.id);
         const op = a ? (CONFIANCES.find((c) => c.valeur === a.confiance)?.opacite ?? 0.6) : 0;
         map.setFeatureState({ source: 'grille', id: f.id as number }, {
           classe: a ? a.classe : -1,

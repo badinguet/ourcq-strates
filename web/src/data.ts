@@ -72,14 +72,14 @@ export interface Poi {
 }
 
 export interface GroupeIndicateur {
-  cellules_annotables: number; cellules_annotees: number; couverture: number; surface_annotee_m2: number;
+  cellules_annotables: number; cellules_annotees: number; cellules_lecture_ia?: number; couverture: number; surface_annotee_m2: number;
   parts: Record<string, number> | null;
 }
 export interface Front { pk_m: number; cellule: string; commune: string; rive: string }
 export interface IndicateursEpoque {
   id: string; libelle: string; disponible: boolean; segments_sans_donnee: number[];
   corridor: GroupeIndicateur; par_rive: Record<string, GroupeIndicateur>; par_commune: Record<string, GroupeIndicateur>;
-  fronts: { industrie: Front | null; agricole: Front | null }; partiel: boolean; statut: Statut; etat?: string;
+  fronts: { industrie: Front | null; agricole: Front | null }; partiel: boolean; statut: Statut; etat?: string; base?: string;
 }
 export interface Indicateurs { genere_le?: string; statut?: Statut; methode?: string; epoques: IndicateursEpoque[] }
 
@@ -144,7 +144,24 @@ export function annotationValidee(d: Donnees, ep: string, cell: string): Annotat
   return a && a.valide && a.classe !== null && a.classe !== undefined ? a : null;
 }
 
-/** Lecture IA d'une cellule pour une époque (jamais affichée comme une donnée validée). */
+/** Ce que l'exploration affiche pour une cellule : l'annotation validée (INTERPRÉTATION) si elle existe,
+ *  sinon la lecture IA (EXTRAPOLATION — lecture IA, faible confiance). */
+export interface LectureAffichee {
+  classe: number; classe2: number | null; confiance: Confiance | null; note?: string;
+  statut: 'INTERPRÉTATION' | 'EXTRAPOLATION'; ia: boolean;
+}
+
+export function lectureAffichee(d: Donnees, ep: string, cell: string): LectureAffichee | null {
+  const a = annotationValidee(d, ep, cell);
+  if (a) return { classe: a.classe as number, classe2: a.classe2 ?? null, confiance: a.confiance ?? null, note: a.note, statut: 'INTERPRÉTATION', ia: false };
+  const l = lectureIA(d, ep, cell);
+  if (l) return { classe: l.classe, classe2: l.classe2, confiance: l.confiance, note: l.note, statut: 'EXTRAPOLATION', ia: true };
+  return null;
+}
+
+export const LIBELLE_IA = 'lecture IA, faible confiance';
+
+/** Lecture IA d'une cellule pour une époque (jamais présentée comme une donnée validée). */
 export function lectureIA(d: Donnees, ep: string, cell: string): LectureIA | undefined {
   return d.suggestionsIA.epoques?.[ep]?.cellules?.[cell];
 }
