@@ -1,0 +1,82 @@
+// Configuration Vite : sert les données du dépôt (data/, config/) et l'API d'annotation (dev uniquement).
+import { defineConfig, type Plugin } from 'vite';
+import { promises as fs, readFileSync, readdirSync } from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+// Fichiers publiés dans la build statique (data/raw et les annotations brutes restent locaux).
+const PUBLISHED = [
+  'data/canal.geojson', 'data/grille.geojson', 'data/communes.geojson', 'data/frontieres.json',
+  'data/bande.geojson', 'data/eau.geojson', 'data/epoques.json', 'data/sources.json',
+  'data/annotations.json', 'data/suggestions_e5.json', 'data/pois.json', 'data/geometrie.json',
+  'data/indicateurs.json',
+];
+
+function donneesDuDepot(): Plugin {
+  return {
+    name: 'ourcq-donnees',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        const url = (req.url || '').split('?')[0];
+        // API d'annotation : écrit data/annotations.json (serveur de dev uniquement)
+        if (url === '/api/annotations' && req.method === 'POST') {
+          let body = '';
+          req.on('data', (c) => (body += c));
+          req.on('end', async () => {
+            try {
+              const parsed = JSON.parse(body);
+              if (typeof parsed !== 'object' || !parsed.annotations) throw new Error('format invalide');
+              parsed.maj = new Date().toISOString();
+              const target = path.join(ROOT, 'data', 'annotations.json');
+              await fs.writeFile(target + '.tmp', JSON.stringify(parsed, null, 1), 'utf-8');
+              await fs.rename(target + '.tmp', target);
+              res.setHeader('Content-Type', 'application/json');
+              res.end(JSON.stringify({ ok: true, maj: parsed.maj }));
+            } catch (e) {
+              res.statusCode = 400;
+              res.end(JSON.stringify({ ok: false, erreur: String(e) }));
+            }
+          });
+          return;
+        }
+        if (url.startsWith('/data/') || url.startsWith('/config/')) {
+          const file = path.join(ROOT, decodeURIComponent(url));
+          if (!file.startsWith(ROOT) || file.includes(`${path.sep}raw${path.sep}`)) return next();
+          try {
+            const buf = await fs.readFile(file);
+            res.setHeader('Content-Type', 'application/json; charset=utf-8');
+            res.setHeader('Cache-Control', 'no-store');
+            res.end(buf);
+          } catch {
+            res.statusCode = 404;
+            res.end('{}');
+          }
+          return;
+        }
+        next();
+      });
+    },
+    generateBundle() {
+      for (const rel of PUBLISHED) {
+        try {
+          this.emitFile({ type: 'asset', fileName: rel, source: readFileSync(path.join(ROOT, rel)) });
+        } catch {
+          /* fichier facultatif absent */
+        }
+      }
+      // vignettes de contrôle (utiles à la page « Sources et méthode »)
+      try {
+        for (const f of readdirSync(path.join(ROOT, 'docs', 'apercus'))) {
+          if (f.endsWith('.jpg')) this.emitFile({ type: 'asset', fileName: `apercus/${f}`, source: readFileSync(path.join(ROOT, 'docs', 'apercus', f)) });
+        }
+      } catch { /* rien */ }
+    },
+  };
+}
+
+export default defineConfig({
+  base: './',
+  plugins: [donneesDuDepot()],
+  server: { port: 5173, host: '127.0.0.1' },
+  build: { target: 'es2022', chunkSizeWarningLimit: 1500 },
+});

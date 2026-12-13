@@ -1,0 +1,215 @@
+// Vue d'exploration : sélecteur d'époques, comparaison par volet glissant, encart « Source de cette époque ».
+import type { MapLayerMouseEvent } from 'maplibre-gl';
+import { annotationValidee, fmtKm, sansDonnee, type Donnees, type Epoque } from './data';
+import { creerCarte, emprise, synchroniser, type CarteEpoque } from './mapview';
+import { classe } from './classes';
+import { badge, el, esc, lienSource, panneauSources } from './ui';
+
+export function lancerExploration(racine: HTMLElement, d: Donnees) {
+  const dispo = d.epoques.filter((e) => e.disponible);
+  const params = new URLSearchParams(location.search);
+  let epA = dispo.find((e) => e.id === params.get('a')) ?? dispo[0];
+  let epB = dispo.find((e) => e.id === params.get('b')) ?? dispo[dispo.length - 1];
+  let comparer = params.get('comparer') !== '0';
+
+  racine.innerHTML = '';
+  const options = (sel: string) => dispo.map((e) => `<option value="${e.id}" ${e.id === sel ? 'selected' : ''}>${e.id} · ${esc(e.libelle)}</option>`).join('');
+  const entete = el(`<header class="entete">
+    <div class="titre"><strong>Ourcq, strates</strong><span class="sous-titre">de la Rotonde à Bondy</span></div>
+    <div class="controles">
+      <label class="ctl"><span>Gauche</span><select id="selA" aria-label="Époque de gauche">${options(epA.id)}</select></label>
+      <label class="ctl" id="ctlB"><span>Droite</span><select id="selB" aria-label="Époque de droite">${options(epB.id)}</select></label>
+      <label class="ctl bascule"><input type="checkbox" id="chkComparer" ${comparer ? 'checked' : ''}/> <span>Comparer</span></label>
+      <label class="ctl bascule"><input type="checkbox" id="chkGrille" checked/> <span>Grille</span></label>
+      <button id="btnPanneau" class="btn" aria-expanded="true">Panneau</button>
+      <button id="btnSources" class="btn">Sources et méthode</button>
+    </div>
+  </header>`);
+  const zone = el(`<main class="zone-carte">
+    <div id="carteA" class="carte"></div>
+    <div id="carteB" class="carte carte-b"></div>
+    <div id="volet" class="volet" role="slider" aria-label="Volet de comparaison" tabindex="0"><div class="poignee">⇆</div></div>
+    <div class="etiquette etiquette-a" id="etqA"></div>
+    <div class="etiquette etiquette-b" id="etqB"></div>
+    <div id="infobulle" class="infobulle" hidden></div>
+  </main>`);
+  const panneau = el(`<aside class="panneau" id="panneau">
+    <section id="encartA"></section>
+    <section id="encartB"></section>
+    <section id="cellule" class="encart"><h3>Cellule</h3><p class="discret">Cliquez sur une cellule de la grille.</p></section>
+    <section class="encart discret petit">
+      <p><strong>PK</strong> : distance mesurée par nous le long de l'axe du canal depuis l'extrémité ouest du bassin de la Villette
+      (côté Rotonde). Ce n'est pas le PK officiel de navigation. Longueur de l'axe étudié : ${fmtKm(d.longueur_m)} km. ${badge('FAIT')}</p>
+      <p>Époques = instantanés distincts : aucune interpolation entre elles.</p>
+    </section>
+  </aside>`);
+  racine.append(entete, zone, panneau);
+
+  const cA = creerCarte(zone.querySelector('#carteA')!, d, { attribution: 'bottom-left' });
+  const cB = creerCarte(zone.querySelector('#carteB')!, d);
+  synchroniser([cA.map, cB.map]);
+  // Le conteneur n'a sa taille définitive qu'après la mise en page : on recadre au chargement.
+  cB.map.once('load', () => { cA.map.resize(); cB.map.resize(); cB.map.fitBounds(emprise(d), { padding: 30, duration: 0 }); });
+  cA.setEpoque(epA);
+  cB.setEpoque(epB);
+
+  // --- volet glissant
+  const volet = zone.querySelector<HTMLElement>('#volet')!;
+  const divB = zone.querySelector<HTMLElement>('#carteB')!;
+  let pos = 0.5;
+  const appliquerVolet = () => {
+    const w = zone.clientWidth;
+    if (!comparer) {
+      // une seule époque : la carte de droite occupe tout l'écran (époque « Gauche »)
+      divB.style.clipPath = 'none';
+      volet.hidden = true;
+      return;
+    }
+    volet.hidden = false;
+    const x = Math.round(pos * w);
+    divB.style.clipPath = `inset(0 0 0 ${x}px)`;
+    volet.style.left = `${x}px`;
+  };
+  const glisser = (clientX: number) => {
+    const r = zone.getBoundingClientRect();
+    pos = Math.min(0.98, Math.max(0.02, (clientX - r.left) / r.width));
+    appliquerVolet();
+  };
+  volet.addEventListener('pointerdown', (e) => {
+    volet.setPointerCapture(e.pointerId);
+    const move = (ev: PointerEvent) => glisser(ev.clientX);
+    const up = () => { volet.removeEventListener('pointermove', move); volet.removeEventListener('pointerup', up); };
+    volet.addEventListener('pointermove', move);
+    volet.addEventListener('pointerup', up);
+  });
+  volet.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') { pos = Math.max(0.02, pos - 0.05); appliquerVolet(); }
+    if (e.key === 'ArrowRight') { pos = Math.min(0.98, pos + 0.05); appliquerVolet(); }
+  });
+  new ResizeObserver(appliquerVolet).observe(zone);
+
+  // --- mise à jour des époques / encarts
+  const majEtiquettes = () => {
+    const a = zone.querySelector<HTMLElement>('#etqA')!;
+    const b = zone.querySelector<HTMLElement>('#etqB')!;
+    if (comparer) {
+      a.textContent = `${epA.id} · ${epA.libelle}`; a.hidden = false;
+      b.textContent = `${epB.id} · ${epB.libelle}`;
+      cB.setEpoque(epB);
+    } else {
+      a.hidden = true;
+      b.textContent = `${epA.id} · ${epA.libelle}`;
+      cB.setEpoque(epA); // carte plein écran = époque choisie à gauche
+    }
+    cA.setEpoque(epA);
+    (entete.querySelector('#ctlB') as HTMLElement).hidden = !comparer;
+    panneau.querySelector('#encartA')!.replaceChildren(encartSource(epA, d, comparer ? 'Gauche' : ''));
+    const encB = panneau.querySelector('#encartB')!;
+    if (comparer) encB.replaceChildren(encartSource(epB, d, 'Droite')); else encB.replaceChildren();
+    const q = new URLSearchParams(location.search);
+    q.set('a', epA.id); q.set('b', epB.id); q.set('comparer', comparer ? '1' : '0');
+    history.replaceState(null, '', `?${q.toString()}`);
+    appliquerVolet();
+  };
+  entete.querySelector<HTMLSelectElement>('#selA')!.addEventListener('change', (e) => {
+    epA = dispo.find((x) => x.id === (e.target as HTMLSelectElement).value)!; majEtiquettes();
+  });
+  entete.querySelector<HTMLSelectElement>('#selB')!.addEventListener('change', (e) => {
+    epB = dispo.find((x) => x.id === (e.target as HTMLSelectElement).value)!; majEtiquettes();
+  });
+  entete.querySelector<HTMLInputElement>('#chkComparer')!.addEventListener('change', (e) => {
+    comparer = (e.target as HTMLInputElement).checked; majEtiquettes();
+  });
+  entete.querySelector<HTMLInputElement>('#chkGrille')!.addEventListener('change', (e) => {
+    const v = (e.target as HTMLInputElement).checked; cA.setGrilleVisible(v); cB.setGrilleVisible(v);
+  });
+  const btnP = entete.querySelector<HTMLButtonElement>('#btnPanneau')!;
+  const basculerPanneau = (ouvert?: boolean) => {
+    const o = ouvert ?? panneau.classList.contains('replie');
+    panneau.classList.toggle('replie', !o);
+    btnP.setAttribute('aria-expanded', String(o));
+    setTimeout(() => { cA.map.resize(); cB.map.resize(); appliquerVolet(); }, 220);
+  };
+  btnP.addEventListener('click', () => basculerPanneau());
+  if (window.matchMedia('(max-width: 700px)').matches) basculerPanneau(false);
+  entete.querySelector('#btnSources')!.addEventListener('click', () => panneauSources(d));
+
+  // --- survol / clic sur la grille (sur la carte du dessus)
+  const bulle = zone.querySelector<HTMLElement>('#infobulle')!;
+  const carteSous = (x: number): CarteEpoque => (comparer && x < pos * zone.clientWidth ? cA : cB);
+  const surCellule = (e: MapLayerMouseEvent) => {
+    const f = e.features?.[0];
+    if (!f) return;
+    cA.surbrillance(f.id as number); cB.surbrillance(f.id as number);
+    const p = f.properties as Record<string, unknown>;
+    const ep = carteSous(e.point.x).epoque!;
+    const a = annotationValidee(d, ep.id, String(p.id));
+    bulle.hidden = false;
+    bulle.style.left = `${e.point.x + 14}px`;
+    bulle.style.top = `${e.point.y + 14}px`;
+    bulle.innerHTML = `<strong>${p.id}</strong> · PK ${fmtKm(Number(p.pk_debut))}–${fmtKm(Number(p.pk_fin))} km · rive ${p.rive}<br>${p.commune}`
+      + `<br>${ep.id} : ${sansDonnee(ep, Number(p.segment)) ? 'pas de donnée' : a ? `${esc(classe(a.classe)?.court ?? '')} ${badge('INTERPRÉTATION')}` : 'non annotée'}`;
+    window.dispatchEvent(new CustomEvent('ourcq:survol', { detail: { id: p.id } }));
+  };
+  // la carte B est au-dessus : elle reçoit les événements
+  cB.map.on('mousemove', 'grille-fill', surCellule);
+  cB.map.on('mouseleave', 'grille-fill', () => { bulle.hidden = true; cA.surbrillance(null); cB.surbrillance(null); });
+  cB.map.on('click', 'grille-fill', (e) => {
+    const f = e.features?.[0];
+    if (!f) return;
+    const ep = carteSous(e.point.x).epoque!;
+    panneau.querySelector('#cellule')!.replaceChildren(ficheCellule(d, f.properties as Record<string, unknown>, ep));
+    if (panneau.classList.contains('replie')) basculerPanneau(true);
+  });
+  cB.map.on('click', 'pois', (e) => {
+    const id = e.features?.[0]?.properties?.id;
+    window.dispatchEvent(new CustomEvent('ourcq:poi', { detail: { id } }));
+  });
+  for (const l of ['grille-fill', 'pois']) {
+    cB.map.on('mouseenter', l, () => { cB.map.getCanvas().style.cursor = 'pointer'; });
+    cB.map.on('mouseleave', l, () => { cB.map.getCanvas().style.cursor = ''; });
+  }
+
+  majEtiquettes();
+  // exposé pour les phases suivantes (diagramme) et les tests
+  (window as unknown as { ourcq: unknown }).ourcq = { cartes: [cA, cB], donnees: d };
+}
+
+function encartSource(ep: Epoque, d: Donnees, cote: string): HTMLElement {
+  const src = d.sources[ep.couche.source];
+  const avert = ep.avertissements.map((a) => `<li>${esc(a.texte)} ${badge(a.statut)}</li>`).join('');
+  const lic = ep.couche.licence
+    ? `${ep.couche.licence_url ? `<a href="${esc(ep.couche.licence_url)}" target="_blank" rel="noopener">${esc(ep.couche.licence)}</a>` : esc(ep.couche.licence)}`
+    : 'non indiquée';
+  const sansDon = ep.couverture.segments_sans_donnee.length;
+  return el(`<div class="encart">
+    <h3>Source de cette époque${cote ? ` <span class="discret">(${cote})</span>` : ''}</h3>
+    <p class="ep-titre"><span class="pastille">${ep.id}</span> ${esc(ep.libelle)}</p>
+    <dl>
+      <dt>Source</dt><dd>${esc(ep.couche.titre)} ${badge('FAIT')}<br><span class="discret">${esc(src?.producteur ?? '')} · couche <code>${esc(ep.couche.id)}</code></span></dd>
+      <dt>Dates</dt><dd>${esc(ep.dates.texte)} ${badge(ep.dates.statut)}${ep.dates.detail ? `<br><span class="discret">${esc(ep.dates.detail)}</span>` : ''}</dd>
+      <dt>Licence</dt><dd>${lic}${ep.couche.licence_a_confirmer ? ' <span class="alerte">à confirmer</span>' : ''}</dd>
+      <dt>Couverture</dt><dd>${ep.couverture.etat === 'complete' ? 'tout le corridor' : `partielle : ${sansDon} segment(s) sans donnée (hachurés)`} ${badge('FAIT')}</dd>
+    </dl>
+    ${avert ? `<ul class="avert">${avert}</ul>` : ''}
+    <p class="discret petit">${src ? `${lienSource(src)} · consulté le ${esc(src.consulte_le)}` : ''}</p>
+  </div>`);
+}
+
+function ficheCellule(d: Donnees, p: Record<string, unknown>, epActive: Epoque): HTMLElement {
+  const lignes = d.epoques.map((ep) => {
+    if (sansDonnee(ep, Number(p.segment))) return `<tr><td>${ep.id}</td><td colspan="2" class="hachure">pas de donnée</td></tr>`;
+    const a = annotationValidee(d, ep.id, String(p.id));
+    if (!a) {
+      const s = ep.id === 'E5' ? d.suggestions.cellules[String(p.id)] : undefined;
+      return `<tr><td>${ep.id}</td><td>${s ? `<em>${esc(classe(s.classe)?.court ?? '')}</em>` : '—'}</td><td>${s ? badge('EXTRAPOLATION', 'suggestion automatique') : 'non annotée'}</td></tr>`;
+    }
+    const c = classe(a.classe);
+    const c2 = classe(a.classe2 ?? null);
+    return `<tr${ep.id === epActive.id ? ' class="actif"' : ''}><td>${ep.id}</td><td><span class="carre" style="background:${c?.couleur}"></span>${esc(c?.court ?? '')}${c2 ? ` <span class="discret">+ ${esc(c2.court)}</span>` : ''}</td><td>${badge('INTERPRÉTATION')} <span class="discret">${esc(a.confiance ?? '')}</span>${a.note ? `<br><span class="discret">${esc(a.note)}</span>` : ''}</td></tr>`;
+  }).join('');
+  return el(`<div><h3>Cellule ${esc(String(p.id))}</h3>
+    <p>PK ${fmtKm(Number(p.pk_debut))} → ${fmtKm(Number(p.pk_fin))} km · rive ${esc(String(p.rive))} · ${esc(String(p.commune))}
+    <span class="discret">(commune majoritaire, ${Math.round(Number(p.part_commune) * 100)} %)</span> ${badge('FAIT')}</p>
+    <table class="tab-cellule"><thead><tr><th>Époque</th><th>Usage</th><th>Statut</th></tr></thead><tbody>${lignes}</tbody></table></div>`);
+}

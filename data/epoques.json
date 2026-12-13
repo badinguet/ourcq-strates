@@ -1,0 +1,265 @@
+{
+  "genere_le": "2026-12-13",
+  "epoques": [
+    {
+      "id": "E1",
+      "libelle": "vers 1820–1866",
+      "indispensable": true,
+      "disponible": true,
+      "couche": {
+        "id": "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10",
+        "type": "wmts",
+        "titre": "Carte de l'état-major - environs de Paris (1818 - 1824)",
+        "tiles": [
+          "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10&STYLE=normal&TILEMATRIXSET=PM_6_16&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}"
+        ],
+        "tileSize": 256,
+        "minzoom": 6,
+        "maxzoom": 16,
+        "format": "image/jpeg",
+        "attribution": "© IGN – Géoplateforme",
+        "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+        "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "licence_a_confirmer": false,
+        "source": "ign_GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10",
+        "url_source": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_SCAN-EM-10K"
+      },
+      "dates": {
+        "texte": "levés 1818–1866, mises à jour partielles jusqu'en 1889",
+        "annees": [
+          "1818",
+          "1889"
+        ],
+        "statut": "FAIT",
+        "detail": "Fiche IGN : levés initiaux 1818–1866 ; titre de la couche : « Carte de l'état-major - environs de Paris (1818 - 1824) »",
+        "sources": [
+          "ign_GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10"
+        ]
+      },
+      "couverture": {
+        "etat": "complete",
+        "segments_sans_donnee": [],
+        "statut": "FAIT",
+        "methode": "contrôle automatique de tuiles (docs/apercus/couverture.json)"
+      },
+      "avertissements": [
+        {
+          "texte": "Les voies ferrées ont pu être ajoutées lors des mises à jour, après les levés initiaux.",
+          "statut": "FAIT",
+          "sources": [
+            "ign_GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR10"
+          ]
+        },
+        {
+          "texte": "Calage approximatif : décalage d'environ 80 m observé ponctuellement entre le canal dessiné et l'axe actuel.",
+          "statut": "EXTRAPOLATION",
+          "sources": []
+        }
+      ],
+      "alternatives": [
+        "GEOGRAPHICALGRIDSYSTEMS.ETATMAJOR40"
+      ]
+    },
+    {
+      "id": "E2",
+      "libelle": "vers 1895–1900",
+      "indispensable": false,
+      "disponible": true,
+      "couche": {
+        "id": "PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs",
+        "type": "arcgis_export",
+        "titre": "Atlas du département de la Seine, 1895 ; couche utilisée dans l'application \"Plans historiques\"",
+        "tiles": [
+          "https://carto2.apur.org/apur/rest/services/PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs/MapServer/export?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&f=image"
+        ],
+        "tileSize": 256,
+        "minzoom": 10,
+        "maxzoom": 18,
+        "format": "image/png",
+        "attribution": "© Apur, IGN – Atlas du département de la Seine",
+        "licence": "ODbL (d'après la fiche du géocatalogue APUR — non relue directement, à confirmer)",
+        "licence_url": "https://geocatalogue.apur.org/catalogue/srv/api/records/a08c9f45-fa87-4715-b5b4-7cd5afe56694",
+        "licence_a_confirmer": true,
+        "source": "apur_Atlas_departement_de_Seine_1895_Paris_et_environs",
+        "url_source": "https://carto2.apur.org/apur/rest/services/PLANS_HISTORIQUES/Atlas_departement_de_Seine_1895_Paris_et_environs/MapServer"
+      },
+      "dates": {
+        "texte": "daté 1895 par le producteur",
+        "annees": [
+          "1895"
+        ],
+        "statut": "FAIT",
+        "detail": "Titre du service : « Atlas du département de la Seine, 1895 ; couche utilisée dans l'application \"Plans historiques\" ».",
+        "sources": [
+          "apur_Atlas_departement_de_Seine_1895_Paris_et_environs"
+        ]
+      },
+      "couverture": {
+        "etat": "partielle",
+        "segments_sans_donnee": [
+          0
+        ],
+        "statut": "FAIT",
+        "methode": "contrôle automatique de tuiles (docs/apercus/couverture.json)"
+      },
+      "avertissements": [
+        {
+          "texte": "Calage approximatif : décalage de l'ordre de 200 m observé ponctuellement (vers PK 7 km). Annoter en suivant le canal dessiné sur l'atlas.",
+          "statut": "EXTRAPOLATION",
+          "sources": []
+        },
+        {
+          "texte": "Couverture partielle : pas de donnée sur 1 segment(s) (PK 0.00–0.25 km), hachurés.",
+          "statut": "FAIT",
+          "sources": [
+            "apur_Atlas_departement_de_Seine_1895_Paris_et_environs"
+          ]
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "E3",
+      "libelle": "1950–1965",
+      "indispensable": true,
+      "disponible": true,
+      "couche": {
+        "id": "ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+        "type": "wmts",
+        "titre": "Photographies aériennes 1950-1965",
+        "tiles": [
+          "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS.1950-1965&STYLE=BDORTHOHISTORIQUE&TILEMATRIXSET=PM_0_18&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}"
+        ],
+        "tileSize": 256,
+        "minzoom": 0,
+        "maxzoom": 18,
+        "format": "image/png",
+        "attribution": "© IGN – Géoplateforme",
+        "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+        "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "licence_a_confirmer": false,
+        "source": "ign_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+        "url_source": "https://data.geopf.fr/csw?REQUEST=GetRecordById&SERVICE=CSW&VERSION=2.0.2&OUTPUTSCHEMA=http://standards.iso.org/iso/19115/-3/mdb/2.0&elementSetName=full&ID=IGNF_BD-ORTHO-HISTO"
+      },
+      "dates": {
+        "texte": "prises de vue sur le corridor : 1949-06-16 → 1949-07-27",
+        "annees": [
+          "1949"
+        ],
+        "statut": "FAIT",
+        "detail": "Couche IGN « Photographies aériennes 1950-1965 » ; date lue dans les graphes de mosaïquage.",
+        "sources": [
+          "ign_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+          "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965"
+        ]
+      },
+      "couverture": {
+        "etat": "complete",
+        "segments_sans_donnee": [],
+        "statut": "FAIT",
+        "methode": "contrôle automatique de tuiles (docs/apercus/couverture.json)"
+      },
+      "avertissements": [
+        {
+          "texte": "La couche s'intitule « Photographies aériennes 1950-1965 », mais le corridor est couvert par des prises de vue de 1949.",
+          "statut": "FAIT",
+          "sources": [
+            "ign_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965",
+            "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS.1950-1965"
+          ]
+        }
+      ],
+      "alternatives": []
+    },
+    {
+      "id": "E4",
+      "libelle": "1965–1980",
+      "indispensable": false,
+      "disponible": true,
+      "couche": {
+        "id": "ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+        "type": "wmts",
+        "titre": "Photographies aériennes 1965-1980",
+        "tiles": [
+          "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS.1965-1980&STYLE=BDORTHOHISTORIQUE&TILEMATRIXSET=PM_3_18&FORMAT=image/png&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}"
+        ],
+        "tileSize": 256,
+        "minzoom": 3,
+        "maxzoom": 18,
+        "format": "image/png",
+        "attribution": "© IGN – Géoplateforme",
+        "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+        "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "licence_a_confirmer": false,
+        "source": "ign_ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+        "url_source": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO-HISTO"
+      },
+      "dates": {
+        "texte": "prises de vue sur le corridor : mission 1965 (année seule)",
+        "annees": [
+          "1965"
+        ],
+        "statut": "FAIT",
+        "detail": "Couche IGN « Photographies aériennes 1965-1980 » ; date lue dans les graphes de mosaïquage.",
+        "sources": [
+          "ign_ORTHOIMAGERY.ORTHOPHOTOS.1965-1980",
+          "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS.1965-1980"
+        ]
+      },
+      "couverture": {
+        "etat": "complete",
+        "segments_sans_donnee": [],
+        "statut": "FAIT",
+        "methode": "contrôle automatique de tuiles (docs/apercus/couverture.json)"
+      },
+      "avertissements": [],
+      "alternatives": []
+    },
+    {
+      "id": "E5",
+      "libelle": "aujourd'hui",
+      "indispensable": true,
+      "disponible": true,
+      "couche": {
+        "id": "ORTHOIMAGERY.ORTHOPHOTOS",
+        "type": "wmts",
+        "titre": "Photographies aériennes",
+        "tiles": [
+          "https://data.geopf.fr/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0&LAYER=ORTHOIMAGERY.ORTHOPHOTOS&STYLE=normal&TILEMATRIXSET=PM_0_19&FORMAT=image/jpeg&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}"
+        ],
+        "tileSize": 256,
+        "minzoom": 0,
+        "maxzoom": 19,
+        "format": "image/jpeg",
+        "attribution": "© IGN – Géoplateforme",
+        "licence": "Licence Ouverte / Open License (compatible ODC-BY, CC-BY 2.0)",
+        "licence_url": "https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf",
+        "licence_a_confirmer": false,
+        "source": "ign_ORTHOIMAGERY.ORTHOPHOTOS",
+        "url_source": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-ORTHO"
+      },
+      "dates": {
+        "texte": "prises de vue sur le corridor : 2024-08-12 → 2024-08-27",
+        "annees": [
+          "2024"
+        ],
+        "statut": "FAIT",
+        "detail": "Couche IGN « Photographies aériennes » ; date lue dans les graphes de mosaïquage.",
+        "sources": [
+          "ign_ORTHOIMAGERY.ORTHOPHOTOS",
+          "ign_graphe_ORTHOIMAGERY.ORTHOPHOTOS"
+        ]
+      },
+      "couverture": {
+        "etat": "complete",
+        "segments_sans_donnee": [],
+        "statut": "FAIT",
+        "methode": "contrôle automatique de tuiles (docs/apercus/couverture.json)"
+      },
+      "avertissements": [],
+      "alternatives": [
+        "HR.ORTHOIMAGERY.ORTHOPHOTOS"
+      ]
+    }
+  ]
+}
